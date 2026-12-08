@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="navbar.js"></script>
+  <title>Volejbal a basketbal (HRY) — Procvičování 75 otázek</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f7f9;
+      --surface: #ffffff;
+      --surface-2: #f0f4f8;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #dbe3ec;
+      --primary: #0f766e;
+      --primary-hover: #0d625b;
+      --primary-soft: #ccfbf1;
+      --primary-soft-text: #115e59;
+      --accent: #2563eb;
+      --success: #16a34a;
+      --success-soft: #dcfce7;
+      --success-border: #86efac;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --danger-border: #fca5a5;
+      --warn: #d97706;
+      --warn-soft: #fef3c7;
+      --warn-border: #fcd34d;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1118;
+      --surface: #131c26;
+      --surface-2: #1a2634;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #263545;
+      --primary: #14b8a6;
+      --primary-hover: #2dd4bf;
+      --primary-soft: rgba(20, 184, 166, 0.16);
+      --primary-soft-text: #5eead4;
+      --accent: #60a5fa;
+      --success: #22c55e;
+      --success-soft: rgba(34, 197, 94, 0.16);
+      --success-border: rgba(34, 197, 94, 0.45);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.16);
+      --danger-border: rgba(248, 113, 113, 0.45);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --warn-border: rgba(251, 191, 36, 0.4);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    /* Layout */
+    .topbar {
+      position: relative;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #0ea5e9);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .nav-tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .nav-tab:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .nav-tab.active {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: rgba(20, 184, 166, 0.25);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+
+    .icon-btn:hover {
+      background: var(--surface-2);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 18px 60px;
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .stat-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-top: 3px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .stat-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .progress-bar-wrap {
+      width: 100%;
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Filter Bar */
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    select, .input-text {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    select:focus, .input-text:focus {
+      border-color: var(--primary);
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-2);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-success {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .btn-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-danger {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+    }
+
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.82rem;
+    }
+
+    /* Panels */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Question Header & Badges */
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--surface-2);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-primary {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: transparent;
+    }
+
+    .badge-multi {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .badge-ok {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success-border);
+    }
+
+    .badge-bad {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    .q-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin: 0 0 18px;
+      line-height: 1.45;
+    }
+
+    /* Options */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-2);
+      border: 2px solid transparent;
+      border-radius: 11px;
+      padding: 13px 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.14s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent);
+      background: rgba(37, 99, 235, 0.08);
+    }
+
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .option-btn.missed {
+      border-color: var(--success);
+      border-style: dashed;
+      background: var(--success-soft);
+    }
+
+    .option-key {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .option-btn.selected .option-key {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .option-btn.correct .option-key,
+    .option-btn.missed .option-key {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .option-btn.wrong .option-key {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    .option-text {
+      flex: 1;
+      padding-top: 2px;
+    }
+
+    /* Open Question Input */
+    .open-answer-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .open-answer-box input {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: var(--surface-2);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .open-answer-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* Feedback / PDF Note */
+    .feedback-box {
+      margin-top: 16px;
+      padding: 13px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+
+    .feedback-box.ok {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+    }
+
+    .feedback-box.bad {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+
+    .note-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      font-size: 0.88rem;
+    }
+
+    .q-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Flashcard 3D */
+    .flashcard-stage {
+      perspective: 1200px;
+      margin: 10px 0 18px;
+    }
+
+    .flashcard {
+      position: relative;
+      min-height: 310px;
+      cursor: pointer;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.2, 0.85, 0.35, 1);
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: visible;
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      border-color: var(--primary);
+    }
+
+    .flashcard-body {
+      margin: auto 0;
+      text-align: center;
+      padding: 14px 0;
+    }
+
+    .flashcard-question {
+      font-size: 1.24rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .flashcard-answer {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--success);
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      padding: 14px 18px;
+      border-radius: 12px;
+      display: block;
+      max-width: 100%;
+      text-align: left;
+    }
+
+    .flashcard-answer-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.96rem;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .flashcard-answer-option + .flashcard-answer-option { margin-top: 3px; }
+    .flashcard-answer-option.is-correct {
+      color: var(--success);
+      background: var(--surface);
+      font-weight: 700;
+    }
+    .flashcard-answer-option strong { flex: 0 0 1.5em; }
+    .flashcard-answer-option span,
+    .flashcard-hint-list > div { min-width: 0; overflow-wrap: anywhere; }
+
+    .flashcard-hint-list {
+      text-align: left;
+      margin: 12px auto 0;
+      max-width: 680px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 14px 10px 36px; }
+      #view-flashcards .toolbar { padding: 11px; gap: 9px; }
+      #view-flashcards .toolbar-group { width: 100%; justify-content: space-between; gap: 8px; }
+      #view-flashcards .toolbar-group label { flex: 1 1 100%; }
+      #view-flashcards .toolbar-group .btn { flex: 1; min-height: 42px; }
+      .flashcard { min-height: 390px; }
+      .flashcard-face { padding: 16px 13px; border-radius: 14px; }
+      .flashcard-body { margin: 8px 0; padding: 8px 0; }
+      .flashcard-question { font-size: 1.08rem; line-height: 1.4; }
+      .flashcard-answer { padding: 10px; }
+      .flashcard-hint-list { padding: 10px; font-size: 0.86rem; }
+      #view-flashcards > .card { padding: 14px; }
+      #view-flashcards > .card > div:last-child { width: 100%; }
+      #view-flashcards > .card > div:last-child .btn { flex: 1 1 100%; min-height: 44px; }
+      #view-flashcards .kbd-hint { line-height: 1.6; }
+    }
+
+    /* Exam Grid */
+    .exam-layout {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .exam-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .exam-q-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+      gap: 6px;
+      max-height: 400px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .exam-dot {
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .exam-dot.current {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+    }
+
+    .exam-dot.answered {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: var(--primary);
+    }
+
+    .exam-dot.flagged {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    /* Browse Table / List */
+    .browse-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .browse-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .browse-opts {
+      margin: 10px 0 0;
+      padding-left: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+
+    .browse-opt {
+      padding: 7px 11px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      font-size: 0.91rem;
+    }
+
+    .browse-opt.is-correct {
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      font-weight: 600;
+    }
+
+    .answers-hidden .browse-opt.is-correct {
+      background: var(--surface-2);
+      border: none;
+      font-weight: 400;
+    }
+
+    .answers-hidden .note-box {
+      display: none !important;
+    }
+
+    .answers-hidden .open-reveal {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.15s;
+    }
+
+    .answers-hidden .open-reveal:hover {
+      filter: blur(0);
+    }
+
+    .kbd-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    kbd {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 0.75rem;
+      font-family: monospace;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: grid;
+      place-items: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 10mm; }
+      html, body { background: #fff !important; color: #000 !important; font-size: 9pt; }
+      .topbar, .toolbar, .stats-grid, .no-print, #view-quiz, #view-flashcards, #view-exam,
+      #view-global-placeholder { display: none !important; }
+      .container { max-width: none; margin: 0; padding: 0; }
+      #view-browse, #view-browse.hidden { display: block !important; }
+      #browseCountInfo { display: none !important; }
+      .browse-list { display: block; }
+      .browse-item {
+        display: block;
+        break-inside: auto;
+        page-break-inside: auto;
+        border: 0;
+        border-bottom: 1px solid #bbb;
+        border-radius: 0;
+        padding: 5px 0;
+        margin: 0;
+        box-shadow: none;
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .browse-item .q-meta { margin-bottom: 2px !important; gap: 3px; }
+      .browse-item .q-badges { gap: 3px; }
+      .browse-item .badge { padding: 0; border: 0; font-size: 7pt; color: #333 !important; background: transparent !important; }
+      .browse-item .btn { display: none !important; }
+      .browse-opts { grid-template-columns: 1fr 1fr; gap: 1px 8px; margin-top: 3px; }
+      .browse-opt, .browse-opt.is-correct, .answers-hidden .browse-opt.is-correct {
+        padding: 1px 0;
+        border: 0;
+        border-radius: 0;
+        font-size: 8pt;
+        background: transparent !important;
+        color: #000 !important;
+      }
+      .browse-opt.is-correct { font-weight: 700; }
+      .note-box { margin-top: 3px; padding: 3px 5px; font-size: 7.5pt; }
+      .answers-hidden .open-reveal { filter: none; }
+    }
+
+    @media (max-width: 720px) {
+      .topbar { position: static; }
+      .topbar-inner { padding: 10px 12px; gap: 9px; }
+      .brand { flex: 1 1 auto; min-width: 0; }
+      .brand h1 { font-size: 0.98rem; }
+      .brand p { font-size: 0.72rem; }
+      .nav-tabs { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+      .nav-tab { padding: 9px 7px; font-size: 0.82rem; }
+      .topbar-actions { margin-left: auto; }
+      .container { padding: 14px 10px 36px; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .stat-card { padding: 10px; }
+      .stat-value { font-size: 1.2rem; }
+      .toolbar { padding: 11px; gap: 9px; }
+      .toolbar-group { width: 100%; gap: 8px; }
+      .toolbar-group select, .toolbar-group .input-text { flex: 1 1 100%; width: 100%; min-width: 0 !important; }
+      .card { padding: 15px; }
+      .q-title { font-size: 1.05rem; }
+      .option-btn { padding: 11px; gap: 9px; min-height: 46px; }
+      .q-footer { margin-top: 14px; padding-top: 12px; }
+      .q-footer .btn { flex: 1 1 100%; min-height: 44px; }
+      .exam-layout { grid-template-columns: minmax(0, 1fr); }
+      #view-exam .card { min-width: 0; }
+      #view-exam .exam-q-grid { grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); }
+      .browse-item { padding: 13px; }
+      .browse-opts { gap: 5px; }
+      .browse-opt { padding: 7px 8px; overflow-wrap: anywhere; }
+      #view-browse .toolbar-group { flex-wrap: wrap; }
+      #view-browse .toolbar-group .btn { min-height: 42px; }
+      #view-flashcards .toolbar { padding: 11px; gap: 9px; }
+      #view-flashcards .toolbar-group { justify-content: space-between; }
+      #view-flashcards .toolbar-group label { flex: 1 1 100%; }
+      #view-flashcards .toolbar-group .btn { flex: 1; min-height: 42px; }
+      /* Let the card grow to fit long questions and all four answer choices. */
+      .flashcard { min-height: 310px; height: auto; max-height: none; }
+      .flashcard-face { padding: 14px 12px; border-radius: 14px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+      .flashcard-body { margin: 8px 0; padding: 8px 0; }
+      .flashcard-question { font-size: 1.08rem; line-height: 1.4; }
+      .flashcard-answer { padding: 10px; }
+      .flashcard-hint-list { padding: 10px; font-size: 0.86rem; }
+      #view-flashcards > .card { padding: 14px; }
+      #view-flashcards > .card > div:last-child { width: 100%; }
+      #view-flashcards > .card > div:last-child { flex: 1 1 100%; }
+      #view-flashcards > .card > div:last-child .btn { flex: 1 1 0; min-height: 44px; padding: 8px 5px; font-size: .78rem; }
+      #view-flashcards .kbd-hint { line-height: 1.6; }
+      body.flashcards-mode .stats-grid { display: none; }
+      body.flashcards-mode .container { padding-top: 8px; }
+      body.flashcards-mode #view-flashcards .toolbar { margin-bottom: 8px !important; }
+      body.flashcards-mode .flashcard-stage { margin: 6px 0 8px; }
+      body.flashcards-mode #view-flashcards > .card { padding: 9px; gap: 6px !important; }
+      body.flashcards-mode #view-flashcards > .card .kbd-hint { display: none; }
+      body.flashcards-mode #view-flashcards > .card > div:last-child { flex-wrap: nowrap; }
+      body.flashcards-mode .flashcard { min-height: 310px; }
+      body.flashcards-mode .flashcard-answer-option { padding: 8px 6px; font-size: .92rem; }
+      button, select, input { max-width: 100%; }
+    }
+
+    .site-nav { background:var(--surface); border-bottom:1px solid var(--border); position:relative; z-index:45; }
+    .site-nav-inner { max-width:1180px; margin:0 auto; padding:8px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .site-nav-brand { color:var(--text); font-weight:800; text-decoration:none; white-space:nowrap; }
+    .site-nav-links { display:flex; align-items:center; gap:6px; }
+    .site-nav-links a { color:var(--text-muted); text-decoration:none; font-weight:650; font-size:.88rem; padding:8px 12px; border-radius:999px; }
+    .site-nav-links a:hover,.site-nav-links a[aria-current="page"] { color:var(--primary-soft-text); background:var(--primary-soft); }
+    @media(max-width:600px) { .site-nav-inner { padding:7px 10px; flex-wrap:wrap; } .site-nav-links { width:100%; } .site-nav-links a { flex:1; text-align:center; padding:8px 5px; font-size:.82rem; } }
+
+    .global-theme-toggle { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.05rem; cursor:pointer; }
+    .global-theme-toggle:hover { background:var(--surface-2); }
+    .site-nav-controls { display:flex; align-items:center; gap:8px; }
+    @media(max-width:600px) { .site-nav-inner { flex-wrap:wrap; } .site-nav-controls { width:100%; } .site-nav-controls .site-nav-links { flex:1; width:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><div class="site-nav-links"><a href="index.html">Domů</a><a href="ANA.html">Anatomie</a><a href="PPO.html">První pomoc</a><a href="HTK.html">Historie TK</a><a href="HRY.html" aria-current="page">Hry</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Přepnout vzhled" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">🏐</div>
+        <div>
+          <h1>Volejbal a basketbal · HRY</h1>
+          <p>Pravidla, rozhodčí a procvičování s možnostmi A–D</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Režimy učení">
+        <button class="nav-tab active" data-mode="quiz">Kvíz</button>
+        <button class="nav-tab" data-mode="flashcards">Flashcards</button>
+        <button class="nav-tab" data-mode="exam">Test nanečisto</button>
+        <button class="nav-tab" data-mode="browse">Přehled (75)</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnStatsModal" title="Statistiky a správa postupu">📊 Postup</button>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard Stats -->
+    <section class="stats-grid" aria-label="Přehled studia">
+      <div class="stat-card">
+        <div class="stat-label">Zvládnuto otázek</div>
+        <div class="stat-value"><span id="statMastered">0</span><span class="stat-sub">/ 75</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" id="statMasteredBar"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Úspěšnost odpovědí</div>
+        <div class="stat-value"><span id="statAccuracy">0%</span><span class="stat-sub" id="statAttempts">(0 pokusů)</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Aktuální série</div>
+        <div class="stat-value"><span id="statStreak">0</span><span class="stat-sub" id="statBestStreak">max 0</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">K procvičení / Záložky</div>
+        <div class="stat-value"><span id="statWrongCount">0</span><span class="stat-sub">chyb · <span id="statBookmarkedCount">0</span> ★</span></div>
+      </div>
+    </section>
+
+    <!-- Global Filter Bar (used in Quiz, Flashcards, Browse) -->
+    <section class="toolbar" id="globalToolbar">
+      <div class="toolbar-group">
+        <label for="filterTopic" class="stat-sub">Okruh:</label>
+        <select id="filterTopic">
+          <option value="all">Všechny okruhy (75)</option>
+        </select>
+
+        <label for="filterStatus" class="stat-sub">Filtr:</label>
+        <select id="filterStatus">
+          <option value="all">Všechny otázky</option>
+          <option value="unseen">Ještě neprocvičené</option>
+          <option value="wrong">Chybované / k zopakování</option>
+          <option value="bookmarked">Označené hvězdičkou ★</option>
+          <option value="multi">Více správných odpovědí</option>
+          <option value="open">Otevřené odpovědi</option>
+          <option value="notes">S poznámkou z PDF</option>
+        </select>
+      </div>
+
+      <div class="toolbar-group" id="orderControls">
+        <label class="btn btn-sm" style="cursor:pointer;">
+          <input type="checkbox" id="chkShuffleQuestions" /> Náhodné pořadí otázek
+        </label>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          <input type="checkbox" id="chkShuffleOptions" /> Míchat možnosti
+        </label>
+      </div>
+    </section>
+
+    <!-- MODE 1: QUIZ -->
+    <section id="view-quiz" class="view-panel">
+      <div class="card" id="quizCard"></div>
+      <p class="kbd-hint" style="margin-top:10px;">
+        Zkratky: <kbd>1</kbd>–<kbd>4</kbd> nebo <kbd>A</kbd>–<kbd>D</kbd> okamžitá odpověď · <kbd>Enter</kbd> další otázka · <kbd>B</kbd> záložka
+      </p>
+    </section>
+
+    <!-- MODE 2: FLASHCARDS -->
+    <section id="view-flashcards" class="view-panel hidden">
+      <div class="toolbar" style="margin-bottom:14px;">
+        <div class="toolbar-group">
+          <strong id="fcCounter">Karta 1 / 75</strong>
+          <label class="btn btn-sm" style="cursor:pointer;">
+            <input type="checkbox" id="chkFcShowOptions" /> Zobrazit možnosti na přední straně (nápověda)
+          </label>
+        </div>
+        <div class="toolbar-group">
+          <button class="btn btn-sm" id="fcPrev">← Předchozí</button>
+          <button class="btn btn-sm" id="fcNext">Další →</button>
+        </div>
+      </div>
+
+      <div class="flashcard-stage">
+        <div class="flashcard" id="flashcardEl">
+          <div class="flashcard-face flashcard-front" id="fcFront"></div>
+          <div class="flashcard-face flashcard-back" id="fcBack"></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+        <span class="kbd-hint">Klikni na kartu nebo stiskni <kbd>Mezerník</kbd> pro otočení · <kbd>←</kbd>/<kbd>→</kbd> pohyb</span>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button class="btn btn-danger" id="fcRateAgain">1 · Neumím (zopakovat)</button>
+          <button class="btn btn-warn" id="fcRateHard">2 · Těžké</button>
+          <button class="btn btn-success" id="fcRateGood">3 · Umím</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODE 3: EXAM -->
+    <section id="view-exam" class="view-panel hidden">
+      <div class="card" id="examSetup">
+        <h2 style="margin-top:0;">Zkouškový test nanečisto</h2>
+        <p style="color:var(--text-muted); margin-top:4px;">
+          Otestuj se bez okamžité nápovědy stejně jako u ostré zkoušky. Po odevzdání uvidíš skóre, rozbor chyb a můžeš si chyby jedním klikem přidat k opakování.
+        </p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin:18px 0;">
+          <div>
+            <label class="stat-label" for="examCount">Počet otázek</label><br />
+            <select id="examCount" style="width:100%; margin-top:6px;">
+              <option value="15">15 otázek (rychlý test)</option>
+              <option value="30" selected>30 otázek (klasický test)</option>
+              <option value="50">50 otázek (velký test)</option>
+              <option value="75">Všech 75 otázek (generálka)</option>
+            </select>
+          </div>
+          <div>
+            <label class="stat-label" for="examTopic">Okruh otázek</label><br />
+            <select id="examTopic" style="width:100%; margin-top:6px;">
+              <option value="all">Všechny okruhy</option>
+            </select>
+          </div>
+          <div>
+            <label class="stat-label" for="examSource">Výběr otázek</label><br />
+            <select id="examSource" style="width:100%; margin-top:6px;">
+              <option value="random">Náhodný výběr</option>
+              <option value="weak">Prioritně chybované a neprocvičené</option>
+              <option value="sequential">Popořadě (1 → 75)</option>
+            </select>
+          </div>
+          <div>
+            <label class="stat-label" for="examTimer">Časový limit</label><br />
+            <select id="examTimer" style="width:100%; margin-top:6px;">
+              <option value="0">Bez časového limitu</option>
+              <option value="15">15 minut</option>
+              <option value="30" selected>30 minut</option>
+              <option value="60">60 minut</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="btnStartExam">Spustit test</button>
+      </div>
+
+      <div id="examRunning" class="hidden">
+        <div class="exam-layout">
+          <div class="card" id="examQuestionCard"></div>
+          <aside class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong>Navigace testu</strong>
+              <span class="badge badge-primary" id="examClock">∞</span>
+            </div>
+            <div class="exam-q-grid" id="examNavGrid"></div>
+            <div style="margin-top:14px; display:flex; flex-direction:column; gap:8px;">
+              <button class="btn btn-primary" id="btnSubmitExam">Odevzdat a vyhodnotit test</button>
+              <button class="btn btn-sm" id="btnCancelExam">Zrušit test</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div id="examResults" class="hidden"></div>
+    </section>
+
+    <!-- MODE 4: BROWSE ALL 75 -->
+    <section id="view-browse" class="view-panel hidden">
+      <div class="toolbar">
+        <div class="toolbar-group" style="flex:1;">
+          <input type="search" id="browseSearch" class="input-text" placeholder="Hledat v otázkách, latině nebo odpovědích (bez diakritiky)..." style="flex:1; min-width:240px;" />
+        </div>
+        <div class="toolbar-group">
+          <label class="btn btn-sm" style="cursor:pointer;">
+            <input type="checkbox" id="chkHideAnswers" /> Skrýt správné odpovědi (samozkoušení)
+          </label>
+          <button class="btn btn-sm" onclick="window.print()">🖨️ Tisk / PDF</button>
+        </div>
+      </div>
+      <div id="browseCountInfo" style="margin-bottom:10px; color:var(--text-muted); font-size:0.88rem;"></div>
+      <div class="browse-list" id="browseList"></div>
+    </section>
+  </main>
+
+  <!-- Progress Modal -->
+  <div class="modal-backdrop hidden" id="statsModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h2 style="margin:0; font-size:1.2rem;">Statistiky podle okruhů a správa dat</h2>
+        <button class="btn btn-sm" id="btnCloseStats">✕</button>
+      </div>
+      <div id="topicBreakdown"></div>
+      <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button class="btn btn-sm" id="btnExportProgress">⬇️ Exportovat postup (JSON)</button>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          ⬆️ Importovat postup
+          <input type="file" id="inputImportProgress" accept=".json" style="display:none;" />
+        </label>
+        <button class="btn btn-danger btn-sm" id="btnResetProgress">🗑️ Vynulovat postup</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TOPICS = {
+      vp: "Volejbal · pravidla",
+      vr: "Volejbal · rozhodčí",
+      bp: "Basketbal · pravidla",
+      br: "Basketbal · rozhodčí"
+    };
+
+    const QUESTIONS = (() => {
+      const rows = [];
+      function add(topic, q, options, correctIndex, note = "") {
+        const id = rows.length + 1;
+        rows.push({
+          id,
+          sourceId: id,
+          displayId: String(id),
+          q,
+          answer: options[correctIndex],
+          hasAnswer: true,
+          correct: [correctIndex],
+          options,
+          topic,
+          type: "single",
+          ...(note ? { note } : {})
+        });
+      }
+      add('vp','Kolik hráčů jednoho družstva je současně na hřišti?',['5','6','7','8'],1,'Volejbal se běžně hraje šest na šest.');
+      add('vp','Kolikrát smí družstvo odbít míč před jeho vrácením přes síť?',['Nejvýše dvakrát','Nejvýše třikrát','Nejvýše čtyřikrát','Bez omezení'],1,'Dotek bloku se do tří odbití nepočítá.');
+      add('vp','Počítá se dotek bloku do tří odbití družstva?',['Ano, jako první odbití','Ano, jako poslední odbití','Ne, po bloku má družstvo až tři odbití','Jen v pátém setu'],2);
+      add('vp','Kdy družstvo rotuje?',['Po každém získaném bodu','Když získá podání od soupeře','Po každém podání bez ohledu na výsledek','Jen na konci setu'],1,'Rotuje přijímající družstvo, které získalo rozehru a právo podávat.');
+      add('vp','Jakým směrem se při rotaci hráči posouvají?',['Proti směru hodinových ručiček','Ve směru hodinových ručiček','Všichni do zóny I','Výměnou přední a zadní řady'],1);
+      add('vp','Na kolik bodů se obvykle hraje set, kromě rozhodujícího?',['15, s rozdílem jednoho bodu','21, bez nutnosti náskoku','25, s náskokem alespoň dvou bodů','30, s náskokem alespoň tří bodů'],2,'Při 24:24 se pokračuje, dokud někdo nevede o dva.');
+      add('vp','Na kolik bodů se hraje rozhodující pátý set?',['11','15','21','25'],1,'I pátý set musí skončit rozdílem alespoň dvou bodů.');
+      add('vp','Kolik setů musí družstvo vyhrát, aby vyhrálo utkání?',['Dva','Tři','Čtyři','Stačí jeden'],1);
+      add('vp','Jak dlouho má podávající po hvizdu na podání?',['5 sekund','6 sekund','8 sekund','10 sekund'],2);
+      add('vp','Kde musí být podávající při úderu do míče?',['Uvnitř hřiště','Za koncovou čarou bez dotyku čáry','Na středové čáře','Kdekoli za útočnou čarou'],1,'Po úderu při podání ve výskoku může doskočit do hřiště.');
+      add('vp','Je míč při podání, který se dotkne sítě a přeletí, ve hře?',['Ano','Ne, podání se vždy opakuje','Ne, bod získává podávající tým','Jen pokud se dotkne antény'],0);
+      add('vp','Která část těla smí odehrát míč?',['Jen ruce a paže','Ruce, paže a hlava','Kterákoli část těla','Jen horní polovina těla'],2,'Povolené je i odehrání nohou.');
+      add('vp','Co znamená chyba „chycený míč“?',['Míč se dotkl sítě','Míč byl chycen nebo hozen místo čistého odbití','Míč dopadl na čáru','Hráč se dotkl míče dvakrát při bloku'],1);
+      add('vp','Kdo smí blokovat u sítě?',['Jen hráči zadní řady','Jen libero','Hráči přední řady','Všichni hráči včetně libera'],2);
+      add('vp','Smí hráč zadní řady blokovat?',['Ano, pokud neskáče','Ano, pouze v zóně VI','Ne','Ano, když je libero na hřišti'],2);
+      add('vp','Kdy je míč „v poli“?',['Když se dotkne podlahy uvnitř čar nebo čáry','Jen když dopadne doprostřed hřiště','Když se dotkne antény','Když přeletí síť'],0,'Čáry patří do hřiště.');
+      add('vp','Jakou roli má libero?',['Útočný hráč, který vždy podává','Obranný hráč v dresu jiné barvy','Hráč, který smí blokovat za síť','Kapitán družstva'],1,'Libero hraje v zadní řadě a nesmí blokovat ani útočit na míč celý nad sítí.');
+      add('vp','Kolik běžných oddechových časů má družstvo v setu podle příručky?',['Jeden po 60 sekundách','Dva po 30 sekundách','Tři po 30 sekundách','Dva po 60 sekundách'],1);
+      add('vr','Rozhodčí ukáže nataženou paží na jednu stranu. Co tím sděluje?',['Družstvo na této straně bude podávat','Set skončil','Byl udělen oddechový čas','Míč se dotkl stropu'],0);
+      add('vr','Rozhodčí udělá rukama tvar písmene T. Co to znamená?',['Střídání','Oddechový čas','Konec setu','Chyba v rotaci'],1);
+      add('vr','Rozhodčí krouží předloktím kolem sebe. Jaký požadavek signalizuje?',['Střídání','Oddechový čas','Nové podání','Kontrolu míče'],0);
+      add('vr','Rozhodčí ukáže osm roztažených prstů. Jakou chybu oznamuje?',['Osm odbití','Zdržení podání přes osm sekund','Osm hráčů na hřišti','Osmý bod setu'],1);
+      add('vr','Rozhodčí zvedne dva prsty. Jakou chybu tím zpravidla označuje?',['Dvojí odbití','Dva doteky sítě','Dva hráči v autu','Dva oddechové časy'],0);
+      add('vr','Rozhodčí ukáže čtyři prsty. Co znamenají?',['Čtyři body soupeře','Čtyři odbití družstva','Čtyři střídání','Čtyři sekundy na podání'],1);
+      add('vr','Rozhodčí pomalu zvedá předloktí dlaní vzhůru. Co signalizuje?',['Míč v poli','Chycený nebo hozený míč','Povolené podání','Výměnu stran'],1);
+      add('vr','Rozhodčí ukáže na síť na straně družstva. Co to nejčastěji znamená?',['Dotek sítě nebo podání, které síť nepřeletělo','Míč v poli','Střídání libera','Konec utkání'],0);
+      add('vr','Rozhodčí položí ruku nad pomyslnou síť, dlaní dolů. Jakou chybu oznamuje?',['Přesah přes síť do hry soupeře','Míč mimo hřiště','Chybu při podání nohou','Oboustrannou chybu'],0);
+      add('vr','Rozhodčí ukáže prsty směrem k podlaze. Co tím oznamuje?',['Míč v poli','Míč mimo pole','Chybu v rotaci','Oddechový čas'],0);
+      add('vr','Rozhodčí zvedne předloktí a dlaně směřují k sobě. Co znamení říká?',['Míč mimo pole','Míč v poli','Chycený míč','Dvojí odbití'],0);
+      add('vr','Rozhodčí zvedne obě paže svisle vzhůru. Co signalizuje?',['Chybu při bloku nebo clonu','Konec setu','Opakování rozehry','Výměnu stran'],0);
+      add('vr','Rozhodčí zvedne oba palce vzhůru. Co se stalo?',['Oboustranná chyba, rozehra se opakuje','Družstvo získalo dva body','Byla povolena výměna','Set skončil remízou'],0);
+      add('vr','Rozhodčí přejede dlaní jedné ruky po prstech druhé. Co signalizuje?',['Dotek míče hráčem','Míč se dotkl sítě','Střídání','Chybu v pořadí podání'],0);
+      add('vr','Rozhodčí ukáže žlutou kartu za nesportovní chování. Jaký je základní význam?',['Napomenutí','Bod a podání pro soupeře','Vyloučení do konce setu','Diskvalifikace'],0);
+      add('vr','Rozhodčí ukáže červenou kartu za nesportovní chování. Jaký je důsledek podle příručky?',['Pouhé napomenutí','Soupeř získá bod a podání','Hráč je automaticky vyloučen do konce setu','Rozehra se opakuje'],1);
+      add('vr','Čárový rozhodčí ukáže praporkem k podlaze. Co hlásí?',['Míč v poli','Míč mimo','Dotek míče','Nemohl situaci posoudit'],0);
+      add('vr','Čárový rozhodčí zvedne praporek svisle vzhůru. Co hlásí?',['Míč v poli','Míč mimo pole','Povolené podání','Střídání'],1);
+      add('bp','Kolik hráčů jednoho týmu je při hře na hřišti?',['4','5','6','7'],1);
+      add('bp','Kolik bodů má úspěšný trestný hod?',['1','2','3','4'],0);
+      add('bp','Kolik bodů má běžný koš z pole uvnitř tříbodového oblouku?',['1','2','3','4'],1);
+      add('bp','Kolik bodů má úspěšný hod zpoza tříbodového oblouku?',['1','2','3','4'],2);
+      add('bp','Jak dlouhá je podle přiložené příručky jedna čtvrtina?',['8 minut','10 minut','12 minut','15 minut'],1,'Jde o hodnoty uvedené ve školním PDF z roku 2021.');
+      add('bp','Kolik sekund má družstvo na převedení míče ze zadní do přední poloviny?',['5','8','14','24'],1);
+      add('bp','Jaký limit má útok na zakončení podle školního materiálu?',['8 sekund','14 sekund','24 sekund','30 sekund'],2);
+      add('bp','Co znamená pravidlo 3 sekund?',['Hráč nesmí déle zůstat v soupeřově vymezeném území při kontrole míče jeho týmem','Tým musí vystřelit do 3 sekund od rozehrávky','Vhazující má na vhazování 3 sekundy','Hráč smí driblovat jen 3 sekundy'],0);
+      add('bp','Co je dvojitý dribling?',['Dva hráči driblují současně','Hráč po ukončení driblingu začne driblovat znovu','Hráč přihrává oběma rukama','Dva odrazy míče o zem'],1);
+      add('bp','Kdy hráč ukončí dribling?',['Když míč jednou odrazí od země','Když uchopí míč do rukou nebo se ho dotkne oběma rukama současně','Když překročí středovou čáru','Když spoluhráč vystřelí'],1);
+      add('bp','Co musí hráč udělat, když zvedne obrátkovou nohu?',['Může začít driblovat','Musí přihrát nebo vystřelit','Musí udělat další dva kroky','Musí míč položit na zem'],1);
+      add('bp','Co je přestupek kroků?',['Nedovolený pohyb s míčem bez driblingu','Dotek soupeřovy ruky','Střela zpoza oblouku','Přihrávka přes celé hřiště'],0);
+      add('bp','Kdy je hráč v autu?',['Když se dotkne podlahy nebo předmětu na, nad či za hraniční čarou','Když stojí na středovém kruhu','Když chytí míč oběma rukama','Když vyskočí za tříbodovou čárou'],0);
+      add('bp','Je míč ve vzduchu za postranní čarou automaticky v autu?',['Ano, jakmile překročí svislou rovinu čáry','Ne, dokud se nedotkne něčeho v autu','Ano, jen ve druhém poločase','Záleží na tom, kdo podával'],1);
+      add('bp','Co se stane, když útočící tým zahraje míč zpět do své zadní poloviny?',['Hra pokračuje bez přerušení','Tým ztratí míč','Přizná se jeden bod soupeři','Opakuje se rozskok'],1);
+      add('bp','Co je osobní chyba?',['Nedovolený kontakt se soupeřem','Každý neúspěšný hod','Překročení středové čáry bez míče','Špatné střídání'],0);
+      add('bp','Co je technická chyba?',['Nedovolený fyzický kontakt při doskoku','Nesportovní chování bez kontaktu se soupeřem','Každý dvojitý dribling','Míč v autu'],1);
+      add('bp','Co se podle příručky stane s hráčem po pěti osobních chybách?',['Může pokračovat jako kapitán','Musí opustit hru','Dostane jeden trestný hod','Jeho tým ztrácí všechny body'],1);
+      add('bp','Kdy tým podle školního PDF vstupuje do trestu za týmové chyby?',['Po dvou chybách v čtvrtině','Po čtyřech chybách v čtvrtině','Po pěti chybách v poločase','Po osmi chybách v utkání'],1,'Příručka uvádí, že další běžné chyby jsou potrestány dvěma trestnými hody.');
+      add('br','Rozhodčí zvedne jeden prst. Co signalizuje při bodování?',['Jeden bod / úspěšný trestný hod','Dva body','Tříbodový pokus','Zrušený koš'],0);
+      add('br','Rozhodčí ukáže dva prsty při střele. Co znamenají?',['Koš za dva body','Dva trestné hody vždy','Dvojitý dribling','Střídání'],0);
+      add('br','Rozhodčí zvedne tři prsty jednou rukou. Co označuje?',['Tříbodový pokus','Tři sekundy','Tři trestné hody ve všech případech','Tři chyby hráče'],0);
+      add('br','Rozhodčí zvedne obě ruce se třemi prsty po střele. Co signalizuje?',['Úspěšný tříbodový koš','Tři sekundy v území','Tři trestné hody','Rozskok'],0);
+      add('br','Rozhodčí zvedne otevřenou dlaň. Co znamená v ukazování času?',['Zastavit nebo nepouštět čas','Nových 24 sekund','Střídání','Koš za dva body'],0);
+      add('br','Rozhodčí zvedne zaťatou pěst a ukáže druhou rukou směr. Co signalizuje?',['Zastavení času kvůli chybě a směr pokračování','Úspěšný koš','Oddechový čas','Rozskok'],0);
+      add('br','Rozhodčí sekne dlaní do druhé ruky. Co oznamuje?',['Nových 24 sekund','Kroky','Dvojitý dribling','Konec utkání'],0);
+      add('br','Rozhodčí krouží rukou nad hlavou. Co oznamuje?',['Na časomíře běží limit 24 sekund','Nový oddechový čas','Tým má tři body','Hráč udělal kroky'],0);
+      add('br','Rozhodčí překříží předloktí před tělem do X. Co signalizuje?',['Střídání','Technickou chybu','Tři sekundy','Konec poločasu'],0);
+      add('br','Rozhodčí krouží pěstí. Jaký přestupek označuje?',['Kroky','Držení','Tři sekundy','Nesený míč'],0);
+      add('br','Rozhodčí střídavě pohybuje předloktími. Co tím označuje?',['Nedovolený nebo dvojitý dribling','Kroky','Držení soupeře','Týmovou chybu'],0);
+      add('br','Rozhodčí ukáže tři prsty nataženou rukou do strany. Co signalizuje?',['Tři sekundy ve vymezeném území','Tříbodový koš','Tři trestné hody','Tři kroky'],0);
+      add('br','Rozhodčí ukáže pět prstů. Jaký přestupek oznamuje?',['Pětisekundový limit','Pět osobních chyb automaticky','Pět bodů','Pět hráčů na hřišti'],0);
+      add('br','Rozhodčí ukáže osm prstů. Co znamená?',['Porušení osm sekund na přechod do přední poloviny','Osm bodů','Osm osobních chyb','Osm trestných hodů'],0);
+      add('br','Rozhodčí se prsty dotkne ramene. Co oznamuje?',['Porušení 24sekundového limitu','Držení soupeře','Kroky','Tři sekundy'],0);
+      add('br','Rozhodčí uchopí své zápěstí. Jakou chybu signalizuje?',['Držení soupeře','Nedovolené použití rukou','Technickou chybu','Nesený míč'],0);
+      add('br','Rozhodčí dá ruce v bok. Co signalizuje?',['Chybu při blokování soupeře','Držení','Úspěšný koš','Kroky'],0);
+      add('br','Rozhodčí vytvoří rukama T nad hlavou. Jaký typ chyby oznamuje?',['Technickou chybu','Osobní chybu při střele','Dvojitý dribling','Oboustrannou chybu'],0);
+      add('br','Rozhodčí ukáže jeden, dva nebo tři prsty. Co tím může sdělovat po faulu?',['Počet nařízených trestných hodů','Počet hráčů na hřišti','Počet týmových oddechových časů','Zbývající sekundy poločasu'],0);
+      add('br','Rozhodčí ukáže paží rovnoběžně s postranní čarou. Co určuje?',['Směr hry nebo tým, který bude vhazovat','Tříbodový pokus','Konec utkání','Počet trestných hodů'],0);
+      return rows;
+    })();
+
+    // ==================== STATE & STORAGE ====================
+    const STORAGE_KEY = "hry_learning_progress_v1";
+
+    let progress = loadProgress();
+    function defaultProgress() {
+      return {
+        mastered: {},      // id -> true/false
+        wrong: {},         // id -> count of errors (deleted or marked false when fixed? Let's keep wrongIds boolean map for "needs review" + attempts)
+        bookmarked: {},    // id -> true
+        attempts: 0,
+        correctAttempts: 0,
+        streak: 0,
+        bestStreak: 0,
+        fcRating: {},      // id -> 'again'|'hard'|'good'
+        examHistory: []
+      };
+    }
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return Object.assign(defaultProgress(), JSON.parse(raw));
+        const oldRaw = localStorage.getItem("study_games_v1");
+        if (!oldRaw) return defaultProgress();
+        const old = JSON.parse(oldRaw);
+        const migrated = defaultProgress();
+        migrated.attempts = Number(old.attempts) || 0;
+        migrated.correctAttempts = Number(old.correct) || 0;
+        migrated.streak = Number(old.streak) || 0;
+        migrated.bestStreak = Number(old.bestStreak) || 0;
+        const migrateIds = (ids, target) => (Array.isArray(ids) ? ids : []).forEach(oldId => {
+          const match = String(oldId).match(/^(vp|vr|bp|br)(\d+)$/);
+          if (!match) return;
+          const q = QUESTIONS.find(item => item.topic === match[1] && item.id === Number(match[2]));
+          if (q) target[q.id] = true;
+        });
+        migrateIds(old.mastered, migrated.mastered);
+        migrateIds(old.wrong, migrated.wrong);
+        migrateIds(old.bookmarked, migrated.bookmarked);
+        Object.entries(old.ratings || {}).forEach(([oldId, rating]) => {
+          const match = oldId.match(/^(vp|vr|bp|br)(\d+)$/);
+          const q = match && QUESTIONS.find(item => item.topic === match[1] && item.id === Number(match[2]));
+          if (q) migrated.fcRating[q.id] = rating;
+        });
+        return migrated;
+      } catch {
+        return defaultProgress();
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      } catch {}
+      updateStatsUI();
+    }
+
+    // ==================== HELPERS ====================
+    const LETTERS = ["a", "b", "c", "d", "e", "f"];
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function normalizeText(str) {
+      return String(str || "")
+        .trim()
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, " ");
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function getQType(q) {
+      if (q.type === "open") return "open";
+      if (q.type === "multi" || q.correct.length > 1) return "multi";
+      return "single";
+    }
+
+    function getCorrectAnswerText(q) {
+      if (getQType(q) === "open") return q.answer;
+      return q.correct.map(i => `${LETTERS[i]}. ${q.options[i]}`).join("\n");
+    }
+
+    // ==================== FILTERING & QUEUE ====================
+    let currentMode = "quiz";
+    let filteredQuestions = [];
+    let quizIndex = 0;
+    let quizState = null; // { q, optionOrder, selectedIndices, checked, isCorrect, openInput }
+    let fcIndex = 0;
+    let fcFlipped = false;
+
+    const elFilterTopic = document.getElementById("filterTopic");
+    const elFilterStatus = document.getElementById("filterStatus");
+    const elShuffleQ = document.getElementById("chkShuffleQuestions");
+    const elShuffleO = document.getElementById("chkShuffleOptions");
+    const QUIZ_SESSION_KEY = "hry_quiz_session_v1";
+    let restoredQuizSession = null;
+
+    function saveQuizSession() {
+      try {
+        localStorage.setItem(QUIZ_SESSION_KEY, JSON.stringify({
+          topic: elFilterTopic.value,
+          status: elFilterStatus.value,
+          shuffleQuestions: elShuffleQ.checked,
+          shuffleOptions: elShuffleO.checked,
+          questionIds: filteredQuestions.map(q => q.id),
+          index: quizIndex,
+          currentId: quizState?.q.id ?? null,
+          optionOrder: quizState?.optionOrder ?? null,
+          selectedIndices: quizState?.selectedIndices ?? [],
+          checked: quizState?.checked ?? false,
+          isCorrect: quizState?.isCorrect ?? false
+        }));
+      } catch {}
+    }
+
+    function restoreQuizSession() {
+      try {
+        const session = JSON.parse(localStorage.getItem(QUIZ_SESSION_KEY) || "null");
+        if (!session || !Array.isArray(session.questionIds) || !session.questionIds.length) return false;
+        const topic = TOPICS[session.topic] ? session.topic : "all";
+        const byId = new Map(QUESTIONS.map(q => [q.id, q]));
+        const queue = session.questionIds.map(id => byId.get(Number(id)));
+        if (queue.some(q => !q || (topic !== "all" && q.topic !== topic))) return false;
+        if (new Set(session.questionIds).size !== session.questionIds.length) return false;
+        elFilterTopic.value = topic;
+        elFilterStatus.value = ["all","unseen","wrong","bookmarked","multi","open","notes"].includes(session.status) ? session.status : "all";
+        elShuffleQ.checked = !!session.shuffleQuestions;
+        elShuffleO.checked = !!session.shuffleOptions;
+        filteredQuestions = queue;
+        quizIndex = Math.max(0, Math.min(Number(session.index) || 0, queue.length - 1));
+        restoredQuizSession = session;
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function populateTopicSelects() {
+      const counts = {};
+      for (const q of QUESTIONS) counts[q.topic] = (counts[q.topic] || 0) + 1;
+      [elFilterTopic, document.getElementById("examTopic")].forEach(sel => {
+        const firstText = sel.id === "examTopic" ? "Všechny okruhy (75)" : "Všechny okruhy (75)";
+        sel.innerHTML = `<option value="all">${firstText}</option>`;
+        for (const [key, label] of Object.entries(TOPICS)) {
+          const opt = document.createElement("option");
+          opt.value = key;
+          opt.textContent = `${label} (${counts[key] || 0})`;
+          sel.appendChild(opt);
+        }
+      });
+    }
+
+    function getFilteredList(topicVal = elFilterTopic.value, statusVal = elFilterStatus.value, shuffle = elShuffleQ.checked) {
+      let list = QUESTIONS.filter(q => {
+        if (topicVal !== "all" && q.topic !== topicVal) return false;
+        if (statusVal === "unseen") return !progress.mastered[q.id] && !progress.wrong[q.id];
+        if (statusVal === "wrong") return !!progress.wrong[q.id];
+        if (statusVal === "bookmarked") return !!progress.bookmarked[q.id];
+        if (statusVal === "multi") return getQType(q) === "multi";
+        if (statusVal === "open") return getQType(q) === "open";
+        if (statusVal === "notes") return !!q.note;
+        return true;
+      });
+      if (shuffle) list = shuffleArray(list);
+      return list;
+    }
+
+    function refreshFilters(resetIdx = true) {
+      restoredQuizSession = null;
+      filteredQuestions = getFilteredList();
+      if (resetIdx) {
+        quizIndex = 0;
+        fcIndex = 0;
+      } else {
+        if (quizIndex >= filteredQuestions.length) quizIndex = 0;
+        if (fcIndex >= filteredQuestions.length) fcIndex = 0;
+      }
+      if (currentMode === "quiz") startQuizQuestion();
+      if (currentMode === "flashcards") renderFlashcard();
+      if (currentMode === "browse") renderBrowse();
+      saveQuizSession();
+    }
+
+    // ==================== STATS UI ====================
+    function updateStatsUI() {
+      const masteredCount = Object.values(progress.mastered).filter(Boolean).length;
+      const wrongCount = Object.values(progress.wrong).filter(Boolean).length;
+      const bookmarkedCount = Object.values(progress.bookmarked).filter(Boolean).length;
+      const acc = progress.attempts > 0 ? Math.round((progress.correctAttempts / progress.attempts) * 100) : 0;
+
+      document.getElementById("statMastered").textContent = masteredCount;
+      document.getElementById("statMasteredBar").style.width = `${Math.round((masteredCount / QUESTIONS.length) * 100)}%`;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("statAttempts").textContent = `(${progress.attempts} pokusů)`;
+      document.getElementById("statStreak").textContent = progress.streak;
+      document.getElementById("statBestStreak").textContent = `max ${progress.bestStreak}`;
+      document.getElementById("statWrongCount").textContent = wrongCount;
+      document.getElementById("statBookmarkedCount").textContent = bookmarkedCount;
+    }
+
+    function recordAnswer(q, isCorrect) {
+      progress.attempts += 1;
+      if (isCorrect) {
+        progress.correctAttempts += 1;
+        progress.streak += 1;
+        if (progress.streak > progress.bestStreak) progress.bestStreak = progress.streak;
+        progress.mastered[q.id] = true;
+        delete progress.wrong[q.id];
+      } else {
+        progress.streak = 0;
+        progress.wrong[q.id] = true;
+      }
+      saveProgress();
+    }
+
+    function toggleBookmark(id) {
+      if (progress.bookmarked[id]) delete progress.bookmarked[id];
+      else progress.bookmarked[id] = true;
+      saveProgress();
+    }
+
+    // ==================== MODE SWITCHING ====================
+    function setMode(mode) {
+      currentMode = mode;
+      document.body.classList.toggle("flashcards-mode", mode === "flashcards");
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mode === mode);
+      });
+      document.querySelectorAll(".view-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById(`view-${mode}`).classList.remove("hidden");
+
+      const showGlobalToolbar = mode === "quiz" || mode === "flashcards" || mode === "browse";
+      document.getElementById("globalToolbar").classList.toggle("hidden", !showGlobalToolbar);
+      document.getElementById("orderControls").classList.toggle("hidden", mode === "browse");
+
+      if (mode === "quiz") startQuizQuestion();
+      if (mode === "flashcards") renderFlashcard();
+      if (mode === "browse") renderBrowse();
+    }
+
+    document.querySelectorAll(".nav-tab").forEach(btn => {
+      btn.addEventListener("click", () => setMode(btn.dataset.mode));
+    });
+
+    // ==================== MODE 1: QUIZ ====================
+    function buildOptionOrder(q) {
+      const indices = q.options.map((_, i) => i);
+      return elShuffleO.checked ? shuffleArray(indices) : indices;
+    }
+
+    function startQuizQuestion() {
+      const container = document.getElementById("quizCard");
+      if (filteredQuestions.length === 0) {
+        container.innerHTML = `
+          <div style="text-align:center; padding:30px 10px;">
+            <h3 style="margin-top:0;">Žádné otázky neodpovídají zvolenému filtru</h3>
+            <p style="color:var(--text-muted);">Zkus změnit okruh nebo filtr nahoře (např. na „Všechny otázky“).</p>
+            <button class="btn btn-primary" onclick="resetFiltersToAll()">Zobrazit všechny otázky</button>
+          </div>`;
+        quizState = null;
+        saveQuizSession();
+        return;
+      }
+      if (quizIndex >= filteredQuestions.length) quizIndex = 0;
+      const q = filteredQuestions[quizIndex];
+      const session = restoredQuizSession;
+      const canRestore = session && session.index === quizIndex && Number(session.currentId) === q.id && session.topic === elFilterTopic.value && session.status === elFilterStatus.value;
+      quizState = canRestore ? {
+        q,
+        optionOrder: Array.isArray(session.optionOrder) && session.optionOrder.length === q.options.length ? session.optionOrder : buildOptionOrder(q),
+        selectedIndices: Array.isArray(session.selectedIndices) ? session.selectedIndices : [],
+        checked: !!session.checked,
+        isCorrect: !!session.isCorrect,
+        openInput: ""
+      } : {
+        q,
+        optionOrder: buildOptionOrder(q),
+        selectedIndices: [],
+        checked: false,
+        isCorrect: false,
+        openInput: ""
+      };
+      restoredQuizSession = null;
+      renderQuizCard();
+    }
+
+    window.resetFiltersToAll = function() {
+      elFilterTopic.value = "all";
+      elFilterStatus.value = "all";
+      refreshFilters(true);
+    };
+
+    function renderQuizCard() {
+      const container = document.getElementById("quizCard");
+      const { q, optionOrder, selectedIndices, checked, isCorrect } = quizState;
+      const qType = getQType(q);
+      const isBookmarked = !!progress.bookmarked[q.id];
+      const isMastered = !!progress.mastered[q.id];
+      const isWrong = !!progress.wrong[q.id];
+
+      let statusBadge = "";
+      if (isMastered) statusBadge = `<span class="badge badge-ok">✓ Zvládnuto</span>`;
+      else if (isWrong) statusBadge = `<span class="badge badge-bad">! K procvičení</span>`;
+
+      let typeBadge = "";
+      if (qType === "multi") typeBadge = `<span class="badge badge-multi">Více správných (${q.correct.length})</span>`;
+      if (qType === "open") typeBadge = `<span class="badge badge-multi">Volná odpověď</span>`;
+
+      let bodyHtml = "";
+      if (qType === "open") {
+        bodyHtml = `
+          <div class="open-answer-box">
+            <input type="text" id="quizOpenInput" placeholder="Napiš svou odpověď..." value="${esc(quizState.openInput)}" ${checked ? "disabled" : ""} autocomplete="off" />
+            ${!checked ? `<button class="btn btn-primary" id="btnQuizCheckOpen">Zkontrolovat</button>` : ""}
+          </div>
+          ${!checked ? `<div style="margin-top:8px;"><button class="btn btn-sm" id="btnQuizRevealOpen">Nevím — ukázat odpověď</button></div>` : ""}
+        `;
+      } else {
+        bodyHtml = `<div class="options-list">`;
+        optionOrder.forEach((origIdx, displayIdx) => {
+          const isSelected = selectedIndices.includes(origIdx);
+          const isTrueOpt = q.correct.includes(origIdx);
+          let cls = "option-btn";
+          if (!checked && isSelected) cls += " selected";
+          if (checked) {
+            if (isTrueOpt && isSelected) cls += " correct";
+            else if (isTrueOpt && !isSelected) cls += " missed";
+            else if (!isTrueOpt && isSelected) cls += " wrong";
+          }
+          bodyHtml += `
+            <button class="${cls}" data-orig-idx="${origIdx}" ${checked ? "disabled" : ""}>
+              <span class="option-key">${LETTERS[displayIdx].toUpperCase()}</span>
+              <span class="option-text">${esc(q.options[origIdx])}</span>
+            </button>
+          `;
+        });
+        bodyHtml += `</div>`;
+        if (qType === "multi" && !checked) {
+          bodyHtml += `<div style="margin-top:12px;"><button class="btn btn-primary" id="btnQuizSubmitMulti" ${selectedIndices.length === 0 ? "disabled" : ""}>Potvrdit výběr (${selectedIndices.length})</button></div>`;
+        }
+      }
+
+      let feedbackHtml = "";
+      if (checked) {
+        if (isCorrect) {
+          feedbackHtml = `<div class="feedback-box ok"><strong>✓ Správně!</strong> ${qType === "open" ? `Odpověď: <code>${esc(q.answer)}</code>` : ""}</div>`;
+        } else {
+          const ansText = qType === "open"
+            ? `<code>${esc(q.answer)}</code>`
+            : q.correct.map(i => esc(q.options[i])).join(" · ");
+          feedbackHtml = `<div class="feedback-box bad"><strong>✕ Chyba.</strong> Správná odpověď: <strong>${ansText}</strong></div>`;
+        }
+      }
+
+      const noteHtml = (checked && q.note) ? `<div class="note-box">📝 <strong>Poznámka z PDF:</strong> ${esc(q.note)}</div>` : "";
+
+      container.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">Otázka #${q.displayId || q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            <span class="badge">${quizIndex + 1} / ${filteredQuestions.length}</span>
+            ${typeBadge}
+            ${statusBadge}
+          </div>
+          <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" id="btnQuizBookmark">
+            ${isBookmarked ? "★ V záložkách" : "☆ Záložka"}
+          </button>
+        </div>
+
+        <h2 class="q-title">${esc(q.q)}</h2>
+        ${bodyHtml}
+        ${feedbackHtml}
+        ${noteHtml}
+
+        <div class="q-footer">
+          <div style="display:flex; gap:8px;">
+            <button class="btn" id="btnQuizPrev" ${quizIndex === 0 ? "disabled" : ""}>← Předchozí</button>
+            <button class="btn" id="btnQuizJump">Skočit na #</button>
+          </div>
+          <div style="display:flex; gap:8px;">
+            ${!checked ? `<button class="btn" id="btnQuizSkip">Přeskočit →</button>` : `<button class="btn btn-primary" id="btnQuizNext">Další otázka →</button>`}
+          </div>
+        </div>
+      `;
+
+      // Bindings
+      document.getElementById("btnQuizBookmark").onclick = () => {
+        toggleBookmark(q.id);
+        renderQuizCard();
+      };
+      document.getElementById("btnQuizPrev").onclick = () => {
+        if (quizIndex > 0) { quizIndex--; startQuizQuestion(); }
+      };
+      document.getElementById("btnQuizJump").onclick = () => {
+        const num = prompt(`Zadej číslo otázky (1–75) nebo pořadí v aktuálním okruhu:`);
+        if (!num) return;
+        const n = parseInt(num, 10);
+        const foundByQuestionNumber = filteredQuestions.findIndex(item => item.id === n);
+        const found = foundByQuestionNumber !== -1 ? foundByQuestionNumber : (n >= 1 && n <= filteredQuestions.length ? n - 1 : -1);
+        if (found !== -1) { quizIndex = found; startQuizQuestion(); }
+        else alert(`Otázka #${n} není v aktuálně vyfiltrovaném seznamu.`);
+      };
+      const skipBtn = document.getElementById("btnQuizSkip");
+      if (skipBtn) skipBtn.onclick = nextQuizQuestion;
+      const nextBtn = document.getElementById("btnQuizNext");
+      if (nextBtn) nextBtn.onclick = nextQuizQuestion;
+
+      if (qType === "open") {
+        const inp = document.getElementById("quizOpenInput");
+        if (inp && !checked) {
+          inp.focus();
+          inp.oninput = (e) => { quizState.openInput = e.target.value; };
+          inp.onkeydown = (e) => { if (e.key === "Enter") checkOpenAnswer(false); };
+        }
+        const chkBtn = document.getElementById("btnQuizCheckOpen");
+        if (chkBtn) chkBtn.onclick = () => checkOpenAnswer(false);
+        const revBtn = document.getElementById("btnQuizRevealOpen");
+        if (revBtn) revBtn.onclick = () => checkOpenAnswer(true);
+      } else {
+        container.querySelectorAll(".option-btn").forEach(btn => {
+          btn.onclick = () => {
+            const origIdx = Number(btn.dataset.origIdx);
+            if (qType === "single") {
+              quizState.selectedIndices = [origIdx];
+              evaluateChoiceQuiz();
+            } else {
+              const pos = quizState.selectedIndices.indexOf(origIdx);
+              if (pos >= 0) quizState.selectedIndices.splice(pos, 1);
+              else quizState.selectedIndices.push(origIdx);
+              renderQuizCard();
+            }
+          };
+        });
+        const multiBtn = document.getElementById("btnQuizSubmitMulti");
+        if (multiBtn) multiBtn.onclick = evaluateChoiceQuiz;
+      }
+      saveQuizSession();
+    }
+
+    function checkOpenAnswer(forceReveal) {
+      const q = quizState.q;
+      const ok = !forceReveal && normalizeText(quizState.openInput) === normalizeText(q.answer);
+      quizState.checked = true;
+      quizState.isCorrect = ok;
+      recordAnswer(q, ok);
+      renderQuizCard();
+    }
+
+    function evaluateChoiceQuiz() {
+      const q = quizState.q;
+      const selSorted = quizState.selectedIndices.slice().sort((a, b) => a - b);
+      const corSorted = q.correct.slice().sort((a, b) => a - b);
+      const ok = selSorted.length === corSorted.length && selSorted.every((v, i) => v === corSorted[i]);
+      quizState.checked = true;
+      quizState.isCorrect = ok;
+      recordAnswer(q, ok);
+      renderQuizCard();
+    }
+
+    function nextQuizQuestion() {
+      if (filteredQuestions.length === 0) return;
+      quizIndex = (quizIndex + 1) % filteredQuestions.length;
+      startQuizQuestion();
+    }
+
+    // ==================== MODE 2: FLASHCARDS ====================
+    const flashcardEl = document.getElementById("flashcardEl");
+    function fitFlashcardHeight() {
+      const front = document.getElementById("fcFront");
+      const back = document.getElementById("fcBack");
+      flashcardEl.style.height = "auto";
+      requestAnimationFrame(() => {
+        const contentHeight = Math.max(front.scrollHeight, back.scrollHeight, 310);
+        flashcardEl.style.height = `${contentHeight}px`;
+      });
+    }
+    window.addEventListener("resize", () => {
+      if (currentMode === "flashcards") fitFlashcardHeight();
+    });
+    flashcardEl.addEventListener("click", (e) => {
+      if (e.target.closest("button")) return;
+      fcFlipped = !fcFlipped;
+      flashcardEl.classList.toggle("flipped", fcFlipped);
+    });
+
+    function renderFlashcard() {
+      const front = document.getElementById("fcFront");
+      const back = document.getElementById("fcBack");
+      const counter = document.getElementById("fcCounter");
+
+      if (filteredQuestions.length === 0) {
+        counter.textContent = "0 / 0";
+        front.innerHTML = `<div class="flashcard-body"><h3>Žádné karty pro tento filtr</h3><button class="btn btn-primary" onclick="resetFiltersToAll()">Zobrazit všechny</button></div>`;
+        back.innerHTML = "";
+        return;
+      }
+
+      if (fcIndex >= filteredQuestions.length) fcIndex = 0;
+      const q = filteredQuestions[fcIndex];
+      fcFlipped = false;
+      flashcardEl.classList.remove("flipped");
+      counter.textContent = `Karta ${fcIndex + 1} / ${filteredQuestions.length} (Otázka #${q.displayId || q.id})`;
+
+      const showOpts = document.getElementById("chkFcShowOptions").checked;
+      const isBookmarked = !!progress.bookmarked[q.id];
+      const rating = progress.fcRating[q.id];
+      const ratingBadge = rating === "good"
+        ? `<span class="badge badge-ok">Umím</span>`
+        : rating === "hard"
+        ? `<span class="badge badge-multi">Těžké</span>`
+        : rating === "again"
+        ? `<span class="badge badge-bad">Zopakovat</span>`
+        : "";
+
+      const optsHtml = (showOpts && q.options.length > 0)
+        ? `<div class="flashcard-hint-list">${q.options.map((o, i) => `<div><strong>${LETTERS[i]}.</strong> ${esc(o)}</div>`).join("")}</div>`
+        : "";
+
+      front.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">#${q.displayId || q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            ${ratingBadge}
+          </div>
+          <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" id="btnFcBookmark">${isBookmarked ? "★" : "☆"}</button>
+        </div>
+        <div class="flashcard-body">
+          <div style="font-size:0.78rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-muted); margin-bottom:8px;">Otázka</div>
+          <div class="flashcard-question">${esc(q.q)}</div>
+          ${optsHtml}
+        </div>
+        <div style="text-align:center; font-size:0.82rem; color:var(--text-muted);">Klikni pro otočení a zobrazení odpovědi</div>
+      `;
+
+      const ansLines = getQType(q) === "open"
+        ? `<div>${esc(q.answer)}</div>`
+        : q.options.map((option, i) => `<div class="flashcard-answer-option ${q.correct.includes(i) ? "is-correct" : ""}"><strong>${LETTERS[i]}.</strong><span>${esc(option)}</span></div>`).join("");
+
+      back.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">#${q.displayId || q.id}</span>
+          <span class="badge badge-ok">Možnosti · správná je zvýrazněná</span>
+          </div>
+          <span></span>
+        </div>
+        <div class="flashcard-body">
+          <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;">${esc(q.q)}</div>
+          <div class="flashcard-answer">${ansLines}</div>
+          ${q.note ? `<div class="note-box" style="text-align:left; max-width:650px; margin:14px auto 0;">📝 ${esc(q.note)}</div>` : ""}
+        </div>
+        <div style="text-align:center; font-size:0.82rem; color:var(--text-muted);">Ohodnoť svou znalost tlačítky níže (1 / 2 / 3)</div>
+      `;
+
+      // The layered faces cannot set the parent's height through normal flow.
+      // Measure both sides so long questions and all choices fit without clipping.
+      fitFlashcardHeight();
+
+      const bmBtn = document.getElementById("btnFcBookmark");
+      if (bmBtn) bmBtn.onclick = (e) => {
+        e.stopPropagation();
+        toggleBookmark(q.id);
+        renderFlashcard();
+      };
+    }
+
+    document.getElementById("chkFcShowOptions").addEventListener("change", renderFlashcard);
+    document.getElementById("fcPrev").addEventListener("click", () => {
+      if (filteredQuestions.length === 0) return;
+      fcIndex = (fcIndex - 1 + filteredQuestions.length) % filteredQuestions.length;
+      renderFlashcard();
+    });
+    document.getElementById("fcNext").addEventListener("click", () => {
+      if (filteredQuestions.length === 0) return;
+      fcIndex = (fcIndex + 1) % filteredQuestions.length;
+      renderFlashcard();
+    });
+
+    function rateFlashcard(rating) {
+      if (filteredQuestions.length === 0) return;
+      const q = filteredQuestions[fcIndex];
+      progress.fcRating[q.id] = rating;
+      if (rating === "good") {
+        progress.mastered[q.id] = true;
+        delete progress.wrong[q.id];
+      } else if (rating === "again") {
+        progress.wrong[q.id] = true;
+      }
+      saveProgress();
+      fcIndex = (fcIndex + 1) % filteredQuestions.length;
+      renderFlashcard();
+    }
+
+    document.getElementById("fcRateAgain").addEventListener("click", () => rateFlashcard("again"));
+    document.getElementById("fcRateHard").addEventListener("click", () => rateFlashcard("hard"));
+    document.getElementById("fcRateGood").addEventListener("click", () => rateFlashcard("good"));
+
+    // ==================== MODE 3: EXAM ====================
+    let examSession = null;
+    let examInterval = null;
+
+    document.getElementById("btnStartExam").addEventListener("click", startExam);
+    document.getElementById("btnCancelExam").addEventListener("click", () => {
+      if (!confirm("Opravdu chceš ukončit rozdělaný test?")) return;
+      clearInterval(examInterval);
+      examSession = null;
+      document.getElementById("examRunning").classList.add("hidden");
+      document.getElementById("examResults").classList.add("hidden");
+      document.getElementById("examSetup").classList.remove("hidden");
+    });
+    document.getElementById("btnSubmitExam").addEventListener("click", () => finishExam(false));
+
+    function startExam() {
+      const count = parseInt(document.getElementById("examCount").value, 10);
+      const topic = document.getElementById("examTopic").value;
+      const source = document.getElementById("examSource").value;
+      const mins = parseInt(document.getElementById("examTimer").value, 10);
+
+      let pool = QUESTIONS.filter(q => topic === "all" || q.topic === topic);
+      if (source === "random") {
+        pool = shuffleArray(pool);
+      } else if (source === "weak") {
+        const weak = shuffleArray(pool.filter(q => progress.wrong[q.id]));
+        const unseen = shuffleArray(pool.filter(q => !progress.wrong[q.id] && !progress.mastered[q.id]));
+        const rest = shuffleArray(pool.filter(q => progress.mastered[q.id] && !progress.wrong[q.id]));
+        pool = [...weak, ...unseen, ...rest];
+      }
+      const selected = pool.slice(0, Math.min(count, pool.length));
+      if (selected.length === 0) { alert("Žádné otázky v tomto okruhu."); return; }
+
+      examSession = {
+        questions: selected,
+        optionOrders: selected.map(q => shuffleArray(q.options.map((_, i) => i))),
+        answers: selected.map(q => getQType(q) === "open" ? "" : []),
+        flagged: {},
+        current: 0,
+        secondsLeft: mins > 0 ? mins * 60 : null,
+        startedAt: Date.now()
+      };
+
+      document.getElementById("examSetup").classList.add("hidden");
+      document.getElementById("examResults").classList.add("hidden");
+      document.getElementById("examRunning").classList.remove("hidden");
+
+      clearInterval(examInterval);
+      updateExamClock();
+      if (examSession.secondsLeft !== null) {
+        examInterval = setInterval(() => {
+          examSession.secondsLeft -= 1;
+          updateExamClock();
+          if (examSession.secondsLeft <= 0) {
+            clearInterval(examInterval);
+            finishExam(true);
+          }
+        }, 1000);
+      }
+      renderExamQuestion();
+    }
+
+    function updateExamClock() {
+      const el = document.getElementById("examClock");
+      if (!examSession || examSession.secondsLeft === null) {
+        el.textContent = "Bez limitu";
+        return;
+      }
+      const s = Math.max(0, examSession.secondsLeft);
+      const m = Math.floor(s / 60);
+      const rem = s % 60;
+      el.textContent = `${String(m).padStart(2, "0")}:${String(rem).padStart(2, "0")}`;
+      el.className = s < 60 ? "badge badge-bad" : "badge badge-primary";
+    }
+
+    function renderExamQuestion() {
+      const idx = examSession.current;
+      const q = examSession.questions[idx];
+      const qType = getQType(q);
+      const ans = examSession.answers[idx];
+      const order = examSession.optionOrders[idx];
+      const isFlagged = !!examSession.flagged[idx];
+
+      let bodyHtml = "";
+      if (qType === "open") {
+        bodyHtml = `
+          <div class="open-answer-box">
+            <input type="text" id="examOpenInput" placeholder="Napiš svou odpověď..." value="${esc(ans)}" autocomplete="off" />
+          </div>`;
+      } else {
+        bodyHtml = `<div class="options-list">` + order.map((origIdx, dIdx) => {
+          const isSel = ans.includes(origIdx);
+          return `
+            <button class="option-btn ${isSel ? "selected" : ""}" data-orig-idx="${origIdx}">
+              <span class="option-key">${LETTERS[dIdx].toUpperCase()}</span>
+              <span class="option-text">${esc(q.options[origIdx])}</span>
+            </button>`;
+        }).join("") + `</div>`;
+      }
+
+      const card = document.getElementById("examQuestionCard");
+      card.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">Testová otázka ${idx + 1} / ${examSession.questions.length}</span>
+            <span class="badge">Originál #${q.displayId || q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            ${qType === "multi" ? `<span class="badge badge-multi">Vyber ${q.correct.length} možnosti</span>` : ""}
+          </div>
+          <button class="btn btn-sm ${isFlagged ? "btn-warn" : ""}" id="btnExamFlag">${isFlagged ? "⚑ Označeno" : "⚐ Označit"}</button>
+        </div>
+        <h2 class="q-title">${esc(q.q)}</h2>
+        ${bodyHtml}
+        <div class="q-footer">
+          <button class="btn" id="btnExamPrev" ${idx === 0 ? "disabled" : ""}>← Předchozí</button>
+          <button class="btn btn-primary" id="btnExamNext" ${idx === examSession.questions.length - 1 ? "disabled" : ""}>Další →</button>
+        </div>
+      `;
+
+      document.getElementById("btnExamFlag").onclick = () => {
+        examSession.flagged[idx] = !examSession.flagged[idx];
+        renderExamQuestion();
+      };
+      document.getElementById("btnExamPrev").onclick = () => {
+        if (idx > 0) { examSession.current--; renderExamQuestion(); }
+      };
+      document.getElementById("btnExamNext").onclick = () => {
+        if (idx < examSession.questions.length - 1) { examSession.current++; renderExamQuestion(); }
+      };
+
+      if (qType === "open") {
+        const inp = document.getElementById("examOpenInput");
+        inp.oninput = (e) => {
+          examSession.answers[idx] = e.target.value;
+          renderExamNavGrid();
+        };
+      } else {
+        card.querySelectorAll(".option-btn").forEach(btn => {
+          btn.onclick = () => {
+            const origIdx = Number(btn.dataset.origIdx);
+            if (qType === "single") {
+              examSession.answers[idx] = [origIdx];
+            } else {
+              const pos = examSession.answers[idx].indexOf(origIdx);
+              if (pos >= 0) examSession.answers[idx].splice(pos, 1);
+              else examSession.answers[idx].push(origIdx);
+            }
+            renderExamQuestion();
+          };
+        });
+      }
+      renderExamNavGrid();
+    }
+
+    function renderExamNavGrid() {
+      const grid = document.getElementById("examNavGrid");
+      grid.innerHTML = examSession.questions.map((q, i) => {
+        const ans = examSession.answers[i];
+        const hasAns = getQType(q) === "open" ? ans.trim().length > 0 : ans.length > 0;
+        let cls = "exam-dot";
+        if (i === examSession.current) cls += " current";
+        if (examSession.flagged[i]) cls += " flagged";
+        else if (hasAns) cls += " answered";
+        return `<button class="${cls}" data-i="${i}">${i + 1}</button>`;
+      }).join("");
+      grid.querySelectorAll(".exam-dot").forEach(d => {
+        d.onclick = () => { examSession.current = Number(d.dataset.i); renderExamQuestion(); };
+      });
+    }
+
+    function finishExam(timedOut) {
+      if (!examSession) return;
+      if (!timedOut) {
+        const unanswered = examSession.questions.filter((q, i) => {
+          const ans = examSession.answers[i];
+          return getQType(q) === "open" ? ans.trim().length === 0 : ans.length === 0;
+        }).length;
+        if (unanswered > 0 && !confirm(`Máš ještě ${unanswered} nezodpovězených otázek. Opravdu odevzdat test?`)) return;
+      }
+      clearInterval(examInterval);
+
+      let correctCount = 0;
+      const details = examSession.questions.map((q, i) => {
+        const qType = getQType(q);
+        const ans = examSession.answers[i];
+        let ok = false;
+        if (qType === "open") {
+          ok = normalizeText(ans) === normalizeText(q.answer);
+        } else {
+          const a = ans.slice().sort((x, y) => x - y);
+          const c = q.correct.slice().sort((x, y) => x - y);
+          ok = a.length === c.length && a.every((v, idx) => v === c[idx]);
+        }
+        if (ok) correctCount++;
+        recordAnswer(q, ok);
+        return { q, ans, ok };
+      });
+
+      const pct = Math.round((correctCount / examSession.questions.length) * 100);
+      const elapsed = Math.round((Date.now() - examSession.startedAt) / 1000);
+      const mins = Math.floor(elapsed / 60);
+      const secs = elapsed % 60;
+
+      document.getElementById("examRunning").classList.add("hidden");
+      const resEl = document.getElementById("examResults");
+      resEl.classList.remove("hidden");
+
+      const pass = pct >= 70;
+      resEl.innerHTML = `
+        <div class="card" style="margin-bottom:16px;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+            <div>
+              <span class="badge ${pass ? "badge-ok" : "badge-bad"}">${pass ? "✓ SPLNĚNO (≥ 70 %)" : "✕ NESPLNĚNO (< 70 %)"}</span>
+              <h2 style="margin:8px 0 4px;">Výsledek testu: ${correctCount} / ${examSession.questions.length} (${pct} %)</h2>
+              <p style="margin:0; color:var(--text-muted);">Čas: ${mins} min ${secs} s · Chybné otázky byly uloženy do filtru „Chybované / k zopakování“.</p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button class="btn btn-sm" id="btnExamFilterWrong">Zobrazit jen chyby (${examSession.questions.length - correctCount})</button>
+              <button class="btn btn-primary" id="btnExamNew">Nový test</button>
+            </div>
+          </div>
+        </div>
+        <div class="browse-list" id="examReviewList"></div>
+      `;
+
+      function renderReview(onlyWrong) {
+        const listEl = document.getElementById("examReviewList");
+        const items = onlyWrong ? details.filter(d => !d.ok) : details;
+        if (items.length === 0) {
+          listEl.innerHTML = `<div class="card">🎉 Žádné chyby! Všechno správně.</div>`;
+          return;
+        }
+        listEl.innerHTML = items.map(({ q, ans, ok }) => {
+          const qType = getQType(q);
+          let userTxt = "";
+          if (qType === "open") userTxt = ans.trim() ? ans : "(bez odpovědi)";
+          else userTxt = ans.length ? ans.map(i => `${LETTERS[i]}. ${q.options[i]}`).join(" | ") : "(bez odpovědi)";
+          const corTxt = qType === "open"
+            ? q.answer
+            : q.correct.map(i => `${LETTERS[i]}. ${q.options[i]}`).join(" | ");
+          return `
+            <div class="browse-item" style="border-left:4px solid ${ok ? "var(--success)" : "var(--danger)"};">
+              <div class="q-meta" style="margin-bottom:6px;">
+                <div class="q-badges">
+                  <span class="badge badge-primary">#${q.displayId || q.id}</span>
+                  <span class="badge ${ok ? "badge-ok" : "badge-bad"}">${ok ? "Správně" : "Chyba"}</span>
+                </div>
+              </div>
+              <strong>${esc(q.q)}</strong>
+              <div style="margin-top:8px; font-size:0.9rem;">
+                <div>Tvoje odpověď: <span style="color:${ok ? "var(--success)" : "var(--danger)"}; font-weight:600;">${esc(userTxt)}</span></div>
+                ${!ok ? `<div>Správně: <span style="color:var(--success); font-weight:700;">${esc(corTxt)}</span></div>` : ""}
+              </div>
+              ${q.note ? `<div class="note-box">📝 ${esc(q.note)}</div>` : ""}
+            </div>`;
+        }).join("");
+      }
+
+      renderReview(false);
+      let showingOnlyWrong = false;
+      document.getElementById("btnExamFilterWrong").onclick = (e) => {
+        showingOnlyWrong = !showingOnlyWrong;
+        e.target.textContent = showingOnlyWrong ? "Zobrazit všechny otázky" : `Zobrazit jen chyby (${examSession.questions.length - correctCount})`;
+        renderReview(showingOnlyWrong);
+      };
+      document.getElementById("btnExamNew").onclick = () => {
+        resEl.classList.add("hidden");
+        document.getElementById("examSetup").classList.remove("hidden");
+      };
+      examSession = null;
+    }
+
+    // ==================== MODE 4: BROWSE ALL ====================
+    const elBrowseSearch = document.getElementById("browseSearch");
+    const elHideAnswers = document.getElementById("chkHideAnswers");
+    elBrowseSearch.addEventListener("input", renderBrowse);
+    elHideAnswers.addEventListener("change", () => {
+      document.getElementById("browseList").classList.toggle("answers-hidden", elHideAnswers.checked);
+    });
+
+    function renderBrowse() {
+      const list = getFilteredList(elFilterTopic.value, elFilterStatus.value, false);
+      const query = normalizeText(elBrowseSearch.value);
+      const finalItems = query
+        ? list.filter(q => {
+            const hay = normalizeText(`${q.displayId || q.id} ${q.q} ${q.options.join(" ")} ${q.answer || ""} ${q.note || ""}`);
+            return hay.includes(query);
+          })
+        : list;
+
+      document.getElementById("browseCountInfo").textContent = `Zobrazeno ${finalItems.length} z ${QUESTIONS.length} otázek.`;
+      const listEl = document.getElementById("browseList");
+      listEl.classList.toggle("answers-hidden", elHideAnswers.checked);
+
+      listEl.innerHTML = finalItems.map(q => {
+        const qType = getQType(q);
+        const isBookmarked = !!progress.bookmarked[q.id];
+        let ansHtml = "";
+        if (qType === "open") {
+          ansHtml = `<div style="margin-top:8px;">Odpověď: <strong class="open-reveal" style="color:var(--success);">${esc(q.answer)}</strong></div>`;
+        } else {
+          ansHtml = `<ul class="browse-opts">${q.options.map((opt, idx) => {
+            const isCor = q.correct.includes(idx);
+            return `<li class="browse-opt ${isCor ? "is-correct" : ""}"><strong>${LETTERS[idx]}.</strong> ${esc(opt)}</li>`;
+          }).join("")}</ul>`;
+        }
+        return `
+          <article class="browse-item">
+            <div class="q-meta" style="margin-bottom:8px;">
+              <div class="q-badges">
+                <span class="badge badge-primary">#${q.displayId || q.id}</span>
+                <span class="badge">${esc(TOPICS[q.topic])}</span>
+                ${qType === "multi" ? `<span class="badge badge-multi">Více odpovědí</span>` : ""}
+                ${progress.mastered[q.id] ? `<span class="badge badge-ok">Zvládnuto</span>` : ""}
+                ${progress.wrong[q.id] ? `<span class="badge badge-bad">K procvičení</span>` : ""}
+              </div>
+              <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" onclick="toggleBookmark(${q.id}); renderBrowse();">${isBookmarked ? "★" : "☆"}</button>
+            </div>
+            <div style="font-weight:700;">${esc(q.q)}</div>
+            ${ansHtml}
+            ${q.note ? `<div class="note-box">📝 ${esc(q.note)}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    // ==================== STATS MODAL & THEME & KEYS ====================
+    const statsModal = document.getElementById("statsModal");
+    document.getElementById("btnStatsModal").addEventListener("click", () => {
+      const container = document.getElementById("topicBreakdown");
+      container.innerHTML = Object.entries(TOPICS).map(([key, label]) => {
+        const qs = QUESTIONS.filter(q => q.topic === key);
+        const done = qs.filter(q => progress.mastered[q.id]).length;
+        const pct = Math.round((done / qs.length) * 100);
+        return `
+          <div style="margin-bottom:10px;">
+            <div style="display:flex; justify-content:space-between; font-size:0.88rem; font-weight:600;">
+              <span>${esc(label)}</span>
+              <span>${done} / ${qs.length} (${pct} %)</span>
+            </div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:${pct}%;"></div></div>
+          </div>`;
+      }).join("");
+      statsModal.classList.remove("hidden");
+    });
+    document.getElementById("btnCloseStats").addEventListener("click", () => statsModal.classList.add("hidden"));
+    statsModal.addEventListener("click", (e) => { if (e.target === statsModal) statsModal.classList.add("hidden"); });
+
+    document.getElementById("btnExportProgress").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(progress, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "hry-postup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("inputImportProgress").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(reader.result);
+          progress = Object.assign(defaultProgress(), data);
+          saveProgress();
+          refreshFilters(false);
+          alert("Postup byl úspěšně importován.");
+        } catch {
+          alert("Neplatný JSON soubor.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("btnResetProgress").addEventListener("click", () => {
+      if (!confirm("Opravdu chceš smazat celý postup, chyby a záložky?")) return;
+      progress = defaultProgress();
+      saveProgress();
+      refreshFilters(true);
+      statsModal.classList.add("hidden");
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", (e) => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+
+      if (currentMode === "quiz" && quizState) {
+        const q = quizState.q;
+        const qType = getQType(q);
+        const keyMap = { "1": 0, "2": 1, "3": 2, "4": 3, "a": 0, "b": 1, "c": 2, "d": 3 };
+        const k = e.key.toLowerCase();
+        if (k in keyMap && !quizState.checked && qType !== "open") {
+          const idx = keyMap[k];
+          if (idx < quizState.optionOrder.length) {
+            const origIdx = quizState.optionOrder[idx];
+            if (qType === "single") {
+              quizState.selectedIndices = [origIdx];
+              evaluateChoiceQuiz();
+            } else {
+              const pos = quizState.selectedIndices.indexOf(origIdx);
+              if (pos >= 0) quizState.selectedIndices.splice(pos, 1);
+              else quizState.selectedIndices.push(origIdx);
+              renderQuizCard();
+            }
+          }
+        } else if (e.key === "Enter") {
+          if (!quizState.checked && qType === "multi" && quizState.selectedIndices.length > 0) {
+            evaluateChoiceQuiz();
+          } else if (quizState.checked) {
+            nextQuizQuestion();
+          }
+        } else if (k === "b") {
+          toggleBookmark(q.id);
+          renderQuizCard();
+        }
+      } else if (currentMode === "flashcards") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          fcFlipped = !fcFlipped;
+          flashcardEl.classList.toggle("flipped", fcFlipped);
+        } else if (e.key === "ArrowRight") {
+          document.getElementById("fcNext").click();
+        } else if (e.key === "ArrowLeft") {
+          document.getElementById("fcPrev").click();
+        } else if (e.key === "1") {
+          rateFlashcard("again");
+        } else if (e.key === "2") {
+          rateFlashcard("hard");
+        } else if (e.key === "3") {
+          rateFlashcard("good");
+        }
+      }
+    });
+
+    // Global Filter Listeners
+    elFilterTopic.addEventListener("change", () => refreshFilters(true));
+    elFilterStatus.addEventListener("change", () => refreshFilters(true));
+    elShuffleQ.addEventListener("change", () => refreshFilters(true));
+    elShuffleO.addEventListener("change", () => {
+      if (currentMode === "quiz") startQuizQuestion();
+    });
+
+    // Boot
+    populateTopicSelects();
+    updateStatsUI();
+    if (restoreQuizSession()) {
+      updateStatsUI();
+      startQuizQuestion();
+    } else {
+      refreshFilters(true);
+    }
+  </script>
+</body>
+</html>
