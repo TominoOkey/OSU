@@ -18,16 +18,29 @@
     footer { max-width:1080px; margin:auto; padding:0 20px 30px; color:var(--muted); font-size:.85rem; }
     @media(max-width:850px) { .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:600px) { .site-nav-inner { padding:8px 10px; flex-wrap:wrap; } .site-nav-controls { width:100%; } .site-nav-controls .site-nav-links { flex:1; width:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } .site-nav-controls .site-nav-links a { text-align:center; padding:8px 5px; font-size:.82rem; } main { padding:40px 14px; } .cards { grid-template-columns:1fr; gap:12px; } .card { min-height:190px; padding:20px; } footer { padding:0 14px 24px; } }
-  </style>
+  
+    .site-nav-menu-toggle { display:none; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.15rem; line-height:1; cursor:pointer; }
+    .site-nav-menu-toggle:hover { background:var(--surface-2, #f0f4f8); }
+    @media(max-width:760px) {
+      .site-nav { position:relative; z-index:50; }
+      .site-nav-inner { flex-wrap:nowrap; }
+      .site-nav-controls { position:relative; width:auto; margin-left:auto; flex-wrap:nowrap; justify-content:flex-end; }
+      .site-nav-menu-toggle { display:inline-flex; align-items:center; justify-content:center; }
+      .site-nav-controls .site-nav-links { display:none; position:absolute; top:calc(100% + 8px); right:0; z-index:60; width:min(340px, calc(100vw - 20px)); flex-direction:column; gap:3px; padding:8px; background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow, 0 4px 20px rgba(15,23,42,.06)); }
+      .site-nav-controls[data-nav-open="true"] .site-nav-links { display:flex; }
+      .site-nav-controls .site-nav-links a { flex:none; width:100%; text-align:left; padding:10px 12px; font-size:.94rem; }
+    }
+</style>
 </head>
 <body>
-  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><div class="site-nav-links"><a href="index.html" aria-current="page">Domů</a><a href="ANA.html">Anatomie</a><a href="PPO.html">První pomoc</a><a href="HTK.html">Historie TK</a><a href="HRY.html">Základy SH1</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Zapnout tmavý režim" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
+  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><button class="site-nav-menu-toggle" id="siteNavMenuToggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false" aria-controls="siteNavLinks">☰</button><div class="site-nav-links" id="siteNavLinks"><a href="index.html" aria-current="page">Domů</a><a href="ANA.html">Anatomie</a><a href="HTK.html">Historie TK</a><a href="PPO.html">První pomoc</a><a href="SML.html">Management a legislativa</a><a href="HRY.html">Sportovní hry</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Zapnout tmavý režim" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
   <main>
     <div class="eyebrow">Studijní web</div>
     <h1>Vyber si, co chceš procvičovat</h1>
     <p class="intro">Učební materiály máš přehledně na jednom místě. Otevři si anatomii, první pomoc, historii tělesné kultury nebo přehled pravidel her.</p>
     <section class="cards" aria-label="Studijní materiály">
       <a class="card" href="ANA.html"><span class="icon">🦴</span><h2>Anatomie</h2><p>233 otázek z anatomie. Procvičování, flashcards, testy a přehled otázek.</p><span class="go">Otevřít anatomii →</span></a>
+      <a class="card" href="SML.html"><span class="icon">🏅</span><h2>Sportovní management a legislativa ve sportu (SML)</h2><p>150 otázek ze sportovního managementu a sportovního práva. Procvičování, flashcards, testy a přehled otázek.</p><span class="go">Otevřít SML →</span></a>
       <a class="card" href="PPO.html"><span class="icon">🩹</span><h2>První pomoc (PPO)</h2><p>100 otázek z materiálu PPO. Uč se pomocí flashcards, kvízů nebo testů.</p><span class="go">Otevřít první pomoc →</span></a>
       <a class="card" href="HTK.html"><span class="icon">🏛️</span><h2>Historie tělesné kultury</h2><p>252 studijních karet z historie tělesné kultury, včetně režimu výběru odpovědí A–D.</p><span class="go">Otevřít historii TK →</span></a>
       <a class="card" href="HRY.html"><span class="icon">🏐</span><h2>Volejbal a basketbal</h2><p>Pravidla obou her a přehled toho, co znamenají znamení rozhodčích.</p><span class="go">Otevřít hry →</span></a>

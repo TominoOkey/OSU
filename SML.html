@@ -1,0 +1,4388 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="navbar.js"></script>
+  <title>Sportovní management a legislativa ve sportu (SML) — Procvičování 150 otázek</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f7f9;
+      --surface: #ffffff;
+      --surface-2: #f0f4f8;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #dbe3ec;
+      --primary: #0f766e;
+      --primary-hover: #0d625b;
+      --primary-soft: #ccfbf1;
+      --primary-soft-text: #115e59;
+      --accent: #2563eb;
+      --success: #16a34a;
+      --success-soft: #dcfce7;
+      --success-border: #86efac;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --danger-border: #fca5a5;
+      --warn: #d97706;
+      --warn-soft: #fef3c7;
+      --warn-border: #fcd34d;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b1118;
+      --surface: #131c26;
+      --surface-2: #1a2634;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border: #263545;
+      --primary: #14b8a6;
+      --primary-hover: #2dd4bf;
+      --primary-soft: rgba(20, 184, 166, 0.16);
+      --primary-soft-text: #5eead4;
+      --accent: #60a5fa;
+      --success: #22c55e;
+      --success-soft: rgba(34, 197, 94, 0.16);
+      --success-border: rgba(34, 197, 94, 0.45);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.16);
+      --danger-border: rgba(248, 113, 113, 0.45);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --warn-border: rgba(251, 191, 36, 0.4);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    /* Layout */
+    .topbar {
+      position: relative;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #0ea5e9);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .nav-tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .nav-tab:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .nav-tab.active {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: rgba(20, 184, 166, 0.25);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+
+    .icon-btn:hover {
+      background: var(--surface-2);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 18px 60px;
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .stat-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-top: 3px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .stat-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .progress-bar-wrap {
+      width: 100%;
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), #10b981);
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Filter Bar */
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .topic-picker {
+      position: relative;
+      display: inline-block;
+      min-width: 220px;
+      z-index: 20;
+    }
+
+    .topic-picker[open] { z-index: 80; }
+    .topic-picker > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      cursor: pointer;
+      font-size: .9rem;
+    }
+    .topic-picker > summary::-webkit-details-marker { display: none; }
+    .topic-picker > summary::after { content: "⌄"; color: var(--text-muted); font-size: 1.1rem; }
+    .topic-picker-value { color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .topic-picker-panel {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      width: min(340px, calc(100vw - 36px));
+      max-height: min(360px, 55vh);
+      overflow: auto;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .topic-picker-options { display: grid; gap: 2px; }
+    .topic-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 42px;
+      padding: 7px 9px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .topic-option:hover { background: var(--surface-2); }
+    .topic-option-all { border-bottom: 1px solid var(--border); margin-bottom: 4px; padding-bottom: 9px; font-weight: 600; }
+    .topic-option input { width: 18px; height: 18px; flex: 0 0 auto; accent-color: var(--primary); }
+    .topic-option-name { flex: 1; }
+    .topic-option-count { color: var(--text-muted); font-size: .82rem; }
+    .topic-picker-hint { margin: 7px 8px 4px; color: var(--text-muted); font-size: .8rem; }
+    .topic-picker-exam { display: block; width: 100%; margin-top: 6px; }
+    .topic-picker-exam .topic-picker-panel { width: min(340px, 100%); }
+    @media (max-width: 600px) {
+      .topic-picker { min-width: 0; width: 100%; }
+      .topic-picker-panel { width: min(360px, calc(100vw - 38px)); }
+      .topic-picker-exam .topic-picker-panel { width: 100%; }
+    }
+
+    select, .input-text {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    select:focus, .input-text:focus {
+      border-color: var(--primary);
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-2);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-success {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .btn-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-danger {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+    }
+
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.82rem;
+    }
+
+    /* Panels */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Question Header & Badges */
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--surface-2);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-primary {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: transparent;
+    }
+
+    .badge-multi {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .badge-ok {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success-border);
+    }
+
+    .badge-bad {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    .q-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin: 0 0 18px;
+      line-height: 1.45;
+    }
+
+    /* Options */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-2);
+      border: 2px solid transparent;
+      border-radius: 11px;
+      padding: 13px 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.14s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent);
+      background: rgba(37, 99, 235, 0.08);
+    }
+
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .option-btn.missed {
+      border-color: var(--success);
+      border-style: dashed;
+      background: var(--success-soft);
+    }
+
+    .option-key {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .option-btn.selected .option-key {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .option-btn.correct .option-key,
+    .option-btn.missed .option-key {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .option-btn.wrong .option-key {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    .option-text {
+      flex: 1;
+      padding-top: 2px;
+    }
+
+    /* Open Question Input */
+    .open-answer-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .open-answer-box input {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: var(--surface-2);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .open-answer-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* Feedback / PDF Note */
+    .feedback-box {
+      margin-top: 16px;
+      padding: 13px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+
+    .feedback-box.ok {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+    }
+
+    .feedback-box.bad {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+
+    .note-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      font-size: 0.88rem;
+    }
+
+    .q-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Flashcard 3D */
+    .flashcard-stage {
+      perspective: 1200px;
+      margin: 10px 0 18px;
+    }
+
+    .flashcard {
+      position: relative;
+      min-height: 310px;
+      cursor: pointer;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.2, 0.85, 0.35, 1);
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: visible;
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      border-color: var(--primary);
+    }
+
+    .flashcard-body {
+      margin: auto 0;
+      text-align: center;
+      padding: 14px 0;
+    }
+
+    .flashcard-question {
+      font-size: 1.24rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .flashcard-answer {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--success);
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      padding: 14px 18px;
+      border-radius: 12px;
+      display: block;
+      max-width: 100%;
+      text-align: left;
+    }
+
+    .flashcard-answer-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.96rem;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .flashcard-answer-option + .flashcard-answer-option { margin-top: 3px; }
+    .flashcard-answer-option.is-correct {
+      color: var(--success);
+      background: var(--surface);
+      font-weight: 700;
+    }
+    .flashcard-answer-option strong { flex: 0 0 1.5em; }
+    .flashcard-answer-option span,
+    .flashcard-hint-list > div { min-width: 0; overflow-wrap: anywhere; }
+
+    .flashcard-hint-list {
+      text-align: left;
+      margin: 12px auto 0;
+      max-width: 680px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 14px 10px 36px; }
+      #view-flashcards .toolbar { padding: 11px; gap: 9px; }
+      #view-flashcards .toolbar-group { width: 100%; justify-content: space-between; gap: 8px; }
+      #view-flashcards .toolbar-group label { flex: 1 1 100%; }
+      #view-flashcards .toolbar-group .btn { flex: 1; min-height: 42px; }
+      .flashcard { min-height: 390px; }
+      .flashcard-face { padding: 16px 13px; border-radius: 14px; }
+      .flashcard-body { margin: 8px 0; padding: 8px 0; }
+      .flashcard-question { font-size: 1.08rem; line-height: 1.4; }
+      .flashcard-answer { padding: 10px; }
+      .flashcard-hint-list { padding: 10px; font-size: 0.86rem; }
+      #view-flashcards > .card { padding: 14px; }
+      #view-flashcards > .card > div:last-child { width: 100%; }
+      #view-flashcards > .card > div:last-child .btn { flex: 1 1 100%; min-height: 44px; }
+      #view-flashcards .kbd-hint { line-height: 1.6; }
+    }
+
+    /* Exam Grid */
+    .exam-layout {
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .exam-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .exam-q-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+      gap: 6px;
+      max-height: 400px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .exam-dot {
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .exam-dot.current {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+    }
+
+    .exam-dot.answered {
+      background: var(--primary-soft);
+      color: var(--primary-soft-text);
+      border-color: var(--primary);
+    }
+
+    .exam-dot.flagged {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    /* Browse Table / List */
+    .browse-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .browse-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .browse-opts {
+      margin: 10px 0 0;
+      padding-left: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+
+    .browse-opt {
+      padding: 7px 11px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      font-size: 0.91rem;
+    }
+
+    .browse-opt.is-correct {
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      font-weight: 600;
+    }
+
+    .answers-hidden .browse-opt.is-correct {
+      background: var(--surface-2);
+      border: none;
+      font-weight: 400;
+    }
+
+    .answers-hidden .note-box {
+      display: none !important;
+    }
+
+    .answers-hidden .open-reveal {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.15s;
+    }
+
+    .answers-hidden .open-reveal:hover {
+      filter: blur(0);
+    }
+
+    .kbd-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    kbd {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 0.75rem;
+      font-family: monospace;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: grid;
+      place-items: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 10mm; }
+      html, body { background: #fff !important; color: #000 !important; font-size: 9pt; }
+      .topbar, .toolbar, .stats-grid, .no-print, #view-quiz, #view-flashcards, #view-exam,
+      #view-global-placeholder { display: none !important; }
+      .container { max-width: none; margin: 0; padding: 0; }
+      #view-browse, #view-browse.hidden { display: block !important; }
+      #browseCountInfo { display: none !important; }
+      .browse-list { display: block; }
+      .browse-item {
+        display: block;
+        break-inside: auto;
+        page-break-inside: auto;
+        border: 0;
+        border-bottom: 1px solid #bbb;
+        border-radius: 0;
+        padding: 5px 0;
+        margin: 0;
+        box-shadow: none;
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .browse-item .q-meta { margin-bottom: 2px !important; gap: 3px; }
+      .browse-item .q-badges { gap: 3px; }
+      .browse-item .badge { padding: 0; border: 0; font-size: 7pt; color: #333 !important; background: transparent !important; }
+      .browse-item .btn { display: none !important; }
+      .browse-opts { grid-template-columns: 1fr 1fr; gap: 1px 8px; margin-top: 3px; }
+      .browse-opt, .browse-opt.is-correct, .answers-hidden .browse-opt.is-correct {
+        padding: 1px 0;
+        border: 0;
+        border-radius: 0;
+        font-size: 8pt;
+        background: transparent !important;
+        color: #000 !important;
+      }
+      .browse-opt.is-correct { font-weight: 700; }
+      .note-box { margin-top: 3px; padding: 3px 5px; font-size: 7.5pt; }
+      .answers-hidden .open-reveal { filter: none; }
+    }
+
+    @media (max-width: 720px) {
+      .topbar { position: static; }
+      .topbar-inner { padding: 10px 12px; gap: 9px; }
+      .brand { flex: 1 1 auto; min-width: 0; }
+      .brand h1 { font-size: 0.98rem; }
+      .brand p { font-size: 0.72rem; }
+      .nav-tabs { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+      .nav-tab { padding: 9px 7px; font-size: 0.82rem; }
+      .topbar-actions { margin-left: auto; }
+      .container { padding: 14px 10px 36px; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .stat-card { padding: 10px; }
+      .stat-value { font-size: 1.2rem; }
+      .toolbar { padding: 11px; gap: 9px; }
+      .toolbar-group { width: 100%; gap: 8px; }
+      .toolbar-group select, .toolbar-group .input-text { flex: 1 1 100%; width: 100%; min-width: 0 !important; }
+      .card { padding: 15px; }
+      .q-title { font-size: 1.05rem; }
+      .option-btn { padding: 11px; gap: 9px; min-height: 46px; }
+      .q-footer { margin-top: 14px; padding-top: 12px; }
+      .q-footer .btn { flex: 1 1 100%; min-height: 44px; }
+      .exam-layout { grid-template-columns: minmax(0, 1fr); }
+      #view-exam .card { min-width: 0; }
+      #view-exam .exam-q-grid { grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); }
+      .browse-item { padding: 13px; }
+      .browse-opts { gap: 5px; }
+      .browse-opt { padding: 7px 8px; overflow-wrap: anywhere; }
+      #view-browse .toolbar-group { flex-wrap: wrap; }
+      #view-browse .toolbar-group .btn { min-height: 42px; }
+      #view-flashcards .toolbar { padding: 11px; gap: 9px; }
+      #view-flashcards .toolbar-group { justify-content: space-between; }
+      #view-flashcards .toolbar-group label { flex: 1 1 100%; }
+      #view-flashcards .toolbar-group .btn { flex: 1; min-height: 42px; }
+      /* Let the card grow to fit long questions and all four answer choices. */
+      .flashcard { min-height: 310px; height: auto; max-height: none; }
+      .flashcard-face { padding: 14px 12px; border-radius: 14px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+      .flashcard-body { margin: 8px 0; padding: 8px 0; }
+      .flashcard-question { font-size: 1.08rem; line-height: 1.4; }
+      .flashcard-answer { padding: 10px; }
+      .flashcard-hint-list { padding: 10px; font-size: 0.86rem; }
+      #view-flashcards > .card { padding: 14px; }
+      #view-flashcards > .card > div:last-child { width: 100%; }
+      #view-flashcards > .card > div:last-child { flex: 1 1 100%; }
+      #view-flashcards > .card > div:last-child .btn { flex: 1 1 0; min-height: 44px; padding: 8px 5px; font-size: .78rem; }
+      #view-flashcards .kbd-hint { line-height: 1.6; }
+      body.flashcards-mode .stats-grid { display: none; }
+      body.flashcards-mode .container { padding-top: 8px; }
+      body.flashcards-mode #view-flashcards .toolbar { margin-bottom: 8px !important; }
+      body.flashcards-mode .flashcard-stage { margin: 6px 0 8px; }
+      body.flashcards-mode #view-flashcards > .card { padding: 9px; gap: 6px !important; }
+      body.flashcards-mode #view-flashcards > .card .kbd-hint { display: none; }
+      body.flashcards-mode #view-flashcards > .card > div:last-child { flex-wrap: nowrap; }
+      body.flashcards-mode .flashcard { min-height: 310px; }
+      body.flashcards-mode .flashcard-answer-option { padding: 8px 6px; font-size: .92rem; }
+      button, select, input { max-width: 100%; }
+    }
+
+    .site-nav { background:var(--surface); border-bottom:1px solid var(--border); position:relative; z-index:45; }
+    .site-nav-inner { max-width:1180px; margin:0 auto; padding:8px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .site-nav-brand { color:var(--text); font-weight:800; text-decoration:none; white-space:nowrap; }
+    .site-nav-links { display:flex; align-items:center; gap:6px; }
+    .site-nav-links a { color:var(--text-muted); text-decoration:none; font-weight:650; font-size:.88rem; padding:8px 12px; border-radius:999px; }
+    .site-nav-links a:hover,.site-nav-links a[aria-current="page"] { color:var(--primary-soft-text); background:var(--primary-soft); }
+    @media(max-width:600px) { .site-nav-inner { padding:7px 10px; flex-wrap:wrap; } .site-nav-links { width:100%; } .site-nav-links a { flex:1; text-align:center; padding:8px 5px; font-size:.82rem; } }
+
+    .global-theme-toggle { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.05rem; cursor:pointer; }
+    .global-theme-toggle:hover { background:var(--surface-2); }
+    .site-nav-controls { display:flex; align-items:center; gap:8px; }
+    @media(max-width:600px) { .site-nav-inner { flex-wrap:wrap; } .site-nav-controls { width:100%; } .site-nav-controls .site-nav-links { flex:1; width:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  
+    .site-nav-menu-toggle { display:none; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.15rem; line-height:1; cursor:pointer; }
+    .site-nav-menu-toggle:hover { background:var(--surface-2, #f0f4f8); }
+    @media(max-width:760px) {
+      .site-nav { position:relative; z-index:50; }
+      .site-nav-inner { flex-wrap:nowrap; }
+      .site-nav-controls { position:relative; width:auto; margin-left:auto; flex-wrap:nowrap; justify-content:flex-end; }
+      .site-nav-menu-toggle { display:inline-flex; align-items:center; justify-content:center; }
+      .site-nav-controls .site-nav-links { display:none; position:absolute; top:calc(100% + 8px); right:0; z-index:60; width:min(340px, calc(100vw - 20px)); flex-direction:column; gap:3px; padding:8px; background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow, 0 4px 20px rgba(15,23,42,.06)); }
+      .site-nav-controls[data-nav-open="true"] .site-nav-links { display:flex; }
+      .site-nav-controls .site-nav-links a { flex:none; width:100%; text-align:left; padding:10px 12px; font-size:.94rem; }
+    }
+</style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><button class="site-nav-menu-toggle" id="siteNavMenuToggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false" aria-controls="siteNavLinks">☰</button><div class="site-nav-links" id="siteNavLinks"><a href="index.html">Domů</a><a href="ANA.html">Anatomie</a><a href="HTK.html">Historie TK</a><a href="PPO.html">První pomoc</a><a href="SML.html" aria-current="page">Management a legislativa</a><a href="HRY.html">Sportovní hry</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Přepnout vzhled" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">S</div>
+        <div>
+          <h1>Sportovní management a legislativa ve sportu</h1>
+          <p>Kompletní procvičování všech 150 otázek</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Režimy učení">
+        <button class="nav-tab active" data-mode="quiz">Kvíz</button>
+        <button class="nav-tab" data-mode="flashcards">Flashcards</button>
+        <button class="nav-tab" data-mode="exam">Test nanečisto</button>
+        <button class="nav-tab" data-mode="browse">Přehled (150)</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnStatsModal" title="Statistiky a správa postupu">📊 Postup</button>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard Stats -->
+    <section class="stats-grid" aria-label="Přehled studia">
+      <div class="stat-card">
+        <div class="stat-label">Zvládnuto otázek</div>
+        <div class="stat-value"><span id="statMastered">0</span><span class="stat-sub">/ 150</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" id="statMasteredBar"></div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Úspěšnost odpovědí</div>
+        <div class="stat-value"><span id="statAccuracy">0%</span><span class="stat-sub" id="statAttempts">(0 pokusů)</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Aktuální série</div>
+        <div class="stat-value"><span id="statStreak">0</span><span class="stat-sub" id="statBestStreak">max 0</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">K procvičení / Záložky</div>
+        <div class="stat-value"><span id="statWrongCount">0</span><span class="stat-sub">chyb · <span id="statBookmarkedCount">0</span> ★</span></div>
+      </div>
+    </section>
+
+    <!-- Global Filter Bar (used in Quiz, Flashcards, Browse) -->
+    <section class="toolbar" id="globalToolbar">
+      <div class="toolbar-group">
+        <details class="topic-picker" id="filterTopicPicker">
+          <summary><span class="topic-picker-label">Okruhy</span><span class="topic-picker-value" data-topic-summary>Všechny okruhy</span></summary>
+          <div class="topic-picker-panel"><div class="topic-picker-options" data-topic-options></div><p class="topic-picker-hint">Zaškrtni jeden nebo více okruhů.</p></div>
+        </details>
+
+        <label for="filterStatus" class="stat-sub">Filtr:</label>
+        <select id="filterStatus">
+          <option value="all">Všechny otázky</option>
+          <option value="unseen">Ještě neprocvičené</option>
+          <option value="wrong">Chybované / k zopakování</option>
+          <option value="bookmarked">Označené hvězdičkou ★</option>
+                  </select>
+      </div>
+
+      <div class="toolbar-group" id="orderControls">
+        <label class="btn btn-sm" style="cursor:pointer;">
+          <input type="checkbox" id="chkShuffleQuestions" /> Náhodné pořadí otázek
+        </label>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          <input type="checkbox" id="chkShuffleOptions" /> Míchat možnosti
+        </label>
+      </div>
+    </section>
+
+    <!-- MODE 1: QUIZ -->
+    <section id="view-quiz" class="view-panel">
+      <div class="card" id="quizCard"></div>
+      <p class="kbd-hint" style="margin-top:10px;">
+        Zkratky: <kbd>1</kbd>–<kbd>4</kbd> nebo <kbd>A</kbd>–<kbd>D</kbd> volba možnosti · <kbd>Enter</kbd> zkontrolovat / další otázka · <kbd>B</kbd> záložka
+      </p>
+    </section>
+
+    <!-- MODE 2: FLASHCARDS -->
+    <section id="view-flashcards" class="view-panel hidden">
+      <div class="toolbar" style="margin-bottom:14px;">
+        <div class="toolbar-group">
+          <strong id="fcCounter">Karta 1 / 150</strong>
+          <label class="btn btn-sm" style="cursor:pointer;">
+            <input type="checkbox" id="chkFcShowOptions" /> Zobrazit možnosti na přední straně (nápověda)
+          </label>
+        </div>
+        <div class="toolbar-group">
+          <button class="btn btn-sm" id="fcPrev">← Předchozí</button>
+          <button class="btn btn-sm" id="fcNext">Další →</button>
+        </div>
+      </div>
+
+      <div class="flashcard-stage">
+        <div class="flashcard" id="flashcardEl">
+          <div class="flashcard-face flashcard-front" id="fcFront"></div>
+          <div class="flashcard-face flashcard-back" id="fcBack"></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+        <span class="kbd-hint">Klikni na kartu nebo stiskni <kbd>Mezerník</kbd> pro otočení · <kbd>←</kbd>/<kbd>→</kbd> pohyb</span>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button class="btn btn-danger" id="fcRateAgain">1 · Neumím (zopakovat)</button>
+          <button class="btn btn-warn" id="fcRateHard">2 · Těžké</button>
+          <button class="btn btn-success" id="fcRateGood">3 · Umím</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODE 3: EXAM -->
+    <section id="view-exam" class="view-panel hidden">
+      <div class="card" id="examSetup">
+        <h2 style="margin-top:0;">Zkouškový test nanečisto</h2>
+        <p style="color:var(--text-muted); margin-top:4px;">
+          Otestuj se bez okamžité nápovědy stejně jako u ostré zkoušky. Po odevzdání uvidíš skóre, rozbor chyb a můžeš si chyby jedním klikem přidat k opakování.
+        </p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin:18px 0;">
+          <div>
+            <label class="stat-label" for="examCount">Počet otázek</label><br />
+            <select id="examCount" style="width:100%; margin-top:6px;">
+              <option value="15">15 otázek (rychlý test)</option>
+              <option value="30" selected>30 otázek (klasický test)</option>
+              <option value="50">50 otázek (velký test)</option>
+              <option value="100">100 otázek (maraton)</option>
+              <option value="150">Všech 150 otázek (generálka)</option>
+            </select>
+          </div>
+          <div>
+            <label class="stat-label">Okruhy otázek</label>
+            <details class="topic-picker topic-picker-exam" id="examTopicPicker">
+              <summary><span class="topic-picker-label">Vybrat okruhy</span><span class="topic-picker-value" data-topic-summary>Všechny okruhy</span></summary>
+              <div class="topic-picker-panel"><div class="topic-picker-options" data-topic-options></div><p class="topic-picker-hint">Zaškrtni jeden nebo více okruhů.</p></div>
+            </details>
+          </div>
+          <div>
+            <label class="stat-label" for="examSource">Výběr otázek</label><br />
+            <select id="examSource" style="width:100%; margin-top:6px;">
+              <option value="random">Náhodný výběr</option>
+              <option value="weak">Prioritně chybované a neprocvičené</option>
+              <option value="sequential">Popořadě (1 → 150)</option>
+            </select>
+          </div>
+          <div>
+            <label class="stat-label" for="examTimer">Časový limit</label><br />
+            <select id="examTimer" style="width:100%; margin-top:6px;">
+              <option value="0">Bez časového limitu</option>
+              <option value="15">15 minut</option>
+              <option value="30" selected>30 minut</option>
+              <option value="60">60 minut</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="btnStartExam">Spustit test</button>
+      </div>
+
+      <div id="examRunning" class="hidden">
+        <div class="exam-layout">
+          <div class="card" id="examQuestionCard"></div>
+          <aside class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong>Navigace testu</strong>
+              <span class="badge badge-primary" id="examClock">∞</span>
+            </div>
+            <div class="exam-q-grid" id="examNavGrid"></div>
+            <div style="margin-top:14px; display:flex; flex-direction:column; gap:8px;">
+              <button class="btn btn-primary" id="btnSubmitExam">Odevzdat a vyhodnotit test</button>
+              <button class="btn btn-sm" id="btnCancelExam">Zrušit test</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div id="examResults" class="hidden"></div>
+    </section>
+
+    <!-- MODE 4: BROWSE ALL 150 -->
+    <section id="view-browse" class="view-panel hidden">
+      <div class="toolbar">
+        <div class="toolbar-group" style="flex:1;">
+          <input type="search" id="browseSearch" class="input-text" placeholder="Hledat v otázkách, latině nebo odpovědích (bez diakritiky)..." style="flex:1; min-width:240px;" />
+        </div>
+        <div class="toolbar-group">
+          <label class="btn btn-sm" style="cursor:pointer;">
+            <input type="checkbox" id="chkHideAnswers" /> Skrýt správné odpovědi (samozkoušení)
+          </label>
+          <button class="btn btn-sm" onclick="window.print()">🖨️ Tisk / PDF</button>
+        </div>
+      </div>
+      <div id="browseCountInfo" style="margin-bottom:10px; color:var(--text-muted); font-size:0.88rem;"></div>
+      <div class="browse-list" id="browseList"></div>
+    </section>
+  </main>
+
+  <!-- Progress Modal -->
+  <div class="modal-backdrop hidden" id="statsModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h2 style="margin:0; font-size:1.2rem;">Statistiky podle okruhů a správa dat</h2>
+        <button class="btn btn-sm" id="btnCloseStats">✕</button>
+      </div>
+      <div id="topicBreakdown"></div>
+      <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button class="btn btn-sm" id="btnExportProgress">⬇️ Exportovat postup (JSON)</button>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          ⬆️ Importovat postup
+          <input type="file" id="inputImportProgress" accept=".json" style="display:none;" />
+        </label>
+        <button class="btn btn-danger btn-sm" id="btnResetProgress">🗑️ Vynulovat postup</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TOPICS = {
+  "topic1": "Manažerské funkce ve sportu",
+  "topic2": "Strategické řízení, mise a vize",
+  "topic3": "Pracovněprávní a smluvní vztahy",
+  "topic4": "Financování projektů a osobní finance",
+  "topic5": "HR a vedení lidí",
+  "topic6": "Organizace sportovní akce",
+  "topic7": "České právo, veřejná správa a správní řízení",
+  "topic8": "Férovost a střet zájmů ve sportu",
+  "topic9": "Sportovec jako značka"
+};
+
+    const QUESTIONS = [
+  {
+    "id": 1,
+    "topic": "topic1",
+    "q": "Jak je členěna divizní struktura sportovní organizace?",
+    "options": [
+      "Na přímé řídicí linie doplněné poradními odbornými rolemi.",
+      "Na relativně samostatné sportovní oddíly se společným vedením.",
+      "Na dočasné týmy vytvořené pro jednotlivé klubové projekty.",
+      "Na odborné útvary, například ekonomický a marketingový."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "topic1",
+    "q": "Která činnost přísluší kontrolní komisi sportovního spolku, pokud ji stanovy zřizují?",
+    "options": [
+      "Schvalování změn stanov a volba členů výboru.",
+      "Dohled nad hospodařením a dodržováním stanov.",
+      "Sestavování rozpočtu a vedení účetnictví spolku.",
+      "Uzavírání smluv a zastupování spolku navenek."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "topic1",
+    "q": "Která trojice tvoří průběžné manažerské funkce?",
+    "options": [
+      "Registrace, evidence a vyúčtování.",
+      "Plánování, organizování a kontrola.",
+      "Personalistika, vedení a plánování.",
+      "Analýza, rozhodování a implementace."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "topic1",
+    "q": "Výbor plánuje na pět let vybudování mládežnické akademie, které změní směřování celého klubu. O jaké plánování jde?",
+    "options": [
+      "Strategické plánování.",
+      "Následné hodnocení investičního projektu.",
+      "Taktické plánování.",
+      "Operativní plánování."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "topic1",
+    "q": "Vedoucí oddílu připravuje otevření druhého družstva přípravky v příští sezóně. Na jaké úrovni plánuje?",
+    "options": [
+      "Na strategické úrovni.",
+      "Na taktické úrovni.",
+      "Na operativní úrovni.",
+      "Na úrovni následné kontroly."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "topic1",
+    "q": "Která formulace vymezuje časově ohraničený a měřitelný výsledek náboru v duchu SMART?",
+    "options": [
+      "Do června zvýšíme počet registrovaných dětí ze 40 na 60.",
+      "Do června uskutečníme poradu o možnostech rozšíření náboru.",
+      "Do konce roku projednáme výsledky náboru na členské schůzi.",
+      "V příští sezóně zlepšíme dostupnost dětských tréninků v obci."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "topic1",
+    "q": "Předseda deleguje přípravu turnaje. Jak se tím mění pravomoc a odpovědnost?",
+    "options": [
+      "Předá rozhodování výboru a pověřenému svěří kontrolu výsledku.",
+      "Předá potřebnou pravomoc a nadále spolunese odpovědnost za výsledek.",
+      "Ponechá rozhodování u sebe a pověřenému svěří odpovědnost za výsledek.",
+      "Předá potřebnou pravomoc a odpovědnost za výsledek přejde na pověřeného."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "topic1",
+    "q": "Předsedovi se přímo hlásí patnáct trenérů a nestíhá je řídit. Který pojem označuje počet jeho přímých podřízených?",
+    "options": [
+      "Rozpětí řízení.",
+      "Časová kapacita sportoviště.",
+      "Dělba práce.",
+      "Stupeň delegování."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "topic1",
+    "q": "Jaký styl vedení využívá projednání plánu sezóny se zapojením trenérů do rozhodování?",
+    "options": [
+      "Liberální styl.",
+      "Demokratický styl.",
+      "Liniový styl.",
+      "Autokratický styl."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "topic1",
+    "q": "Kontrola odhalila vyšší čerpání rozpočtu. Který krok patří do fáze nápravy?",
+    "options": [
+      "Omezení výdajů a úprava finančního plánu.",
+      "Zjištění částky skutečně zaplacených výdajů.",
+      "Vyčíslení rozdílu mezi plánem a skutečností.",
+      "Stanovení výchozího rozpočtového standardu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "topic1",
+    "q": "Jakým typem kontroly je ověření platnosti trenérských licencí před zahájením akce?",
+    "options": [
+      "Preventivní kontrolou.",
+      "Následnou kontrolou.",
+      "Průběžnou kontrolou.",
+      "Rozpočtovým plánováním."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "topic1",
+    "q": "Jaká struktura stojí na jasné hierarchii, v níž má každý pracovník jednoho nadřízeného?",
+    "options": [
+      "Liniová struktura.",
+      "Maticová struktura.",
+      "Divizní struktura.",
+      "Funkční struktura."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "topic1",
+    "q": "Výbor řídí klub, právník a účetní mu radí bez vlastní řídicí pravomoci. Jakou strukturu to vystihuje?",
+    "options": [
+      "Funkční strukturu.",
+      "Divizní strukturu.",
+      "Liniově-štábní strukturu.",
+      "Projektovou strukturu."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "topic1",
+    "q": "Pracovník podléhá vedoucímu oddílu i vedoucímu projektu. Jaké riziko je typické pro toto maticové uspořádání?",
+    "options": [
+      "Přetížení vrcholu soustředěním rozhodování do jedné řídicí linie.",
+      "Střet priorit a časových požadavků obou vedoucích.",
+      "Nedostatek měřitelných ukazatelů pro vyhodnocení klubové mise.",
+      "Soupeření samostatných oddílů o společný rozpočet organizace."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "topic2",
+    "q": "Na kterou otázku odpovídá mise sportovního klubu?",
+    "options": [
+      "Jakou měřitelnou změnu klub provede do termínu?",
+      "Jak má klub vypadat v žádoucí budoucnosti?",
+      "Proč klub existuje a komu svou činností slouží?",
+      "Kdo smí klub zastupovat při uzavírání smluv?"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "topic2",
+    "q": "Co vyjadřuje vize sportovního klubu?",
+    "options": [
+      "Žádoucí budoucí podobu organizace.",
+      "Rozdělení pravomocí mezi orgány organizace.",
+      "Současné poslání a přínos organizace.",
+      "Výchozí kapacitu pro měření plánované změny."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "topic2",
+    "q": "Klub má několik rozvojových záměrů, ale omezený čas a peníze. Co v této situaci vyjadřuje strategická volba?",
+    "options": [
+      "Rozdělení zdrojů rovným dílem mezi všechny navržené změny.",
+      "Upřednostnění změn, na které klub soustředí dostupné zdroje.",
+      "Popsání řídicích vazeb ve stávající organizační struktuře.",
+      "Seřazení záměrů podle data, kdy je členové poprvé navrhli."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "topic2",
+    "q": "Cílem je přijmout děti z čekací listiny. Hala je vytížená a trenéři kapacitně naplnění. Které opatření řeší uvedené překážky?",
+    "options": [
+      "Náborová kampaň a rozšíření seznamu zájemců.",
+      "Nové dresy a propagační materiály pro rodiče.",
+      "Nová nominační pravidla a změna rozdělení věkových kategorií.",
+      "Další využitelný čas v hale a zajištění trenéra."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "topic2",
+    "q": "Cíl zní: „Do června otevřeme dvě skupiny po dvanácti místech.“ Která část určuje měřítko výsledku?",
+    "options": [
+      "Výbor pověřený schválením záměru.",
+      "Dvacet čtyři nově vytvořených míst.",
+      "Červnový termín otevření skupin.",
+      "Výchozí počet současných členů."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "topic2",
+    "q": "Který údaj měří výsledek rozšíření kapacity dětských tréninků?",
+    "options": [
+      "Počet nově dostupných míst ve skupinách.",
+      "Počet zveřejněných příspěvků o náboru.",
+      "Počet přípravných porad o nových skupinách.",
+      "Počet trenérů přítomných na poradě výboru."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "topic2",
+    "q": "Klub sleduje počet volných míst před rozšířením tréninků i po něm. K čemu slouží původně zjištěná hodnota?",
+    "options": [
+      "K ověření právní formy poskytovatele služby.",
+      "K určení cílové kapacity pro příští období.",
+      "K rozdělení pravomocí při schvalování rozpočtu.",
+      "K vyčíslení změny oproti výchozímu stavu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "topic2",
+    "q": "Co propojuje strategickou prioritu s organizační strukturou klubu?",
+    "options": [
+      "Určení ceny služby a splatnosti vystavených faktur.",
+      "Určení, kdo záměr schválí a kdo zajistí jeho realizaci.",
+      "Určení výchozího stavu a období, ve kterém se změna měří.",
+      "Určení požadovaného výsledku a cílové hodnoty ukazatele."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "topic2",
+    "q": "Cílem je otevřít 24 nových míst do června. Která činnost představuje průběžnou kontrolu výsledku?",
+    "options": [
+      "Vypracování nové vize klubu při závěrečném hodnocení sezóny.",
+      "Měsíční porovnání vytvořené kapacity s plánovanými 24 místy.",
+      "Kontrola náležitostí dokladů při závěrečném vyúčtování dotace.",
+      "Měsíční potvrzení, že pověřené osoby přijaly přidělené úkoly."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "topic2",
+    "q": "Jaký obsah patří do organigramu a jaký do strategie?",
+    "options": [
+      "Organigram: rozdělení úkolů; strategie: podmínky dokončení každého úkolu.",
+      "Organigram: směřování a priority; strategie: role a vazby.",
+      "Organigram: role a vazby; strategie: směřování a priority.",
+      "Organigram: tok peněz; strategie: splatnost jednotlivých faktur."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "topic2",
+    "q": "Čím se strategická priorita odlišuje od běžného úkolu s blízkým termínem?",
+    "options": [
+      "Počtem pracovníků, kterým bylo zadání úkolu rozesláno.",
+      "Přesností vymezení pracovní doby člověka, který úkol provede.",
+      "Pořadím, v němž úkol přišel do elektronické pošty předsedy.",
+      "Významem zvolené změny pro dlouhodobé cíle a zdroje klubu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "topic2",
+    "q": "Jakou funkci má ukazatel při řízení strategického cíle?",
+    "options": [
+      "Vymezuje dobu splatnosti závazku.",
+      "Vymezuje základní poslání organizace.",
+      "Zachycuje postup k požadovanému výsledku.",
+      "Určuje oprávnění podepisovat smlouvy."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "topic3",
+    "q": "Který podklad je rozhodující pro rozlišení závislé práce od samostatné služby?",
+    "options": [
+      "Způsob vystavování dokladů za odvedenou činnost.",
+      "Skutečný způsob výkonu práce a vztah ke klubu.",
+      "Označení smlouvy zvolené při zahájení spolupráce.",
+      "Rozsah pojištění odpovědnosti poskytovatele služby."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "topic3",
+    "q": "Která kombinace znaků odpovídá závislé práci?",
+    "options": [
+      "Osobní výkon v podřízenosti, jménem a podle pokynů zaměstnavatele.",
+      "Výkon vlastním jménem, s vlastní metodikou a podnikatelským rizikem.",
+      "Dodání výsledku za sjednanou cenu s možností zajistit náhradníka.",
+      "Členská činnost z vlastní vůle bez nároku na odměnu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "topic3",
+    "q": "Která skupina zahrnuje pracovněprávní vztahy určené pro výkon závislé práce?",
+    "options": [
+      "Nájem, příkazní smlouva a dohoda o dobrovolnické pomoci.",
+      "Pracovní poměr, DPP a DPČ.",
+      "Pracovní poměr, DPP a smlouva o dílo.",
+      "DPP, DPČ a smlouva o samostatných službách."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "topic3",
+    "q": "Trenér má u klubu dvě DPP na různé činnosti. Jak se u tohoto zaměstnavatele posoudí limit 300 hodin?",
+    "options": [
+      "Každá dohoda má vlastní limit za kalendářní rok.",
+      "Sečtou se hodiny z obou dohod za kalendářní rok.",
+      "Sečtou se hodiny z obou dohod za sportovní sezónu.",
+      "Limit se odvozuje od sjednané výše měsíční odměny."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "topic3",
+    "q": "Jak se u DPČ vymezuje nejvyšší přípustný rozsah práce?",
+    "options": [
+      "Polovinou stanovené týdenní pracovní doby v každém dni.",
+      "Třemi sty odpracovanými hodinami v kalendářním roce.",
+      "Počtem hodin sjednaným pro jeden sportovní projekt.",
+      "Polovinou stanovené týdenní pracovní doby v průměru."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "topic3",
+    "q": "Které základní podmínky se sledují pro vznik práva na dovolenou u DPP a DPČ?",
+    "options": [
+      "Trvání vztahu po celou sezónu a zaplacení ročního členského příspěvku.",
+      "Trvání vztahu alespoň dvanáct měsíců a alespoň 300 odpracovaných hodin.",
+      "Trvání vztahu alespoň čtyři týdny a alespoň 40 hodin pro účely dovolené.",
+      "Trvání vztahu alespoň čtyři týdny a alespoň 80 hodin pro účely dovolené."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "topic3",
+    "q": "Za kterou z uvedených okolností náleží dohodáři zákonný příplatek?",
+    "options": [
+      "Za práci v sobotu nebo v neděli.",
+      "Za práci pro nově založený sportovní oddíl.",
+      "Za práci v odpoledních hodinách běžného pracovního dne.",
+      "Za práci na jiném než obvyklém pracovišti."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "topic3",
+    "q": "Které uspořádání nejlépe odpovídá samostatné podnikatelské službě?",
+    "options": [
+      "Trenér plní osobně denní pokyny klubu za pravidelnou měsíční odměnu.",
+      "Specialista dodává sjednaný výsledek vlastní metodou a na vlastní riziko.",
+      "Asistent střídá trenéra ve směnách stanovených klubem a pod jeho vedením.",
+      "Rodič pomáhá na turnaji z vlastní vůle bez odměny."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "topic3",
+    "q": "Na co se váže odborné oprávnění OSVČ při poskytování tělovýchovných a sportovních služeb?",
+    "options": [
+      "Na počet hodin odpracovaných u jednoho zaměstnavatele.",
+      "Na souhrnný počet klientů v předchozí sportovní sezóně.",
+      "Na právní formu klubu, kterému poskytuje své služby.",
+      "Na konkrétní oblast poskytované sportovní činnosti."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 36,
+    "topic": "topic3",
+    "q": "Co označuje švarcsystém?",
+    "options": [
+      "Poskytování jedné služby několika různým klubům.",
+      "Souběh pracovního poměru a samostatného podnikání.",
+      "Založení nového sportovního oddílu ve stávajícím spolku.",
+      "Zastření závislé práce spoluprací s OSVČ."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 37,
+    "topic": "topic3",
+    "q": "Hráč dostává pevnou měsíční částku „na benzín“ bez dokladů o cestách. Jak se tato platba posuzuje?",
+    "options": [
+      "Může jít o příjem; náhradu výdajů je třeba podložit skutečnými náklady.",
+      "Jde o členský příspěvek, který se eviduje proti pohledávce za hráčem.",
+      "Jde o dar klubu hráči evidovaný podle názvu zvoleného ve výplatním seznamu.",
+      "Jde o náhradu cestovních výdajů určenou měsíčním paušálem klubu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 38,
+    "topic": "topic3",
+    "q": "Který znak je slučitelný s neodměňovanou dobrovolnickou pomocí rodiče na turnaji?",
+    "options": [
+      "Proplacení doložených výdajů spojených s pomocí.",
+      "Vyplácení pevné částky vydávané za nedoložené cesty.",
+      "Podíl na výsledku hospodaření sjednaný za poskytovanou službu.",
+      "Sjednání pravidelné odměny za povinné služby."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 39,
+    "topic": "topic3",
+    "q": "Která kombinace odpovídá dohodě o dobrovolnické pomoci na akci?",
+    "options": [
+      "Druh práce, hodinová mzda, úvazek a výplatní termín.",
+      "Úkol, kontaktní osoba, náhrady výdajů a bezpečnost.",
+      "Doba nájmu, předání sportoviště, nájemné a úhrada energií.",
+      "Cena služby, obchodní marže, fakturace a zisk dodavatele."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 40,
+    "topic": "topic3",
+    "q": "Trenér má vykonávat závislou práci 25 hodin týdně při stanovené době 40 hodin, a to po celý rok. Který vztah odpovídá rozsahu?",
+    "options": [
+      "Pracovní poměr se zkráceným úvazkem.",
+      "Příkazní smlouva se samostatným podnikatelem.",
+      "DPP uzavřená na celou sportovní sezónu.",
+      "DPČ s pevnou týdenní pracovní dobou."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 41,
+    "topic": "topic3",
+    "q": "Která kombinace je typická pro smlouvu se samostatným poskytovatelem služby?",
+    "options": [
+      "Výsledek služby, cena, splatnost a odpovědnost za škodu.",
+      "Doba nájmu, předání haly, nájemné a úhrada energií.",
+      "Druh zaměstnání, pracovní úvazek, mzda a rozvržení směn.",
+      "Členská práva, výše příspěvků, hlasování a vnitřní orgány."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 42,
+    "topic": "topic3",
+    "q": "Co označuje rozhodný příjem u pracovních dohod?",
+    "options": [
+      "Hranici odměny významnou pro účast na příslušném pojištění.",
+      "Částku, od níž se roční hodinový limit převádí na týdenní úvazek.",
+      "Částku ročního členského příspěvku v klubovém rozpočtu.",
+      "Nejvyšší měsíční odměnu přípustnou pro daný druh dohody."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 43,
+    "topic": "topic3",
+    "q": "Který předpis tvoří základní rámec pracovního poměru, DPP a DPČ?",
+    "options": [
+      "Zákon o dobrovolnické službě.",
+      "Občanský zákoník.",
+      "Zákoník práce.",
+      "Zákon o obcích."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 44,
+    "topic": "topic3",
+    "q": "Jakou formu mají mít DPP a DPČ?",
+    "options": [
+      "Dohodu potvrzenou výplatou.",
+      "Ústní dohodu.",
+      "Písemnou dohodu.",
+      "Členskou přihlášku."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 45,
+    "topic": "topic3",
+    "q": "Brigádník bude na turnaji odměňovaně pracovat 16 hodin podle pokynů pořadatele. Která forma se hodí pro tento malý rozsah závislé práce?",
+    "options": [
+      "Smlouva o poskytování služeb.",
+      "Dohoda o provedení práce.",
+      "Dohoda o dobrovolnické pomoci.",
+      "Darovací smlouva k podpoře účelu."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 46,
+    "topic": "topic3",
+    "q": "DPČ a DPP mají odlišné limity rozsahu. Která dvojice je správně přiřazuje?",
+    "options": [
+      "DPP: roční hodiny; DPČ: průměrná část týdenní pracovní doby.",
+      "DPP: průměrná část týdenní doby; DPČ: roční hodiny.",
+      "DPP: výše fakturované ceny; DPČ: podíl na výsledku služby.",
+      "DPP: počet odpracovaných dnů; DPČ: počet vedených tréninků."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 47,
+    "topic": "topic3",
+    "q": "Která okolnost je věcným znakem samostatného podnikání poskytovatele služby?",
+    "options": [
+      "Je zapsán jako člen ve vnitřní evidenci sportovního spolku.",
+      "Ve smlouvě se označuje přiděleným identifikačním číslem.",
+      "Nese podnikatelské riziko a určuje vlastní pracovní postup.",
+      "Vystavuje pravidelné faktury za osobní práci podle pokynů klubu."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 48,
+    "topic": "topic3",
+    "q": "Do které skupiny živností patří poskytování tělovýchovných a sportovních služeb vyžadujících odbornou způsobilost?",
+    "options": [
+      "Mezi řemeslné živnosti.",
+      "Mezi koncesované živnosti.",
+      "Mezi živnosti volné.",
+      "Mezi vázané živnosti."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 49,
+    "topic": "topic3",
+    "q": "Na které dobrovolníky se vztahuje zvláštní režim zákona o dobrovolnické službě?",
+    "options": [
+      "Na členy výboru vykonávající běžné spolkové úkoly.",
+      "Na rodiče pomáhající z vlastní vůle svému klubu.",
+      "Na dobrovolníky vysílané akreditovanou organizací.",
+      "Na nájemce prostor poskytovaných pro klubovou činnost."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 50,
+    "topic": "topic3",
+    "q": "Který dokument slouží pracovníkovi k uplatnění daňových slev u jednoho plátce v daném měsíci?",
+    "options": [
+      "Daňové přiznání.",
+      "Přihláška k pojištění.",
+      "Prohlášení poplatníka.",
+      "Členská přihláška do spolku."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 51,
+    "topic": "topic3",
+    "q": "Který údaj má klub evidovat pro kontrolu ročního rozsahu DPP?",
+    "options": [
+      "Skutečně odpracovanou dobu u tohoto zaměstnavatele.",
+      "Počet kalendářních měsíců od uzavření dohody.",
+      "Součet náhrad doložených cestovních výdajů pracovníka.",
+      "Výši čisté odměny po uplatnění daňových slev."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 52,
+    "topic": "topic3",
+    "q": "Jak se liší vypořádání daní a pojistného OSVČ od mzdové agendy zaměstnance?",
+    "options": [
+      "U OSVČ faktura nahrazuje vypořádání odvodů; zaměstnanci se srážejí ze mzdy.",
+      "U obou forem řeší odvody klub při vyplacení sjednané částky pracovníkovi.",
+      "OSVČ řeší své odvody sama; mzdovou agendu zaměstnance zajišťuje zaměstnavatel.",
+      "U obou forem řeší daň i pojistné pracovník po přijetí celé sjednané částky."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 53,
+    "topic": "topic3",
+    "q": "Jaká obecná výpovědní doba se uplatní u DPP či DPČ, není-li sjednán jiný způsob zrušení vztahu?",
+    "options": [
+      "15 dnů.",
+      "2 měsíce.",
+      "3 měsíce.",
+      "30 dnů."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 54,
+    "topic": "topic3",
+    "q": "Při vedení dětí využívá klub lektora se samostatnou praxí. Kterou oblast má smlouva řešit vedle ceny a rozsahu služby?",
+    "options": [
+      "Členská hlasovací práva a volbu lektora do výboru.",
+      "Odpovědnost a nakládání s osobními údaji účastníků.",
+      "Dobu nájmu sportoviště a podmínky vrácení klíčů pronajímateli.",
+      "Pracovní úvazek a zařazení lektora do zaměstnaneckých směn."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 55,
+    "topic": "topic4",
+    "q": "Co označuje diverzifikace investičního majetku?",
+    "options": [
+      "Rozložení prostředků mezi různé investice a oblasti.",
+      "Rozdělení nákupu stejného aktiva do více termínů.",
+      "Přesun majetku do aktuálně nejvýnosnějšího sektoru.",
+      "Převod peněz ze spořicího účtu na běžný účet."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 56,
+    "topic": "topic4",
+    "q": "Úspory nesou kladný úrok, který je nižší než inflace. Jak se bez dalších vlivů změní zůstatek a kupní síla?",
+    "options": [
+      "Zůstatek klesne, kupní síla zůstane stejná.",
+      "Zůstatek vzroste, kupní síla klesne.",
+      "Zůstatek i kupní síla vzrostou.",
+      "Zůstatek klesne, kupní síla vzroste."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 57,
+    "topic": "topic4",
+    "q": "Který znak odlišuje sponzoring od daru bez reklamní služby?",
+    "options": [
+      "Sjednané protiplnění poskytovateli podpory.",
+      "Předání peněz na účet sportovní organizace.",
+      "Zařazení podpory do předem určeného rozpočtu klubu.",
+      "Určení účelu, na který se podpora použije."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 58,
+    "topic": "topic4",
+    "q": "Která trojice při posouzení dotační výzvy přímo ověřuje způsobilost žadatele a věcnou způsobilost projektu?",
+    "options": [
+      "Přípustný žadatel, podporovaný účel a uznatelné výdaje.",
+      "Termín doručení, způsob podání a podpis žádosti.",
+      "Termín vyúčtování, způsob publicity a archivace dokladů.",
+      "Rozsah reklamy, termín příspěvků a výše odměny partnera."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 59,
+    "topic": "topic4",
+    "q": "Co je nutné ověřit při úhradě jednoho projektového výdaje z více zdrojů?",
+    "options": [
+      "Rovnoměrné rozdělení dokladů mezi jednotlivé poskytovatele.",
+      "Pravidla souběhu a rozdělení krytí daného výdaje.",
+      "Shodu částek na každé kopii stejného účetního dokladu.",
+      "Způsob schválení členských příspěvků pro příští sezónu."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 60,
+    "topic": "topic4",
+    "q": "Jak se liší úvěr od kapitálového vstupu investora za podíl ve společnosti?",
+    "options": [
+      "Úvěr zakládá splácení dluhu, podíl majetková a rozhodovací práva.",
+      "Úvěr zakládá vlastnický podíl, vstup investora pohledávku na splátky.",
+      "Úvěr se vrací podle výsledku firmy, podíl ve sjednaných splátkách.",
+      "Úvěr tvoří vlastní kapitál společnosti, podíl její splatný dluh."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 61,
+    "topic": "topic4",
+    "q": "Rozpočet akce je za celé období vyrovnaný, ale dotace přijde až po splatnosti faktur. Jaký problém to vytváří?",
+    "options": [
+      "Nesoulad mezi nominačním kritériem a sportovním výsledkem.",
+      "Záporný konečný rozdíl mezi příjmy a výdaji.",
+      "Nedostatečnou věcnou způsobilost projektu.",
+      "Nedostatek likvidity v průběhu projektu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 62,
+    "topic": "topic4",
+    "q": "Příjem je 28 000 Kč, nezbytné výdaje 19 000 Kč, volný čas 4 000 Kč a odkládání na roční platby 2 000 Kč. Kolik měsíčně zbývá?",
+    "options": [
+      "3 000 Kč.",
+      "9 000 Kč.",
+      "5 000 Kč.",
+      "19 000 Kč."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 63,
+    "topic": "topic4",
+    "q": "Jak se liší pohotovostní rezerva od odkládání peněz na roční pojistku?",
+    "options": [
+      "Rezerva je rozpočtový příjem; pojistka tvoří rozpočtový výdaj.",
+      "Rezerva kryje neočekávanou potřebu, pojistka je plánovaný výdaj.",
+      "Rezerva kryje roční platby, pojistka představuje mimořádný výdaj.",
+      "Rezerva je určena na růst výnosu, pojistka na běžnou spotřebu."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 64,
+    "topic": "topic4",
+    "q": "Cílová rezerva je 57 000 Kč, naspořeno 12 000 Kč a měsíční vklad 3 000 Kč. Za kolik měsíců se cíl doplní bez výběrů a úroků?",
+    "options": [
+      "Za 15 měsíců.",
+      "Za 19 měsíců.",
+      "Za 4 měsíce.",
+      "Za 45 měsíců."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 65,
+    "topic": "topic4",
+    "q": "Půjčka A má 12 splátek po 2 800 Kč, půjčka B 24 splátek po 1 550 Kč. Obě poskytují 30 000 Kč bez dalších poplatků. Které srovnání je správné?",
+    "options": [
+      "A má nižší měsíční splátku a delší dobu splácení.",
+      "B má nižší splátku i nižší celkovou platbu.",
+      "A má vyšší splátku i vyšší celkovou platbu.",
+      "B má nižší splátku, ale vyšší celkovou platbu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 66,
+    "topic": "topic4",
+    "q": "Co vyjadřuje RPSN u spotřebitelského úvěru?",
+    "options": [
+      "Ročně vyjádřené náklady úvěru včetně příslušných poplatků.",
+      "Roční úrokovou sazbu stanovenou z nesplacené jistiny.",
+      "Roční výnos prostředků uložených na spořicím účtu.",
+      "Podíl měsíční splátky na původní vypůjčené částce."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 67,
+    "topic": "topic4",
+    "q": "Jaký význam má výluka v pojistné smlouvě trenéra?",
+    "options": [
+      "Určuje část škody, kterou pojištěný při události hradí sám.",
+      "Vymezuje osobu příjemce pojistného placeného za krytí.",
+      "Vymezuje situaci nebo činnost, na kterou se krytí nevztahuje.",
+      "Určuje horní hranici pojistného plnění za krytou událost."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 68,
+    "topic": "topic4",
+    "q": "Která kombinace vlastností odpovídá účelu pohotovostní rezervy?",
+    "options": [
+      "Rychlá dostupnost a omezené riziko ztráty hodnoty.",
+      "Dlouhá vázanost a vyšší očekávaný výnos z investice.",
+      "Pravidelný nákup a výrazné kolísání tržní hodnoty.",
+      "Pevně sjednané splátky a povinnost splatit jistinu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 69,
+    "topic": "topic5",
+    "q": "Která činnost patří do řízení lidí po jejich výběru a zaučení?",
+    "options": [
+      "Rozhovory s uchazeči a jejich porovnání podle kritérií.",
+      "Zveřejnění nabídky a sběr přihlášek uchazečů.",
+      "Průběžné hodnocení, rozvoj a příprava zastupitelnosti.",
+      "Rozpis utkání, výběr rozhodčích a přidělení hracích ploch."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 70,
+    "topic": "topic5",
+    "q": "Trenér vede dvě hodinové lekce týdně. Který údaj vystihuje jeho celkovou časovou náročnost této práce?",
+    "options": [
+      "Délka lekcí vynásobená počtem přihlášených účastníků.",
+      "Součet lekcí a související přípravy, komunikace a evidence.",
+      "Délka lekcí zvýšená o počet hodin provozu celé haly.",
+      "Počet hodin obsazení haly jinými oddíly ve stejné sezóně."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 71,
+    "topic": "topic5",
+    "q": "Která položka popisu role vymezuje pravomoc koordinátora?",
+    "options": [
+      "Odpovídá vedoucímu oddílu za včasné předávání změn.",
+      "Předává potvrzené údaje o účasti administrátorovi dotace.",
+      "Má do čtvrtka zveřejnit potvrzený rozpis jednotlivých lekcí.",
+      "Může sjednat schváleného zástupce v dohodnutém rozpočtu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 72,
+    "topic": "topic5",
+    "q": "Která metoda výběru přímo ověří schopnost vysvětlit pohybový úkol začátečníkům?",
+    "options": [
+      "Kontrola počtu účastníků na předchozích akcích klubu.",
+      "Přehled kurzů uvedený v profesním životopisu.",
+      "Rozhovor o sportovních výsledcích.",
+      "Pozorovaná pracovní ukázka instruktáže."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 73,
+    "topic": "topic5",
+    "q": "K čemu slouží společné jádro otázek a předem stanovená kritéria ve strukturovaném rozhovoru?",
+    "options": [
+      "Ke srovnání odpovědí uchazečů na stejném základě.",
+      "K určení časové dostupnosti podle rychlosti odpovědí.",
+      "K odvození odborné kvalifikace z délky rozhovoru.",
+      "K určení pořadí investic do vybavení sportovního areálu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 74,
+    "topic": "topic5",
+    "q": "Uchazeč dobře zvládl krátkou ukázku instruktáže. Jaký závěr z toho lze učinit o jeho způsobilosti pro skutečnou roli?",
+    "options": [
+      "Ukázka slouží k propagaci náboru; způsobilost se odvozuje z osobních sympatií.",
+      "Ukázka doložila odborné oprávnění; zbývá zjistit časovou dostupnost.",
+      "Ukázka doložila časovou dostupnost; zbývá určit požadovanou odměnu.",
+      "Ukázka doložila část dovedností; potřebná oprávnění se ověřují zvlášť."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 75,
+    "topic": "topic5",
+    "q": "Který postup patří do zaučení nového asistenta?",
+    "options": [
+      "Společné otázky uchazečům a srovnání odpovědí podle kritérií.",
+      "Pozorování lekce, práce pod vedením a rozbor zvládnutých úkolů.",
+      "Stanovení výše členských příspěvků pro novou sezónu.",
+      "Zveřejnění nabídky role a sběr přihlášek od zájemců o práci."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 76,
+    "topic": "topic5",
+    "q": "Na čem má být založen přechod asistenta k samostatné práci?",
+    "options": [
+      "Na výši pravidelného členského příspěvku pracovníka.",
+      "Na převzetí odpovědnosti písemným prohlášením asistenta.",
+      "Na uplynutí předem určené doby od přijetí do klubu.",
+      "Na ověřeném zvládnutí činnosti a požadavcích role."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 77,
+    "topic": "topic5",
+    "q": "Který obsah tvoří věcnou zpětnou vazbu k pracovnímu jednání?",
+    "options": [
+      "Rekapitulace pochval, výše odměny a délka dosavadního působení.",
+      "Počet účastníků kurzu, celková tržba a uhrazené náklady.",
+      "Celkový dojem z pracovníka, jeho povaha a srovnání s ostatními.",
+      "Konkrétní situace, dopad, očekávání a dohoda o dalším postupu."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 78,
+    "topic": "topic5",
+    "q": "Koordinátor opakovaně nedodal rozpis. Které zjištění ukazuje spíše na přetížení než na nejasné zadání?",
+    "options": [
+      "Má čas i zadání, ale neovládá postup vytvoření rozpisu.",
+      "Rozpis vznikl včas, ale výdaje na pronájem haly převýšily rozpočet.",
+      "Rozumí výstupu, ale součet úkolů převyšuje jeho dostupný čas.",
+      "Má čas i znalosti, ale neví, jaký výstup a termín vedoucí očekává."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 79,
+    "topic": "topic5",
+    "q": "Pracovník rozumí zadání a chce je splnit, ale potřebný postup neumí. Jaký krok odpovídá této příčině?",
+    "options": [
+      "Přepočet ceny pronájmu sportoviště.",
+      "Změna rozsahu práce podle dostupného času.",
+      "Upřesnění požadovaného výsledku a termínu.",
+      "Ukázka postupu a nácvik chybějící dovednosti."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 80,
+    "topic": "topic5",
+    "q": "Kvalifikovaný zástup trenéra chybí a nelze zajistit bezpečné vedení lekce. Jaké rozhodnutí odpovídá tomuto omezení?",
+    "options": [
+      "Upravit nebo zrušit plánovanou činnost.",
+      "Nahradit trenéra zkušeným rodičem podle jeho volného času.",
+      "Zachovat program po písemném potvrzení účasti rodiči.",
+      "Nahradit chybějící vedení sjednáním vyššího pojistného limitu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 81,
+    "topic": "topic6",
+    "q": "Která kombinace znaků charakterizuje sportovní akci jako projekt?",
+    "options": [
+      "Pravidelné opakování, trvalé role a průběžné poskytování služby.",
+      "Výše úrokové sazby, délka splácení a sjednané zajištění.",
+      "Členská evidence, dlouhodobý provoz a stálý rozpis tréninků.",
+      "Vymezený výstup, omezené trvání a přidělené zdroje."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 82,
+    "topic": "topic6",
+    "q": "Co vyjadřuje rozsah sportovní akce jako projektu?",
+    "options": [
+      "Rozdíl mezi celkovými příjmy a celkovými výdaji akce.",
+      "Rozdělení rozhodovacích pravomocí a odpovědnosti mezi osoby.",
+      "Pořadí a termíny, ve kterých mají být úkoly provedeny.",
+      "Obsah a hranice toho, co má akce zahrnovat."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 83,
+    "topic": "topic6",
+    "q": "Jaký je rozdíl mezi rozpadem práce a harmonogramem?",
+    "options": [
+      "Rozpad určuje termíny, harmonogram rozdělení finančních výdajů.",
+      "Rozpad určuje odpovědné osoby, harmonogram jejich pravomoci.",
+      "Rozpad určuje obsah práce, harmonogram její pořadí a termíny.",
+      "Rozpad určuje příjmy projektu, harmonogram způsobilost výdajů."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 84,
+    "topic": "topic6",
+    "q": "Který stav dokládá dokončení úkolu „zajistit halu“ pro konkrétní turnaj?",
+    "options": [
+      "Potvrzený termín, cena, rozsah přístupu a způsob předání.",
+      "Připravená rezervace vložená do interního kalendáře pořadatelů.",
+      "Odeslaná poptávka obsahující termín, cenu a požadovaný přístup.",
+      "Výběr sportovní haly schválený interní poradou pořadatelů."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 85,
+    "topic": "topic6",
+    "q": "Jaká úloha patří v RACI roli A (Accountable)?",
+    "options": [
+      "Osobně provést přidělený pracovní úkol.",
+      "Dodat odborný vstup před rozhodnutím.",
+      "Převzít výsledek a rozhodnout při rozporu.",
+      "Dostat výsledek včas pro navazující činnost."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 86,
+    "topic": "topic6",
+    "q": "Konečný rozpis se dokončí po potvrzení týmů a dostupného hracího času. Jaký vztah mezi úkoly to ukazuje?",
+    "options": [
+      "Převzetí odpovědnosti za výdaje v rozpočtové kontrole.",
+      "Závislost navazujícího úkolu na vstupních výstupech.",
+      "Rozdělení úkolů podle výše jejich finančních nákladů.",
+      "Souběžné provádění úkolů bez vzájemné návaznosti."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 87,
+    "topic": "topic6",
+    "q": "Co označuje kritická cesta projektu?",
+    "options": [
+      "Nejvyšší schválený rozpočtový limit jednotlivého oddílu organizace.",
+      "Nejnákladnější soubor úkolů určující potřebný finanční rozpočet.",
+      "Nejdelší časově navazující sled úkolů určující dobu dokončení.",
+      "Nejpočetnější souběžná skupina úkolů určující personální kapacitu."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 88,
+    "topic": "topic6",
+    "q": "Úkol má dva dny celkové časové rezervy a ostatní podmínky se nemění. Co způsobí jeho zpoždění o jeden den?",
+    "options": [
+      "Společný termín se zkrátí o den, rezerva úkolu zůstane dva dny.",
+      "Společný termín se posune o den, rezerva úkolu zůstane dva dny.",
+      "Společný termín zůstane, rezerva kritické cesty se zvýší o den.",
+      "Společný termín zůstane, rezerva úkolu se sníží na jeden den."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 89,
+    "topic": "topic6",
+    "q": "Co je obsahem projektového milníku „připraveno k otevření přihlášek“?",
+    "options": [
+      "Pravidelný termín porady pořadatelů zanesený do kalendáře.",
+      "Součet výdajů na pronájem prostoru a zajištění rozhodčích.",
+      "Odhad délky práce potřebné k odeslání prvních pozvánek týmům.",
+      "Ověřitelný stav s potvrzeným prostorem, formátem a podmínkami."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 90,
+    "topic": "topic6",
+    "q": "Pevné výdaje jsou 18 000 Kč, výdaje podle účasti 7 200 Kč a plánovací rezerva 2 800 Kč. Jaký je součet včetně rezervy?",
+    "options": [
+      "25 200 Kč.",
+      "28 000 Kč.",
+      "18 000 Kč.",
+      "20 800 Kč."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 91,
+    "topic": "topic6",
+    "q": "Tentýž pořadatel má ve stejném čase registraci i obsluhu výsledků na jiném místě. Jaký nedostatek personálního plánu to ukazuje?",
+    "options": [
+      "Nesoulad mezi účelem projektu a podmínkami dotační výzvy.",
+      "Časový střet obsazených rolí.",
+      "Chybějící definici cíle akce.",
+      "Nedostatek finanční rezervy."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 92,
+    "topic": "topic6",
+    "q": "Jakou funkci má orientační rizikové skóre pravděpodobnost krát dopad?",
+    "options": [
+      "Stanoví peněžní částku nutnou k úplnému odstranění rizika.",
+      "Vypočítá potřebný počet rozhodčích pro sportovní část akce.",
+      "Pomáhá stanovit pořadí pozornosti věnované rizikům.",
+      "Určí přípustnost rizika podle dosaženého pořadí v tabulce."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 93,
+    "topic": "topic6",
+    "q": "Která dvojice přiřazuje prevenci a náhradní postup při výpadku časomíry?",
+    "options": [
+      "Prevence: ruční měření při výpadku; náhrada: zkouška před akcí.",
+      "Prevence: zápis výsledku po utkání; náhrada: porada po turnaji.",
+      "Prevence: zkouška zařízení; náhrada: připravené ruční měření.",
+      "Prevence: odhad pojistného plnění; náhrada: úhrada pojistného."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 94,
+    "topic": "topic6",
+    "q": "Co má rozhodnout o obnovení programu přerušeného kvůli provozní překážce?",
+    "options": [
+      "Vyčerpání časové rezervy vymezené v harmonogramu.",
+      "Potvrzení plánované výše startovného v rozpočtu akce.",
+      "Souhlas většiny kapitánů s dodržením původního rozpisu.",
+      "Ověření podmínek a rozhodnutí oprávněné osoby."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 95,
+    "topic": "topic7",
+    "q": "Jak se liší nařízení a směrnice Evropské unie?",
+    "options": [
+      "Oba předpisy mají povahu dvoustranných mezinárodních smluv.",
+      "Oba předpisy vyžadují převzetí do českého zákona jako podmínku použitelnosti.",
+      "Nařízení je přímo použitelné, směrnice zpravidla vyžaduje vnitrostátní provedení.",
+      "Směrnice je přímo použitelná, nařízení zpravidla vyžaduje vnitrostátní provedení."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 96,
+    "topic": "topic7",
+    "q": "Kdo rozhoduje o správním odvolání a kdo o správní žalobě proti rozhodnutí?",
+    "options": [
+      "O obou prostředcích úřad prvního stupně.",
+      "O odvolání soud, o žalobě správní orgán.",
+      "O odvolání správní orgán, o žalobě soud.",
+      "O obou prostředcích dotčený orgán hájící veřejný zájem."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 97,
+    "topic": "topic7",
+    "q": "Město sjednává s klubem nájem tělocvičny. V jaké právní pozici při uzavření nájemní smlouvy vystupuje?",
+    "options": [
+      "Jako odvolací orgán přezkoumávající činnost správce.",
+      "Jako správní orgán rozhodující o žádosti klubu.",
+      "Jako smluvní strana v právně rovném vztahu.",
+      "Jako zákonodárce stanovující obecná práva a povinnosti klubu."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 98,
+    "topic": "topic7",
+    "q": "Klub má smluvní souhlas vlastníka se stavební úpravou haly. Jaký vztah má souhlas k případnému veřejnoprávnímu povolení?",
+    "options": [
+      "Řeší oprávnění vůči vlastníkovi i přípustnost úpravy podle stavebních předpisů.",
+      "Řeší oprávnění vůči vlastníkovi, povolení se posuzuje samostatně.",
+      "Nahrazuje povolení, jestliže vlastník zná účel a technický rozsah úpravy.",
+      "Stanoví podmínky nájmu a nahrazuje stanoviska dotčených orgánů."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 99,
+    "topic": "topic7",
+    "q": "Který znak odlišuje správní rozhodnutí od právního předpisu?",
+    "options": [
+      "Rozhodnutí řeší konkrétní věc, předpis obecný okruh situací.",
+      "Rozhodnutí upravuje vnitřní poměry spolku, předpis vzájemné závazky stran.",
+      "Rozhodnutí vzniká dohodou stran, předpis jednostranným úkonem žadatele.",
+      "Rozhodnutí upravuje obecný okruh situací, předpis konkrétní věc."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 100,
+    "topic": "topic7",
+    "q": "Která otázka patří do procesního práva?",
+    "options": [
+      "Jaké požární parametry musí sportovní stavba splnit?",
+      "Jak se doručuje rozhodnutí a podává odvolání?",
+      "Zda daný druh stavebního záměru vyžaduje povolení?",
+      "Jaké nájemné má klub platit vlastníkovi za tělocvičnu?"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 101,
+    "topic": "topic7",
+    "q": "Zvláštní zákon upravuje část správního postupu odlišně. Jaký vztah má tato úprava k obecnému správnímu řádu?",
+    "options": [
+      "Zvláštní pravidlo se použije pro danou otázku, obecná úprava ji doplňuje.",
+      "Obecný správní řád se použije přednostně i pro odlišně upravenou otázku.",
+      "Přednost se určí porovnáním data přijetí obou předpisů pro celé řízení.",
+      "Správní řád upravuje smluvní vztah, zvláštní zákon vnitřní poměry úřadu."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 102,
+    "topic": "topic7",
+    "q": "Jaký je vztah podzákonného právního předpisu k zákonu?",
+    "options": [
+      "Může rozšířit zákonnou pravomoc, pokud byl vydán později.",
+      "Má právní povahu vnitřního organizačního pokynu svého vydavatele.",
+      "Musí respektovat zákonné meze a rozsah svěřené pravomoci.",
+      "Má přednost v otázkách, které oproti zákonu upravuje podrobněji."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 103,
+    "topic": "topic7",
+    "q": "Novela je podepsána. Které údaje určují její použitelnost na již probíhající řízení?",
+    "options": [
+      "Vyhlášení, účinnost relevantní části a přechodná ustanovení.",
+      "Datum předložení návrhu, počet hlasů poslanců a podpis prezidenta.",
+      "Datum podpisu, datum tiskové zprávy a termín projednání návrhu.",
+      "Datum uzavření nájemní smlouvy a souhlas vlastníka s úpravou haly."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 104,
+    "topic": "topic7",
+    "q": "Která činnost patří do samostatné působnosti obce?",
+    "options": [
+      "Vydání stanoviska příslušného orgánu ochrany veřejného zdraví.",
+      "Rozhodnutí stavebního úřadu o povolení záměru.",
+      "Vyřízení svěřené živnostenské agendy obecním úřadem.",
+      "Schválení investice obce do vlastního sportoviště."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 105,
+    "topic": "topic7",
+    "q": "Jak se liší rozhodnutí příslušného orgánu obce od podpisu starosty při smluvním jednání?",
+    "options": [
+      "Orgán připraví doporučení, starosta podpisem přijme konečné rozhodnutí.",
+      "Usnesení orgánu je stavebním povolením, podpis starosty zakládá místní příslušnost.",
+      "Orgán schválí jednání, starosta obec zastupuje navenek.",
+      "Starosta schválí jednání, zastupitelstvo obec zastupuje navenek."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 106,
+    "topic": "topic7",
+    "q": "Co určuje věcná a co místní příslušnost správního orgánu?",
+    "options": [
+      "Věcná druh opravného prostředku, místní datum doručení rozhodnutí.",
+      "Věcná konkrétní sídlo úřadu, místní druh orgánu pro příslušnou agendu.",
+      "Věcná druh orgánu pro agendu, místní konkrétní úřad pro místo či osobu.",
+      "Věcná odvolací lhůtu, místní pořadí vyřizování přijatých žádostí."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 107,
+    "topic": "topic7",
+    "q": "Jaké postavení zpravidla získá osoba tím, že podá podnět k prověření porušení povinnosti?",
+    "options": [
+      "Je žadatelem a doručením podnětu zahajuje řízení na žádost.",
+      "Je dalším účastníkem řízení, protože úřadu dodal informaci o porušení povinnosti.",
+      "Je zmocněncem ostatních dotčených osob a jedná za ně před úřadem.",
+      "Je podatelem podnětu; účastenství se posuzuje podle zákona zvlášť."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 108,
+    "topic": "topic7",
+    "q": "Které oprávnění patří účastníkovi správního řízení v mezích procesních pravidel?",
+    "options": [
+      "Schvalovat právní předpis upravující podmínky dané činnosti.",
+      "Požadovat, aby úřad převzal jím navržený výrok rozhodnutí.",
+      "Vydávat závazné stanovisko jako dotčený orgán.",
+      "Navrhovat důkazy a vyjadřovat se k podkladům."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 109,
+    "topic": "topic7",
+    "q": "Ve které části povolení se vymezuje povolený rozsah akce a závazné podmínky?",
+    "options": [
+      "V poučení.",
+      "V odůvodnění.",
+      "Ve výroku.",
+      "V podpisové doložce."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 110,
+    "topic": "topic7",
+    "q": "Rozhodnutí bylo vydáno, ale ještě neoznámeno účastníkům. Co lze uzavřít o jeho právní moci?",
+    "options": [
+      "Vydání ještě neprokazuje, že rozhodnutí nabylo právní moci.",
+      "Právní moc vznikla přidělením spisové značky úřadem.",
+      "Právní moc vznikla podpisem oprávněné úřední osoby.",
+      "Právní moc vznikla datem uvedeným v záhlaví."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 111,
+    "topic": "topic7",
+    "q": "U kterého orgánu se zpravidla podává odvolání proti správnímu rozhodnutí?",
+    "options": [
+      "Přímo u orgánu, který má rozhodovat o odvolání.",
+      "U dotčeného orgánu, který vydal podkladové stanovisko.",
+      "U orgánu, který napadené rozhodnutí vydal.",
+      "U správního soudu příslušného k následnému přezkumu."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 112,
+    "topic": "topic7",
+    "q": "Klub podal úplnou žádost o městskou dotaci. Jaký vztah má podání žádosti k přidělení peněz?",
+    "options": [
+      "Přidělení závisí na příslušném režimu a rozhodnutí poskytovatele.",
+      "Žádost se projedná stejným postupem jako žádost o stavební povolení.",
+      "Úplnost žádosti zakládá právo na vyplacení požadované částky.",
+      "Doručení žádosti nahrazuje smlouvu o poskytnutí prostředků."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 113,
+    "topic": "topic7",
+    "q": "Co je novela právního předpisu?",
+    "options": [
+      "Soudní výklad konkrétního ustanovení platného zákona.",
+      "Nezávazný návrh nového textu připravený ministerstvem.",
+      "Předpis měnící ustanovení již existujícího předpisu.",
+      "Úplné znění původního předpisu zahrnující dříve přijaté změny."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 114,
+    "topic": "topic7",
+    "q": "Kdo vydává obecně závaznou vyhlášku obce v samostatné působnosti?",
+    "options": [
+      "Stavební úřad.",
+      "Zastupitelstvo obce.",
+      "Rada obce.",
+      "Starosta obce."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 115,
+    "topic": "topic7",
+    "q": "Která dvojice správně přiřazuje působnost místním právním předpisům?",
+    "options": [
+      "Obecně závazná vyhláška: rozhodování soudu; nařízení obce: smluvní jednání.",
+      "Obecně závazná vyhláška: přenesená; nařízení obce: samostatná.",
+      "Obecně závazná vyhláška i nařízení obce: smluvní autonomie vlastníka.",
+      "Obecně závazná vyhláška: samostatná; nařízení obce: přenesená."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 116,
+    "topic": "topic7",
+    "q": "Který úkon je podmínkou platnosti zákona?",
+    "options": [
+      "Podpis přijatého textu prezidentem republiky.",
+      "Doručení jeho textu osobám, které se jím mají řídit.",
+      "Vyhlášení ve Sbírce zákonů a mezinárodních smluv.",
+      "Zveřejnění schváleného návrhu na webu ministerstva."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 117,
+    "topic": "topic7",
+    "q": "K čemu slouží přechodná ustanovení při změně právní úpravy?",
+    "options": [
+      "Určují roční limity čerpání výdajů z obecního rozpočtu.",
+      "Určují podmínky zastupování člena spolku na členské schůzi.",
+      "Určují trvalé rozdělení zákonodárné, výkonné a soudní moci.",
+      "Určují režim dříve vzniklých situací a rozběhnutých řízení."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 118,
+    "topic": "topic7",
+    "q": "Která dvojice správně spojuje státní orgán s jeho rolí v dělbě moci?",
+    "options": [
+      "Parlament: územní samospráva; vláda: soudní moc.",
+      "Parlament: výkonná moc; vláda: zákonodárná moc.",
+      "Parlament: zákonodárná moc; vláda: výkonná moc.",
+      "Parlament: soudní moc; vláda: územní samospráva."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 119,
+    "topic": "topic7",
+    "q": "Obecní úřad vykonává státem svěřenou správní agendu. V jaké působnosti jedná?",
+    "options": [
+      "V postavení soukromého vlastníka.",
+      "V samostatné působnosti.",
+      "V přenesené působnosti.",
+      "V postavení žadatele o správní povolení."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 120,
+    "topic": "topic7",
+    "q": "Co z hlediska přípravy tribuny řeší územní plán?",
+    "options": [
+      "Pravomoc statutárního orgánu objednat stavební práce.",
+      "Povolení konkrétní tribuny včetně podmínek provedení.",
+      "Souhlas vlastníka s nakládáním s jeho pozemkem.",
+      "Přípustné využití a podmínky v daném území."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 121,
+    "topic": "topic7",
+    "q": "Která událost typicky zahajuje správní řízení na žádost?",
+    "options": [
+      "Odeslání informačního dotazu správnímu orgánu.",
+      "Doručení žádosti věcně a místně příslušnému orgánu.",
+      "Uzavření nájemní smlouvy žadatele s vlastníkem sportoviště.",
+      "Doručení stanoviska dotčeného orgánu pořadateli."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 122,
+    "topic": "topic7",
+    "q": "Jakou úlohu má dotčený orgán ve správním řízení?",
+    "options": [
+      "Chrání určený veřejný zájem zákonem stanoveným úkonem.",
+      "Rozhoduje o žádosti místo věcně příslušného správního orgánu.",
+      "Uplatňuje svá vlastnická práva jako další účastník řízení.",
+      "Jedná za žadatele na základě předložené plné moci."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 123,
+    "topic": "topic7",
+    "q": "Co označuje vykonatelnost správního rozhodnutí?",
+    "options": [
+      "Stav, kdy lze rozhodnutí vykonat podle příslušných podmínek.",
+      "Stav, kdy rozhodnutí poprvé převzal kterýkoli účastník.",
+      "Stav, kdy má žadatel souhlas vlastníka s využitím pozemku.",
+      "Stav, kdy úřad dokončil text a opatřil jej podpisem."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 124,
+    "topic": "topic7",
+    "q": "Jaká je obecná lhůta pro správní odvolání, nestanoví-li zvláštní zákon jinak?",
+    "options": [
+      "30 dnů od podání původní žádosti.",
+      "30 dnů od zveřejnění právního předpisu pro danou agendu.",
+      "15 dnů od oznámení rozhodnutí.",
+      "15 dnů od vydání rozhodnutí."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 125,
+    "topic": "topic7",
+    "q": "Která podmínka se zpravidla vyžaduje před správní žalobou proti rozhodnutí?",
+    "options": [
+      "Uzavření veřejnoprávní smlouvy o přidělení obecní dotace.",
+      "Souhlas správního orgánu s přezkumem jeho rozhodnutí.",
+      "Předložení nové žádosti o stejnou věc úřadu prvního stupně.",
+      "Vyčerpání přípustných řádných opravných prostředků."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 126,
+    "topic": "topic7",
+    "q": "Jakou formou se poskytuje obecní dotace v režimu § 10a zákona o rozpočtových pravidlech územních rozpočtů?",
+    "options": [
+      "Darovací smlouvou.",
+      "Obecní vyhláškou.",
+      "Veřejnoprávní smlouvou.",
+      "Správním rozhodnutím."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 127,
+    "topic": "topic8",
+    "q": "Pravidla dávají splnění limitu přednost a připouštějí posouzení výjimky. Jaký účinek má splnění limitu?",
+    "options": [
+      "Zařazuje sportovce do skupiny žadatelů o nominační výjimku.",
+      "Zakládá konečnou nominaci po ověření výsledkové listiny.",
+      "Zakládá výchozí přednost poměřovanou s upravenou výjimkou.",
+      "Mění členství sportovce v klubu na smlouvu o poskytování služeb."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 128,
+    "topic": "topic8",
+    "q": "Sportovec doložil podmínky umožňující posoudit nominační výjimku. Co z toho plyne?",
+    "options": [
+      "Podklady se považují za pravomocné správní rozhodnutí o nominaci.",
+      "Pravomoc rozhodnout přechází na navrhovatele výjimky.",
+      "Výjimka je udělena dnem doložení posledního podkladu.",
+      "Oprávněný orgán má možnost výjimku věcně posoudit."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 129,
+    "topic": "topic8",
+    "q": "Které tři roviny zahrnuje férovost nominačního rozhodnutí?",
+    "options": [
+      "Postup, počet závodů a výše startovného.",
+      "Výsledek, postup a zacházení se sportovci.",
+      "Výsledek, rozpočet a sportovní popularita.",
+      "Příjmy, výdaje a konečný hospodářský výsledek."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 130,
+    "topic": "topic8",
+    "q": "Trenér má hlasovat o nominaci vlastního dítěte. Jak se rozliší střet zájmů od prokázaného zvýhodnění?",
+    "options": [
+      "Příbuzenství převádí rozhodovací pravomoc na dotčeného sportovce.",
+      "Střet vzniká po zvýhodnění; osobní vazba je jeho následkem.",
+      "Osobní vazba se posuzuje jako důkaz pozměnění výsledků.",
+      "Střet vzniká osobní vazbou; zvýhodnění se musí doložit."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 131,
+    "topic": "topic8",
+    "q": "Dítě člena komise může soutěžit v dané kategorii až příští sezónu. Jaký druh střetu se má předem řešit?",
+    "options": [
+      "Skutečný střet.",
+      "Rozpočtová odchylka.",
+      "Potenciální střet.",
+      "Zdánlivý střet."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 132,
+    "topic": "topic8",
+    "q": "Veřejnost pokládá dva jmenovce za příbuzné, ale ověřená vazba neexistuje. O jaký typ střetu jde?",
+    "options": [
+      "Skutečný střet.",
+      "Zdánlivý střet.",
+      "Potenciální střet.",
+      "Procesní nečinnost."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 133,
+    "topic": "topic8",
+    "q": "Osobní trenér je ve střetu zájmů při nominaci svěřence. Jak lze využít jeho odborný vstup a oddělit jej od rozhodování?",
+    "options": [
+      "Převzít podklady a nechat jej vést poradu s tím, že se závěrečného hlasování zdrží.",
+      "Převzít ověřitelné podklady a rozhodnout bez jeho účasti na poradě o pořadí.",
+      "Považovat jeho podklad za závazné stanovisko dotčeného správního orgánu.",
+      "Pověřit jej výběrem rozhodných podkladů a komisi předložit jeho konečný návrh."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 134,
+    "topic": "topic8",
+    "q": "Komise přisoudí čerstvému výkonu větší váhu než dřívějším výsledkům, ačkoli tomu neodpovídají původní kritéria. Jaké zkreslení to vystihuje?",
+    "options": [
+      "Střet zájmů z rodinné vazby.",
+      "Zpětné ospravedlnění rozhodnutí.",
+      "Efekt posledního výsledku.",
+      "Potvrzovací zkreslení."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 135,
+    "topic": "topic8",
+    "q": "Člen komise si oblíbí kandidáta a vyhledává důvody podporující jeho nominaci. Jaké zkreslení to vystihuje?",
+    "options": [
+      "Efekt posledního výsledku.",
+      "Zpětné ospravedlnění rozhodnutí.",
+      "Nedostatek místní příslušnosti úřadu.",
+      "Potvrzovací zkreslení při hodnocení."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 136,
+    "topic": "topic8",
+    "q": "Který postup omezuje zpětné ospravedlňování nominace?",
+    "options": [
+      "Převést hlasování o nominaci do režimu veřejnoprávní smlouvy.",
+      "Vybrat kandidáta a potom sestavit kritéria odpovídající jeho výkonům.",
+      "Uzavřít hlasování a následně shromáždit důvody podporující vítěze.",
+      "Zapsat podklady a jejich hodnoticí priority před výběrem jména."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 137,
+    "topic": "topic8",
+    "q": "Která informace v odůvodnění umožní posoudit odbornou úvahu nominační komise?",
+    "options": [
+      "Kdo nominaci zveřejnil a kolik reakcí získala na klubovém profilu.",
+      "Které podklady rozhodly a proč jim komise přisoudila danou váhu.",
+      "Kdy byla objednána doprava nominovaného družstva na závody.",
+      "Kdo z členů komise oznámil vazbu a kdy opustil jednání."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 138,
+    "topic": "topic8",
+    "q": "Sportovec namítne nesprávný oficiální čas použitý při nominaci. Jaký postup odpovídá námitce chyby v podkladech?",
+    "options": [
+      "Přehodnotit váhy kritérií při zachování původně uvedeného času.",
+      "Potvrdit nominaci podle pořadí v již zveřejněném oznámení.",
+      "Uplatnit na pořadatele pojistný nárok z odpovědnosti za škodu.",
+      "Ověřit výsledek a posoudit vliv opravy na rozhodnutí."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 139,
+    "topic": "topic9",
+    "q": "Který údaj vedle počtu sledujících pomáhá posoudit vhodnost sportovce pro místní reklamní kampaň?",
+    "options": [
+      "Datum posledního zvýšení počtu jeho sledujících.",
+      "Územní a zájmová skladba jeho publika.",
+      "Výše splatných členských příspěvků v klubovém účetnictví.",
+      "Počet veřejných příspěvků zveřejněných v minulém roce."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 140,
+    "topic": "topic9",
+    "q": "Co v dohodě sportovce s partnerem vymezuje exkluzivita?",
+    "options": [
+      "Způsob úhrady škody při zranění účastníka kurzu.",
+      "Oprávnění partnera využívat vytvořený obsah ve vlastní reklamě.",
+      "Postup schvalování příspěvků před jejich zveřejněním.",
+      "Omezení dalších spoluprací v určeném rozsahu a období."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 141,
+    "topic": "topic9",
+    "q": "Sportovec dostane nabídku od konkurenta klubového partnera. Který podklad rozhoduje o možné kolizi závazků?",
+    "options": [
+      "Rozdíl mezi výší nabídek obou partnerů.",
+      "Konkrétní rozsah dosavadních klubových a osobních dohod.",
+      "Výše pojistné částky sjednané pro úraz sportovce při soutěži.",
+      "Skutečnost, že nový příspěvek má vyjít na osobním profilu."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 142,
+    "topic": "topic9",
+    "q": "Na registrační odkaz přišlo 60 kliknutí a vzniklo 12 registrací. Jaký je poměr dokončených registrací ke kliknutím?",
+    "options": [
+      "50 %.",
+      "12 %.",
+      "5 %.",
+      "20 %."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 143,
+    "topic": "topic9",
+    "q": "Který ukazatel dokládá skutečné naplnění workshopu lidmi?",
+    "options": [
+      "Počet kliknutí na registrační odkaz.",
+      "Počet odpovědí na anketu o preferovaném termínu akce.",
+      "Počet přítomných účastníků.",
+      "Počet dokončených registrací."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 144,
+    "topic": "topic9",
+    "q": "Na akci přišlo deset lidí, sedm uvedlo odkaz kampaně a u tří zdroj neznáme. Jaký závěr odpovídá zjištěným datům?",
+    "options": [
+      "Kampaň přivedla deset účastníků, protože proběhla před akcí.",
+      "Sedm účastníků uvedlo kampaň, u tří zůstává původ neurčený.",
+      "Kampaň měla sedm kliknutí a tři nedokončené registrace.",
+      "Kampaň měla deset registrací a sedm skutečně přítomných lidí."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 145,
+    "topic": "topic9",
+    "q": "Která trojice ve vyhodnocení kampaně rozlišuje výstup, naměřený údaj a interpretaci?",
+    "options": [
+      "Počet registrací, počet kliknutí, počet dosažených účtů.",
+      "Zveřejněné video, 60 kliknutí, odhad přínosu pro registrace.",
+      "Cena pronájmu, výše startovného, celkové výdaje na akci.",
+      "Zveřejněné video, čas vydání videa, počet vydaných příspěvků."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 146,
+    "topic": "topic9",
+    "q": "Partner chce vytvořené video použít v další vlastní reklamě. Kterou oblast dohody je třeba vymezit?",
+    "options": [
+      "Rozsah a termín původního zveřejnění na profilu sportovce.",
+      "Rozsah a dobu oprávnění k dalšímu užití obsahu.",
+      "Rozsah a způsob výpočtu pojistného plnění za úraz sportovce.",
+      "Rozsah a dobu zákazu spolupráce s konkurenčními značkami."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": 147,
+    "topic": "topic9",
+    "q": "Která situace vyžaduje rozpoznatelnost obchodního účelu, i když sportovec neobdrží peníze?",
+    "options": [
+      "Reklamní příspěvek výměnou za výrobek nebo službu.",
+      "Soukromé sdělení zkušenosti bez dohodnutého protiplnění.",
+      "Zápis výsledků závodu do interního tréninkového deníku.",
+      "Nezávislé hodnocení výrobku zakoupeného z vlastních prostředků."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": 148,
+    "topic": "topic9",
+    "q": "Sportovec zveřejní reklamu na osobním profilu v klubovém dresu. Jaký vztah to může mít k pověsti klubu?",
+    "options": [
+      "Klubový dres potvrzuje rozsah pojistného krytí reklamní spolupráce.",
+      "Osobní profil vymezuje reklamu jako oddělenou od klubové pověsti.",
+      "Publikum může reklamu spojit s klubem prostřednictvím sportovce.",
+      "Klubový dres potvrzuje souhlas klubu s novou reklamní spoluprací."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": 149,
+    "topic": "topic9",
+    "q": "Partner požaduje tvrzení o zaručeném účinku výrobku, pro které sportovec nemá podklady. Co je třeba před zveřejněním udělat?",
+    "options": [
+      "Sjednat převzetí odpovědnosti partnerem místo ověření obsahu.",
+      "Potvrdit tvrzení vlastní dobrou zkušeností s výrobkem.",
+      "Převést sjednanou odměnu do evidence náhrad cestovních výdajů.",
+      "Získat podklady a posoudit přípustnost použití tvrzení."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": 150,
+    "topic": "topic9",
+    "q": "Nedoložené reklamní tvrzení už bylo zveřejněno. Které kroky řeší jeho nápravu vůči publiku?",
+    "options": [
+      "Zjistit rozsah, zastavit šíření a srozumitelně opravit tvrzení.",
+      "Převést příjem z reklamy do oddělené rozpočtové rezervy klubu.",
+      "Smazat příspěvek a chybu vypořádat v interním reportu partnerovi.",
+      "Doplnit poděkování partnerovi a ponechat původní tvrzení v textu."
+    ],
+    "correct": [
+      0
+    ]
+  }
+];
+
+    // ==================== STATE & STORAGE ====================
+    const STORAGE_KEY = "sml_2026_2027_progress_v1";
+
+    let progress = loadProgress();
+    function defaultProgress() {
+      return {
+        mastered: {},      // id -> true/false
+        wrong: {},         // id -> count of errors (deleted or marked false when fixed? Let's keep wrongIds boolean map for "needs review" + attempts)
+        bookmarked: {},    // id -> true
+        attempts: 0,
+        correctAttempts: 0,
+        streak: 0,
+        bestStreak: 0,
+        fcRating: {},      // id -> 'again'|'hard'|'good'
+        examHistory: []
+      };
+    }
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultProgress();
+        return Object.assign(defaultProgress(), JSON.parse(raw));
+      } catch {
+        return defaultProgress();
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      } catch {}
+      updateStatsUI();
+    }
+
+    // ==================== HELPERS ====================
+    const LETTERS = ["a", "b", "c", "d", "e", "f"];
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function normalizeText(str) {
+      return String(str || "")
+        .trim()
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, " ");
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function getQType(q) {
+      if (q.type === "open") return "open";
+      if (q.type === "multi" || q.correct.length > 1) return "multi";
+      return "single";
+    }
+
+    function getCorrectAnswerText(q) {
+      if (getQType(q) === "open") return q.answer;
+      return q.correct.map(i => `${LETTERS[i]}. ${q.options[i]}`).join("\n");
+    }
+
+    // ==================== FILTERING & QUEUE ====================
+    let currentMode = "quiz";
+    let filteredQuestions = [];
+    let quizIndex = 0;
+    let quizState = null; // { q, optionOrder, selectedIndices, checked, isCorrect, openInput }
+    let fcIndex = 0;
+    let fcFlipped = false;
+
+    const elFilterTopicPicker = document.getElementById("filterTopicPicker");
+    const elExamTopicPicker = document.getElementById("examTopicPicker");
+    const elFilterStatus = document.getElementById("filterStatus");
+    const elShuffleQ = document.getElementById("chkShuffleQuestions");
+    const elShuffleO = document.getElementById("chkShuffleOptions");
+
+    function updateTopicPickerSummary(picker) {
+      const checked = Array.from(picker.querySelectorAll("[data-topic]:checked"));
+      const value = picker.querySelector("[data-topic-summary]");
+      const allChecked = picker.querySelector("[data-topic-all]").checked;
+      const total = picker.querySelectorAll("[data-topic]").length;
+      const text = allChecked || checked.length === total
+        ? "Všechny okruhy"
+        : checked.length === 0
+          ? "Žádné okruhy"
+          : checked.length === 1
+            ? checked[0].closest(".topic-option").querySelector(".topic-option-name").textContent
+            : `Vybráno ${checked.length} okruhů`;
+      value.textContent = text;
+      picker.querySelector("summary").setAttribute("aria-label", `${picker.id === "filterTopicPicker" ? "Procvičování" : "Test"}: ${text}`);
+    }
+
+    function setSelectedTopics(picker, topics) {
+      const selected = topics instanceof Set ? topics : null;
+      const allSelected = !selected || selected.size === picker.querySelectorAll("[data-topic]").length;
+      picker.querySelector("[data-topic-all]").checked = allSelected;
+      picker.querySelectorAll("[data-topic]").forEach(input => {
+        input.checked = !allSelected && selected.has(input.value);
+      });
+      updateTopicPickerSummary(picker);
+    }
+
+    function selectedTopics(picker) {
+      if (picker.querySelector("[data-topic-all]").checked) return null;
+      return new Set(Array.from(picker.querySelectorAll("[data-topic]:checked"), input => input.value));
+    }
+
+    function populateTopicSelects() {
+      const counts = {};
+      for (const q of QUESTIONS) counts[q.topic] = (counts[q.topic] || 0) + 1;
+      [elFilterTopicPicker, elExamTopicPicker].forEach(picker => {
+        const options = picker.querySelector("[data-topic-options]");
+        options.innerHTML = "";
+        const allLabel = document.createElement("label");
+        allLabel.className = "topic-option topic-option-all";
+        const allCheckbox = document.createElement("input");
+        allCheckbox.type = "checkbox";
+        allCheckbox.checked = true;
+        allCheckbox.dataset.topicAll = "true";
+        const allName = document.createElement("span");
+        allName.className = "topic-option-name";
+        allName.textContent = "Všechny okruhy";
+        allLabel.append(allCheckbox, allName);
+        options.appendChild(allLabel);
+        for (const [key, label] of Object.entries(TOPICS)) {
+          const optionLabel = document.createElement("label");
+          optionLabel.className = "topic-option";
+          const checkbox = document.createElement("input");
+          checkbox.type = "checkbox";
+          checkbox.value = key;
+          checkbox.dataset.topic = "true";
+          const name = document.createElement("span");
+          name.className = "topic-option-name";
+          name.textContent = label;
+          const count = document.createElement("span");
+          count.className = "topic-option-count";
+          count.textContent = counts[key] || 0;
+          optionLabel.append(checkbox, name, count);
+          options.appendChild(optionLabel);
+        }
+        picker.addEventListener("change", event => {
+          if (event.target.matches("[data-topic-all]")) {
+            picker.querySelectorAll("[data-topic]").forEach(input => { input.checked = false; });
+          } else if (event.target.matches("[data-topic]")) {
+            const checked = picker.querySelectorAll("[data-topic]:checked");
+            const total = picker.querySelectorAll("[data-topic]").length;
+            picker.querySelector("[data-topic-all]").checked = checked.length === total;
+          }
+          updateTopicPickerSummary(picker);
+        });
+        updateTopicPickerSummary(picker);
+      });
+    }
+
+    function getFilteredList(topicVal = selectedTopics(elFilterTopicPicker), statusVal = elFilterStatus.value, shuffle = elShuffleQ.checked) {
+      let list = QUESTIONS.filter(q => {
+        if (topicVal && !topicVal.has(q.topic)) return false;
+        if (statusVal === "unseen") return !progress.mastered[q.id] && !progress.wrong[q.id];
+        if (statusVal === "wrong") return !!progress.wrong[q.id];
+        if (statusVal === "bookmarked") return !!progress.bookmarked[q.id];
+        if (statusVal === "multi") return getQType(q) === "multi";
+        if (statusVal === "open") return getQType(q) === "open";
+        if (statusVal === "notes") return !!q.note;
+        return true;
+      });
+      if (shuffle) list = shuffleArray(list);
+      return list;
+    }
+
+    function refreshFilters(resetIdx = true) {
+      filteredQuestions = getFilteredList();
+      if (resetIdx) {
+        quizIndex = 0;
+        fcIndex = 0;
+      } else {
+        if (quizIndex >= filteredQuestions.length) quizIndex = 0;
+        if (fcIndex >= filteredQuestions.length) fcIndex = 0;
+      }
+      if (currentMode === "quiz") startQuizQuestion();
+      if (currentMode === "flashcards") renderFlashcard();
+      if (currentMode === "browse") renderBrowse();
+    }
+
+    // ==================== STATS UI ====================
+    function updateStatsUI() {
+      const masteredCount = Object.values(progress.mastered).filter(Boolean).length;
+      const wrongCount = Object.values(progress.wrong).filter(Boolean).length;
+      const bookmarkedCount = Object.values(progress.bookmarked).filter(Boolean).length;
+      const acc = progress.attempts > 0 ? Math.round((progress.correctAttempts / progress.attempts) * 100) : 0;
+
+      document.getElementById("statMastered").textContent = masteredCount;
+      document.getElementById("statMasteredBar").style.width = `${Math.round((masteredCount / QUESTIONS.length) * 100)}%`;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("statAttempts").textContent = `(${progress.attempts} pokusů)`;
+      document.getElementById("statStreak").textContent = progress.streak;
+      document.getElementById("statBestStreak").textContent = `max ${progress.bestStreak}`;
+      document.getElementById("statWrongCount").textContent = wrongCount;
+      document.getElementById("statBookmarkedCount").textContent = bookmarkedCount;
+    }
+
+    function recordAnswer(q, isCorrect) {
+      progress.attempts += 1;
+      if (isCorrect) {
+        progress.correctAttempts += 1;
+        progress.streak += 1;
+        if (progress.streak > progress.bestStreak) progress.bestStreak = progress.streak;
+        progress.mastered[q.id] = true;
+        delete progress.wrong[q.id];
+      } else {
+        progress.streak = 0;
+        progress.wrong[q.id] = true;
+      }
+      saveProgress();
+    }
+
+    function toggleBookmark(id) {
+      if (progress.bookmarked[id]) delete progress.bookmarked[id];
+      else progress.bookmarked[id] = true;
+      saveProgress();
+    }
+
+    // ==================== MODE SWITCHING ====================
+    function setMode(mode) {
+      currentMode = mode;
+      document.body.classList.toggle("flashcards-mode", mode === "flashcards");
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mode === mode);
+      });
+      document.querySelectorAll(".view-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById(`view-${mode}`).classList.remove("hidden");
+
+      const showGlobalToolbar = mode === "quiz" || mode === "flashcards" || mode === "browse";
+      document.getElementById("globalToolbar").classList.toggle("hidden", !showGlobalToolbar);
+      document.getElementById("orderControls").classList.toggle("hidden", mode === "browse");
+
+      if (mode === "quiz") startQuizQuestion();
+      if (mode === "flashcards") renderFlashcard();
+      if (mode === "browse") renderBrowse();
+    }
+
+    document.querySelectorAll(".nav-tab").forEach(btn => {
+      btn.addEventListener("click", () => setMode(btn.dataset.mode));
+    });
+
+    // ==================== MODE 1: QUIZ ====================
+    function buildOptionOrder(q) {
+      const indices = q.options.map((_, i) => i);
+      return elShuffleO.checked ? shuffleArray(indices) : indices;
+    }
+
+    function startQuizQuestion() {
+      const container = document.getElementById("quizCard");
+      if (filteredQuestions.length === 0) {
+        container.innerHTML = `
+          <div style="text-align:center; padding:30px 10px;">
+            <h3 style="margin-top:0;">Žádné otázky neodpovídají zvolenému filtru</h3>
+            <p style="color:var(--text-muted);">Zkus změnit okruh nebo filtr nahoře (např. na „Všechny otázky“).</p>
+            <button class="btn btn-primary" onclick="resetFiltersToAll()">Zobrazit všechny otázky</button>
+          </div>`;
+        quizState = null;
+        return;
+      }
+      if (quizIndex >= filteredQuestions.length) quizIndex = 0;
+      const q = filteredQuestions[quizIndex];
+      quizState = {
+        q,
+        optionOrder: buildOptionOrder(q),
+        selectedIndices: [],
+        checked: false,
+        isCorrect: false,
+        openInput: ""
+      };
+      renderQuizCard();
+    }
+
+    window.resetFiltersToAll = function() {
+      setSelectedTopics(elFilterTopicPicker, null);
+      elFilterStatus.value = "all";
+      refreshFilters(true);
+    };
+
+    function renderQuizCard() {
+      const container = document.getElementById("quizCard");
+      const { q, optionOrder, selectedIndices, checked, isCorrect } = quizState;
+      const qType = getQType(q);
+      const isBookmarked = !!progress.bookmarked[q.id];
+      const isMastered = !!progress.mastered[q.id];
+      const isWrong = !!progress.wrong[q.id];
+
+      let statusBadge = "";
+      if (isMastered) statusBadge = `<span class="badge badge-ok">✓ Zvládnuto</span>`;
+      else if (isWrong) statusBadge = `<span class="badge badge-bad">! K procvičení</span>`;
+
+      let typeBadge = "";
+      if (qType === "multi") typeBadge = `<span class="badge badge-multi">Více správných (${q.correct.length})</span>`;
+      if (qType === "open") typeBadge = `<span class="badge badge-multi">Doplň latinský název</span>`;
+
+      let bodyHtml = "";
+      if (qType === "open") {
+        bodyHtml = `
+          <div class="open-answer-box">
+            <input type="text" id="quizOpenInput" placeholder="Napiš přesný latinský název..." value="${esc(quizState.openInput)}" ${checked ? "disabled" : ""} autocomplete="off" />
+            ${!checked ? `<button class="btn btn-primary" id="btnQuizCheckOpen">Zkontrolovat</button>` : ""}
+          </div>
+          ${!checked ? `<div style="margin-top:8px;"><button class="btn btn-sm" id="btnQuizRevealOpen">Nevím — ukázat odpověď</button></div>` : ""}
+        `;
+      } else {
+        bodyHtml = `<div class="options-list">`;
+        optionOrder.forEach((origIdx, displayIdx) => {
+          const isSelected = selectedIndices.includes(origIdx);
+          const isTrueOpt = q.correct.includes(origIdx);
+          let cls = "option-btn";
+          if (!checked && isSelected) cls += " selected";
+          if (checked) {
+            if (isTrueOpt && isSelected) cls += " correct";
+            else if (isTrueOpt && !isSelected) cls += " missed";
+            else if (!isTrueOpt && isSelected) cls += " wrong";
+          }
+          bodyHtml += `
+            <button class="${cls}" data-orig-idx="${origIdx}" ${checked ? "disabled" : ""}>
+              <span class="option-key">${LETTERS[displayIdx].toUpperCase()}</span>
+              <span class="option-text">${esc(q.options[origIdx])}</span>
+            </button>
+          `;
+        });
+        bodyHtml += `</div>`;
+        if (qType === "multi" && !checked) {
+          bodyHtml += `<div style="margin-top:12px;"><button class="btn btn-primary" id="btnQuizSubmitMulti" ${selectedIndices.length === 0 ? "disabled" : ""}>Potvrdit výběr (${selectedIndices.length})</button></div>`;
+        }
+      }
+
+      let feedbackHtml = "";
+      if (checked) {
+        if (isCorrect) {
+          feedbackHtml = `<div class="feedback-box ok"><strong>✓ Správně!</strong> ${qType === "open" ? `Odpověď: <code>${esc(q.answer)}</code>` : ""}</div>`;
+        } else {
+          const ansText = qType === "open"
+            ? `<code>${esc(q.answer)}</code>`
+            : q.correct.map(i => esc(q.options[i])).join(" · ");
+          feedbackHtml = `<div class="feedback-box bad"><strong>✕ Chyba.</strong> Správná odpověď: <strong>${ansText}</strong></div>`;
+        }
+      }
+
+      const noteHtml = (checked && q.note) ? `<div class="note-box">📝 <strong>Poznámka z PDF:</strong> ${esc(q.note)}</div>` : "";
+
+      container.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">Otázka #${q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            <span class="badge">${quizIndex + 1} / ${filteredQuestions.length}</span>
+            ${typeBadge}
+            ${statusBadge}
+          </div>
+          <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" id="btnQuizBookmark">
+            ${isBookmarked ? "★ V záložkách" : "☆ Záložka"}
+          </button>
+        </div>
+
+        <h2 class="q-title">${esc(q.q)}</h2>
+        ${bodyHtml}
+        ${feedbackHtml}
+        ${noteHtml}
+
+        <div class="q-footer">
+          <div style="display:flex; gap:8px;">
+            <button class="btn" id="btnQuizPrev" ${quizIndex === 0 ? "disabled" : ""}>← Předchozí</button>
+            <button class="btn" id="btnQuizJump">Skočit na #</button>
+          </div>
+          <div style="display:flex; gap:8px;">
+            ${!checked ? `<button class="btn" id="btnQuizSkip">Přeskočit →</button>` : `<button class="btn btn-primary" id="btnQuizNext">Další otázka →</button>`}
+          </div>
+        </div>
+      `;
+
+      // Bindings
+      document.getElementById("btnQuizBookmark").onclick = () => {
+        toggleBookmark(q.id);
+        renderQuizCard();
+      };
+      document.getElementById("btnQuizPrev").onclick = () => {
+        if (quizIndex > 0) { quizIndex--; startQuizQuestion(); }
+      };
+      document.getElementById("btnQuizJump").onclick = () => {
+        const num = prompt(`Zadej číslo otázky (1–150) nebo pořadí ve filtru:`);
+        if (!num) return;
+        const n = parseInt(num, 10);
+        const found = filteredQuestions.findIndex(item => item.id === n);
+        if (found !== -1) { quizIndex = found; startQuizQuestion(); }
+        else alert(`Otázka #${n} není v aktuálně vyfiltrovaném seznamu.`);
+      };
+      const skipBtn = document.getElementById("btnQuizSkip");
+      if (skipBtn) skipBtn.onclick = nextQuizQuestion;
+      const nextBtn = document.getElementById("btnQuizNext");
+      if (nextBtn) nextBtn.onclick = nextQuizQuestion;
+
+      if (qType === "open") {
+        const inp = document.getElementById("quizOpenInput");
+        if (inp && !checked) {
+          inp.focus();
+          inp.oninput = (e) => { quizState.openInput = e.target.value; };
+          inp.onkeydown = (e) => { if (e.key === "Enter") checkOpenAnswer(false); };
+        }
+        const chkBtn = document.getElementById("btnQuizCheckOpen");
+        if (chkBtn) chkBtn.onclick = () => checkOpenAnswer(false);
+        const revBtn = document.getElementById("btnQuizRevealOpen");
+        if (revBtn) revBtn.onclick = () => checkOpenAnswer(true);
+      } else {
+        container.querySelectorAll(".option-btn").forEach(btn => {
+          btn.onclick = () => {
+            const origIdx = Number(btn.dataset.origIdx);
+            if (qType === "single") {
+              quizState.selectedIndices = [origIdx];
+              evaluateChoiceQuiz();
+            } else {
+              const pos = quizState.selectedIndices.indexOf(origIdx);
+              if (pos >= 0) quizState.selectedIndices.splice(pos, 1);
+              else quizState.selectedIndices.push(origIdx);
+              renderQuizCard();
+            }
+          };
+        });
+        const multiBtn = document.getElementById("btnQuizSubmitMulti");
+        if (multiBtn) multiBtn.onclick = evaluateChoiceQuiz;
+      }
+    }
+
+    function checkOpenAnswer(forceReveal) {
+      const q = quizState.q;
+      const ok = !forceReveal && normalizeText(quizState.openInput) === normalizeText(q.answer);
+      quizState.checked = true;
+      quizState.isCorrect = ok;
+      recordAnswer(q, ok);
+      renderQuizCard();
+    }
+
+    function evaluateChoiceQuiz() {
+      const q = quizState.q;
+      const selSorted = quizState.selectedIndices.slice().sort((a, b) => a - b);
+      const corSorted = q.correct.slice().sort((a, b) => a - b);
+      const ok = selSorted.length === corSorted.length && selSorted.every((v, i) => v === corSorted[i]);
+      quizState.checked = true;
+      quizState.isCorrect = ok;
+      recordAnswer(q, ok);
+      renderQuizCard();
+    }
+
+    function nextQuizQuestion() {
+      if (filteredQuestions.length === 0) return;
+      quizIndex = (quizIndex + 1) % filteredQuestions.length;
+      startQuizQuestion();
+    }
+
+    // ==================== MODE 2: FLASHCARDS ====================
+    const flashcardEl = document.getElementById("flashcardEl");
+    function fitFlashcardHeight() {
+      const front = document.getElementById("fcFront");
+      const back = document.getElementById("fcBack");
+      flashcardEl.style.height = "auto";
+      requestAnimationFrame(() => {
+        const contentHeight = Math.max(front.scrollHeight, back.scrollHeight, 310);
+        flashcardEl.style.height = `${contentHeight}px`;
+      });
+    }
+    window.addEventListener("resize", () => {
+      if (currentMode === "flashcards") fitFlashcardHeight();
+    });
+    flashcardEl.addEventListener("click", (e) => {
+      if (e.target.closest("button")) return;
+      fcFlipped = !fcFlipped;
+      flashcardEl.classList.toggle("flipped", fcFlipped);
+    });
+
+    function renderFlashcard() {
+      const front = document.getElementById("fcFront");
+      const back = document.getElementById("fcBack");
+      const counter = document.getElementById("fcCounter");
+
+      if (filteredQuestions.length === 0) {
+        counter.textContent = "0 / 0";
+        front.innerHTML = `<div class="flashcard-body"><h3>Žádné karty pro tento filtr</h3><button class="btn btn-primary" onclick="resetFiltersToAll()">Zobrazit všechny</button></div>`;
+        back.innerHTML = "";
+        return;
+      }
+
+      if (fcIndex >= filteredQuestions.length) fcIndex = 0;
+      const q = filteredQuestions[fcIndex];
+      fcFlipped = false;
+      flashcardEl.classList.remove("flipped");
+      counter.textContent = `Karta ${fcIndex + 1} / ${filteredQuestions.length} (Otázka #${q.id})`;
+
+      const showOpts = document.getElementById("chkFcShowOptions").checked;
+      const isBookmarked = !!progress.bookmarked[q.id];
+      const rating = progress.fcRating[q.id];
+      const ratingBadge = rating === "good"
+        ? `<span class="badge badge-ok">Umím</span>`
+        : rating === "hard"
+        ? `<span class="badge badge-multi">Těžké</span>`
+        : rating === "again"
+        ? `<span class="badge badge-bad">Zopakovat</span>`
+        : "";
+
+      const optsHtml = (showOpts && q.options.length > 0)
+        ? `<div class="flashcard-hint-list">${q.options.map((o, i) => `<div><strong>${LETTERS[i]}.</strong> ${esc(o)}</div>`).join("")}</div>`
+        : "";
+
+      front.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">#${q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            ${ratingBadge}
+          </div>
+          <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" id="btnFcBookmark">${isBookmarked ? "★" : "☆"}</button>
+        </div>
+        <div class="flashcard-body">
+          <div style="font-size:0.78rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-muted); margin-bottom:8px;">Otázka</div>
+          <div class="flashcard-question">${esc(q.q)}</div>
+          ${optsHtml}
+        </div>
+        <div style="text-align:center; font-size:0.82rem; color:var(--text-muted);">Klikni pro otočení a zobrazení odpovědi</div>
+      `;
+
+      const ansLines = getQType(q) === "open"
+        ? `<div>${esc(q.answer)}</div>`
+        : q.options.map((option, i) => `<div class="flashcard-answer-option ${q.correct.includes(i) ? "is-correct" : ""}"><strong>${LETTERS[i]}.</strong><span>${esc(option)}</span></div>`).join("");
+
+      back.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">#${q.id}</span>
+          <span class="badge badge-ok">Možnosti · správná je zvýrazněná</span>
+          </div>
+          <span></span>
+        </div>
+        <div class="flashcard-body">
+          <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;">${esc(q.q)}</div>
+          <div class="flashcard-answer">${ansLines}</div>
+          ${q.note ? `<div class="note-box" style="text-align:left; max-width:650px; margin:14px auto 0;">📝 ${esc(q.note)}</div>` : ""}
+        </div>
+        <div style="text-align:center; font-size:0.82rem; color:var(--text-muted);">Ohodnoť svou znalost tlačítky níže (1 / 2 / 3)</div>
+      `;
+
+      // The layered faces cannot set the parent's height through normal flow.
+      // Measure both sides so long questions and all choices fit without clipping.
+      fitFlashcardHeight();
+
+      const bmBtn = document.getElementById("btnFcBookmark");
+      if (bmBtn) bmBtn.onclick = (e) => {
+        e.stopPropagation();
+        toggleBookmark(q.id);
+        renderFlashcard();
+      };
+    }
+
+    document.getElementById("chkFcShowOptions").addEventListener("change", renderFlashcard);
+    document.getElementById("fcPrev").addEventListener("click", () => {
+      if (filteredQuestions.length === 0) return;
+      fcIndex = (fcIndex - 1 + filteredQuestions.length) % filteredQuestions.length;
+      renderFlashcard();
+    });
+    document.getElementById("fcNext").addEventListener("click", () => {
+      if (filteredQuestions.length === 0) return;
+      fcIndex = (fcIndex + 1) % filteredQuestions.length;
+      renderFlashcard();
+    });
+
+    function rateFlashcard(rating) {
+      if (filteredQuestions.length === 0) return;
+      const q = filteredQuestions[fcIndex];
+      progress.fcRating[q.id] = rating;
+      if (rating === "good") {
+        progress.mastered[q.id] = true;
+        delete progress.wrong[q.id];
+      } else if (rating === "again") {
+        progress.wrong[q.id] = true;
+      }
+      saveProgress();
+      fcIndex = (fcIndex + 1) % filteredQuestions.length;
+      renderFlashcard();
+    }
+
+    document.getElementById("fcRateAgain").addEventListener("click", () => rateFlashcard("again"));
+    document.getElementById("fcRateHard").addEventListener("click", () => rateFlashcard("hard"));
+    document.getElementById("fcRateGood").addEventListener("click", () => rateFlashcard("good"));
+
+    // ==================== MODE 3: EXAM ====================
+    let examSession = null;
+    let examInterval = null;
+
+    document.getElementById("btnStartExam").addEventListener("click", startExam);
+    document.getElementById("btnCancelExam").addEventListener("click", () => {
+      if (!confirm("Opravdu chceš ukončit rozdělaný test?")) return;
+      clearInterval(examInterval);
+      examSession = null;
+      document.getElementById("examRunning").classList.add("hidden");
+      document.getElementById("examResults").classList.add("hidden");
+      document.getElementById("examSetup").classList.remove("hidden");
+    });
+    document.getElementById("btnSubmitExam").addEventListener("click", () => finishExam(false));
+
+    function startExam() {
+      const count = parseInt(document.getElementById("examCount").value, 10);
+      const topics = selectedTopics(elExamTopicPicker);
+      const source = document.getElementById("examSource").value;
+      const mins = parseInt(document.getElementById("examTimer").value, 10);
+
+      let pool = QUESTIONS.filter(q => !topics || topics.has(q.topic));
+      if (source === "random") {
+        pool = shuffleArray(pool);
+      } else if (source === "weak") {
+        const weak = shuffleArray(pool.filter(q => progress.wrong[q.id]));
+        const unseen = shuffleArray(pool.filter(q => !progress.wrong[q.id] && !progress.mastered[q.id]));
+        const rest = shuffleArray(pool.filter(q => progress.mastered[q.id] && !progress.wrong[q.id]));
+        pool = [...weak, ...unseen, ...rest];
+      }
+      const selected = pool.slice(0, Math.min(count, pool.length));
+      if (selected.length === 0) { alert("Žádné otázky v tomto okruhu."); return; }
+
+      examSession = {
+        questions: selected,
+        optionOrders: selected.map(q => shuffleArray(q.options.map((_, i) => i))),
+        answers: selected.map(q => getQType(q) === "open" ? "" : []),
+        flagged: {},
+        current: 0,
+        secondsLeft: mins > 0 ? mins * 60 : null,
+        startedAt: Date.now()
+      };
+
+      document.getElementById("examSetup").classList.add("hidden");
+      document.getElementById("examResults").classList.add("hidden");
+      document.getElementById("examRunning").classList.remove("hidden");
+
+      clearInterval(examInterval);
+      updateExamClock();
+      if (examSession.secondsLeft !== null) {
+        examInterval = setInterval(() => {
+          examSession.secondsLeft -= 1;
+          updateExamClock();
+          if (examSession.secondsLeft <= 0) {
+            clearInterval(examInterval);
+            finishExam(true);
+          }
+        }, 1000);
+      }
+      renderExamQuestion();
+    }
+
+    function updateExamClock() {
+      const el = document.getElementById("examClock");
+      if (!examSession || examSession.secondsLeft === null) {
+        el.textContent = "Bez limitu";
+        return;
+      }
+      const s = Math.max(0, examSession.secondsLeft);
+      const m = Math.floor(s / 60);
+      const rem = s % 60;
+      el.textContent = `${String(m).padStart(2, "0")}:${String(rem).padStart(2, "0")}`;
+      el.className = s < 60 ? "badge badge-bad" : "badge badge-primary";
+    }
+
+    function renderExamQuestion() {
+      const idx = examSession.current;
+      const q = examSession.questions[idx];
+      const qType = getQType(q);
+      const ans = examSession.answers[idx];
+      const order = examSession.optionOrders[idx];
+      const isFlagged = !!examSession.flagged[idx];
+
+      let bodyHtml = "";
+      if (qType === "open") {
+        bodyHtml = `
+          <div class="open-answer-box">
+            <input type="text" id="examOpenInput" placeholder="Napiš přesný latinský název..." value="${esc(ans)}" autocomplete="off" />
+          </div>`;
+      } else {
+        bodyHtml = `<div class="options-list">` + order.map((origIdx, dIdx) => {
+          const isSel = ans.includes(origIdx);
+          return `
+            <button class="option-btn ${isSel ? "selected" : ""}" data-orig-idx="${origIdx}">
+              <span class="option-key">${LETTERS[dIdx].toUpperCase()}</span>
+              <span class="option-text">${esc(q.options[origIdx])}</span>
+            </button>`;
+        }).join("") + `</div>`;
+      }
+
+      const card = document.getElementById("examQuestionCard");
+      card.innerHTML = `
+        <div class="q-meta">
+          <div class="q-badges">
+            <span class="badge badge-primary">Testová otázka ${idx + 1} / ${examSession.questions.length}</span>
+            <span class="badge">Originál #${q.id}</span>
+            <span class="badge">${esc(TOPICS[q.topic])}</span>
+            ${qType === "multi" ? `<span class="badge badge-multi">Vyber ${q.correct.length} možnosti</span>` : ""}
+          </div>
+          <button class="btn btn-sm ${isFlagged ? "btn-warn" : ""}" id="btnExamFlag">${isFlagged ? "⚑ Označeno" : "⚐ Označit"}</button>
+        </div>
+        <h2 class="q-title">${esc(q.q)}</h2>
+        ${bodyHtml}
+        <div class="q-footer">
+          <button class="btn" id="btnExamPrev" ${idx === 0 ? "disabled" : ""}>← Předchozí</button>
+          <button class="btn btn-primary" id="btnExamNext" ${idx === examSession.questions.length - 1 ? "disabled" : ""}>Další →</button>
+        </div>
+      `;
+
+      document.getElementById("btnExamFlag").onclick = () => {
+        examSession.flagged[idx] = !examSession.flagged[idx];
+        renderExamQuestion();
+      };
+      document.getElementById("btnExamPrev").onclick = () => {
+        if (idx > 0) { examSession.current--; renderExamQuestion(); }
+      };
+      document.getElementById("btnExamNext").onclick = () => {
+        if (idx < examSession.questions.length - 1) { examSession.current++; renderExamQuestion(); }
+      };
+
+      if (qType === "open") {
+        const inp = document.getElementById("examOpenInput");
+        inp.oninput = (e) => {
+          examSession.answers[idx] = e.target.value;
+          renderExamNavGrid();
+        };
+      } else {
+        card.querySelectorAll(".option-btn").forEach(btn => {
+          btn.onclick = () => {
+            const origIdx = Number(btn.dataset.origIdx);
+            if (qType === "single") {
+              examSession.answers[idx] = [origIdx];
+            } else {
+              const pos = examSession.answers[idx].indexOf(origIdx);
+              if (pos >= 0) examSession.answers[idx].splice(pos, 1);
+              else examSession.answers[idx].push(origIdx);
+            }
+            renderExamQuestion();
+          };
+        });
+      }
+      renderExamNavGrid();
+    }
+
+    function renderExamNavGrid() {
+      const grid = document.getElementById("examNavGrid");
+      grid.innerHTML = examSession.questions.map((q, i) => {
+        const ans = examSession.answers[i];
+        const hasAns = getQType(q) === "open" ? ans.trim().length > 0 : ans.length > 0;
+        let cls = "exam-dot";
+        if (i === examSession.current) cls += " current";
+        if (examSession.flagged[i]) cls += " flagged";
+        else if (hasAns) cls += " answered";
+        return `<button class="${cls}" data-i="${i}">${i + 1}</button>`;
+      }).join("");
+      grid.querySelectorAll(".exam-dot").forEach(d => {
+        d.onclick = () => { examSession.current = Number(d.dataset.i); renderExamQuestion(); };
+      });
+    }
+
+    function finishExam(timedOut) {
+      if (!examSession) return;
+      if (!timedOut) {
+        const unanswered = examSession.questions.filter((q, i) => {
+          const ans = examSession.answers[i];
+          return getQType(q) === "open" ? ans.trim().length === 0 : ans.length === 0;
+        }).length;
+        if (unanswered > 0 && !confirm(`Máš ještě ${unanswered} nezodpovězených otázek. Opravdu odevzdat test?`)) return;
+      }
+      clearInterval(examInterval);
+
+      let correctCount = 0;
+      const details = examSession.questions.map((q, i) => {
+        const qType = getQType(q);
+        const ans = examSession.answers[i];
+        let ok = false;
+        if (qType === "open") {
+          ok = normalizeText(ans) === normalizeText(q.answer);
+        } else {
+          const a = ans.slice().sort((x, y) => x - y);
+          const c = q.correct.slice().sort((x, y) => x - y);
+          ok = a.length === c.length && a.every((v, idx) => v === c[idx]);
+        }
+        if (ok) correctCount++;
+        recordAnswer(q, ok);
+        return { q, ans, ok };
+      });
+
+      const pct = Math.round((correctCount / examSession.questions.length) * 100);
+      const elapsed = Math.round((Date.now() - examSession.startedAt) / 1000);
+      const mins = Math.floor(elapsed / 60);
+      const secs = elapsed % 60;
+
+      document.getElementById("examRunning").classList.add("hidden");
+      const resEl = document.getElementById("examResults");
+      resEl.classList.remove("hidden");
+
+      const pass = pct >= 70;
+      resEl.innerHTML = `
+        <div class="card" style="margin-bottom:16px;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+            <div>
+              <span class="badge ${pass ? "badge-ok" : "badge-bad"}">${pass ? "✓ SPLNĚNO (≥ 70 %)" : "✕ NESPLNĚNO (< 70 %)"}</span>
+              <h2 style="margin:8px 0 4px;">Výsledek testu: ${correctCount} / ${examSession.questions.length} (${pct} %)</h2>
+              <p style="margin:0; color:var(--text-muted);">Čas: ${mins} min ${secs} s · Chybné otázky byly uloženy do filtru „Chybované / k zopakování“.</p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button class="btn btn-sm" id="btnExamFilterWrong">Zobrazit jen chyby (${examSession.questions.length - correctCount})</button>
+              <button class="btn btn-primary" id="btnExamNew">Nový test</button>
+            </div>
+          </div>
+        </div>
+        <div class="browse-list" id="examReviewList"></div>
+      `;
+
+      function renderReview(onlyWrong) {
+        const listEl = document.getElementById("examReviewList");
+        const items = onlyWrong ? details.filter(d => !d.ok) : details;
+        if (items.length === 0) {
+          listEl.innerHTML = `<div class="card">🎉 Žádné chyby! Všechno správně.</div>`;
+          return;
+        }
+        listEl.innerHTML = items.map(({ q, ans, ok }) => {
+          const qType = getQType(q);
+          let userTxt = "";
+          if (qType === "open") userTxt = ans.trim() ? ans : "(bez odpovědi)";
+          else userTxt = ans.length ? ans.map(i => `${LETTERS[i]}. ${q.options[i]}`).join(" | ") : "(bez odpovědi)";
+          const corTxt = qType === "open"
+            ? q.answer
+            : q.correct.map(i => `${LETTERS[i]}. ${q.options[i]}`).join(" | ");
+          return `
+            <div class="browse-item" style="border-left:4px solid ${ok ? "var(--success)" : "var(--danger)"};">
+              <div class="q-meta" style="margin-bottom:6px;">
+                <div class="q-badges">
+                  <span class="badge badge-primary">#${q.id}</span>
+                  <span class="badge ${ok ? "badge-ok" : "badge-bad"}">${ok ? "Správně" : "Chyba"}</span>
+                </div>
+              </div>
+              <strong>${esc(q.q)}</strong>
+              <div style="margin-top:8px; font-size:0.9rem;">
+                <div>Tvoje odpověď: <span style="color:${ok ? "var(--success)" : "var(--danger)"}; font-weight:600;">${esc(userTxt)}</span></div>
+                ${!ok ? `<div>Správně: <span style="color:var(--success); font-weight:700;">${esc(corTxt)}</span></div>` : ""}
+              </div>
+              ${q.note ? `<div class="note-box">📝 ${esc(q.note)}</div>` : ""}
+            </div>`;
+        }).join("");
+      }
+
+      renderReview(false);
+      let showingOnlyWrong = false;
+      document.getElementById("btnExamFilterWrong").onclick = (e) => {
+        showingOnlyWrong = !showingOnlyWrong;
+        e.target.textContent = showingOnlyWrong ? "Zobrazit všechny otázky" : `Zobrazit jen chyby (${examSession.questions.length - correctCount})`;
+        renderReview(showingOnlyWrong);
+      };
+      document.getElementById("btnExamNew").onclick = () => {
+        resEl.classList.add("hidden");
+        document.getElementById("examSetup").classList.remove("hidden");
+      };
+      examSession = null;
+    }
+
+    // ==================== MODE 4: BROWSE ALL ====================
+    const elBrowseSearch = document.getElementById("browseSearch");
+    const elHideAnswers = document.getElementById("chkHideAnswers");
+    elBrowseSearch.addEventListener("input", renderBrowse);
+    elHideAnswers.addEventListener("change", () => {
+      document.getElementById("browseList").classList.toggle("answers-hidden", elHideAnswers.checked);
+    });
+
+    function renderBrowse() {
+      const list = getFilteredList(selectedTopics(elFilterTopicPicker), elFilterStatus.value, false);
+      const query = normalizeText(elBrowseSearch.value);
+      const finalItems = query
+        ? list.filter(q => {
+            const hay = normalizeText(`${q.id} ${q.q} ${q.options.join(" ")} ${q.answer || ""} ${q.note || ""}`);
+            return hay.includes(query);
+          })
+        : list;
+
+      document.getElementById("browseCountInfo").textContent = `Zobrazeno ${finalItems.length} z ${QUESTIONS.length} otázek.`;
+      const listEl = document.getElementById("browseList");
+      listEl.classList.toggle("answers-hidden", elHideAnswers.checked);
+
+      listEl.innerHTML = finalItems.map(q => {
+        const qType = getQType(q);
+        const isBookmarked = !!progress.bookmarked[q.id];
+        let ansHtml = "";
+        if (qType === "open") {
+          ansHtml = `<div style="margin-top:8px;">Odpověď: <strong class="open-reveal" style="color:var(--success);">${esc(q.answer)}</strong></div>`;
+        } else {
+          ansHtml = `<ul class="browse-opts">${q.options.map((opt, idx) => {
+            const isCor = q.correct.includes(idx);
+            return `<li class="browse-opt ${isCor ? "is-correct" : ""}"><strong>${LETTERS[idx]}.</strong> ${esc(opt)}</li>`;
+          }).join("")}</ul>`;
+        }
+        return `
+          <article class="browse-item">
+            <div class="q-meta" style="margin-bottom:8px;">
+              <div class="q-badges">
+                <span class="badge badge-primary">#${q.id}</span>
+                <span class="badge">${esc(TOPICS[q.topic])}</span>
+                ${qType === "multi" ? `<span class="badge badge-multi">Více odpovědí</span>` : ""}
+                ${progress.mastered[q.id] ? `<span class="badge badge-ok">Zvládnuto</span>` : ""}
+                ${progress.wrong[q.id] ? `<span class="badge badge-bad">K procvičení</span>` : ""}
+              </div>
+              <button class="btn btn-sm ${isBookmarked ? "btn-warn" : ""}" onclick="toggleBookmark(${q.id}); renderBrowse();">${isBookmarked ? "★" : "☆"}</button>
+            </div>
+            <div style="font-weight:700;">${esc(q.q)}</div>
+            ${ansHtml}
+            ${q.note ? `<div class="note-box">📝 ${esc(q.note)}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    // ==================== STATS MODAL & THEME & KEYS ====================
+    const statsModal = document.getElementById("statsModal");
+    document.getElementById("btnStatsModal").addEventListener("click", () => {
+      const container = document.getElementById("topicBreakdown");
+      container.innerHTML = Object.entries(TOPICS).map(([key, label]) => {
+        const qs = QUESTIONS.filter(q => q.topic === key);
+        const done = qs.filter(q => progress.mastered[q.id]).length;
+        const pct = Math.round((done / qs.length) * 100);
+        return `
+          <div style="margin-bottom:10px;">
+            <div style="display:flex; justify-content:space-between; font-size:0.88rem; font-weight:600;">
+              <span>${esc(label)}</span>
+              <span>${done} / ${qs.length} (${pct} %)</span>
+            </div>
+            <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:${pct}%;"></div></div>
+          </div>`;
+      }).join("");
+      statsModal.classList.remove("hidden");
+    });
+    document.getElementById("btnCloseStats").addEventListener("click", () => statsModal.classList.add("hidden"));
+    statsModal.addEventListener("click", (e) => { if (e.target === statsModal) statsModal.classList.add("hidden"); });
+
+    document.getElementById("btnExportProgress").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(progress, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "anatomie-postup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById("inputImportProgress").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(reader.result);
+          progress = Object.assign(defaultProgress(), data);
+          saveProgress();
+          refreshFilters(false);
+          alert("Postup byl úspěšně importován.");
+        } catch {
+          alert("Neplatný JSON soubor.");
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    document.getElementById("btnResetProgress").addEventListener("click", () => {
+      if (!confirm("Opravdu chceš smazat celý postup, chyby a záložky?")) return;
+      progress = defaultProgress();
+      saveProgress();
+      refreshFilters(true);
+      statsModal.classList.add("hidden");
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", (e) => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+
+      if (currentMode === "quiz" && quizState) {
+        const q = quizState.q;
+        const qType = getQType(q);
+        const keyMap = { "1": 0, "2": 1, "3": 2, "4": 3, "a": 0, "b": 1, "c": 2, "d": 3 };
+        const k = e.key.toLowerCase();
+        if (k in keyMap && !quizState.checked && qType !== "open") {
+          const idx = keyMap[k];
+          if (idx < quizState.optionOrder.length) {
+            const origIdx = quizState.optionOrder[idx];
+            if (qType === "single") {
+              quizState.selectedIndices = [origIdx];
+              evaluateChoiceQuiz();
+            } else {
+              const pos = quizState.selectedIndices.indexOf(origIdx);
+              if (pos >= 0) quizState.selectedIndices.splice(pos, 1);
+              else quizState.selectedIndices.push(origIdx);
+              renderQuizCard();
+            }
+          }
+        } else if (e.key === "Enter") {
+          if (!quizState.checked && qType === "multi" && quizState.selectedIndices.length > 0) {
+            evaluateChoiceQuiz();
+          } else if (quizState.checked) {
+            nextQuizQuestion();
+          }
+        } else if (k === "b") {
+          toggleBookmark(q.id);
+          renderQuizCard();
+        }
+      } else if (currentMode === "flashcards") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          fcFlipped = !fcFlipped;
+          flashcardEl.classList.toggle("flipped", fcFlipped);
+        } else if (e.key === "ArrowRight") {
+          document.getElementById("fcNext").click();
+        } else if (e.key === "ArrowLeft") {
+          document.getElementById("fcPrev").click();
+        } else if (e.key === "1") {
+          rateFlashcard("again");
+        } else if (e.key === "2") {
+          rateFlashcard("hard");
+        } else if (e.key === "3") {
+          rateFlashcard("good");
+        }
+      }
+    });
+
+    // Global Filter Listeners
+    elFilterTopicPicker.addEventListener("change", () => refreshFilters(true));
+    elFilterStatus.addEventListener("change", () => refreshFilters(true));
+    elShuffleQ.addEventListener("change", () => refreshFilters(true));
+    elShuffleO.addEventListener("change", () => {
+      if (currentMode === "quiz") startQuizQuestion();
+    });
+
+    // Boot
+    populateTopicSelects();
+    updateStatsUI();
+    refreshFilters(true);
+  </script>
+</body>
+</html>
