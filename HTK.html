@@ -264,6 +264,68 @@
       align-items: center;
     }
 
+    .topic-picker {
+      position: relative;
+      display: inline-block;
+      min-width: 220px;
+      z-index: 20;
+    }
+
+    .topic-picker[open] { z-index: 80; }
+    .topic-picker > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      cursor: pointer;
+      font-size: .9rem;
+    }
+    .topic-picker > summary::-webkit-details-marker { display: none; }
+    .topic-picker > summary::after { content: "⌄"; color: var(--text-muted); font-size: 1.1rem; }
+    .topic-picker-value { color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .topic-picker-panel {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      width: min(340px, calc(100vw - 36px));
+      max-height: min(360px, 55vh);
+      overflow: auto;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .topic-picker-options { display: grid; gap: 2px; }
+    .topic-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 42px;
+      padding: 7px 9px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .topic-option:hover { background: var(--surface-2); }
+    .topic-option-all { border-bottom: 1px solid var(--border); margin-bottom: 4px; padding-bottom: 9px; font-weight: 600; }
+    .topic-option input { width: 18px; height: 18px; flex: 0 0 auto; accent-color: var(--primary); }
+    .topic-option-name { flex: 1; }
+    .topic-option-count { color: var(--text-muted); font-size: .82rem; }
+    .topic-picker-hint { margin: 7px 8px 4px; color: var(--text-muted); font-size: .8rem; }
+    .topic-picker-exam { display: block; width: 100%; margin-top: 6px; }
+    .topic-picker-exam .topic-picker-panel { width: min(340px, 100%); }
+    @media (max-width: 600px) {
+      .topic-picker { min-width: 0; width: 100%; }
+      .topic-picker-panel { width: min(360px, calc(100vw - 38px)); }
+      .topic-picker-exam .topic-picker-panel { width: 100%; }
+    }
+
     select, .input-text {
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -927,7 +989,7 @@
   </style>
 </head>
 <body>
-  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><div class="site-nav-links"><a href="index.html">Domů</a><a href="ANA.html">Anatomie</a><a href="PPO.html">První pomoc</a><a href="HTK.html" aria-current="page">Historie TK</a><a href="HRY.html">Hry</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Přepnout vzhled" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
+  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><div class="site-nav-links"><a href="index.html">Domů</a><a href="ANA.html">Anatomie</a><a href="PPO.html">První pomoc</a><a href="HTK.html" aria-current="page">Historie TK</a><a href="HRY.html">Základy SH1</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Přepnout vzhled" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -977,10 +1039,10 @@
     <!-- Global Filter Bar (used in Quiz, Flashcards, Browse) -->
     <section class="toolbar" id="globalToolbar">
       <div class="toolbar-group">
-        <label for="filterTopic" class="stat-sub">Okruh:</label>
-        <select id="filterTopic">
-          <option value="all">Všechny okruhy (252)</option>
-        </select>
+        <details class="topic-picker" id="filterTopicPicker">
+          <summary><span class="topic-picker-label">Okruhy</span><span class="topic-picker-value" data-topic-summary>Všechny okruhy</span></summary>
+          <div class="topic-picker-panel"><div class="topic-picker-options" data-topic-options></div><p class="topic-picker-hint">Zaškrtni jeden nebo více okruhů.</p></div>
+        </details>
 
         <label for="filterStatus" class="stat-sub">Filtr:</label>
         <select id="filterStatus">
@@ -1064,10 +1126,11 @@
             </select>
           </div>
           <div>
-            <label class="stat-label" for="examTopic">Okruh otázek</label><br />
-            <select id="examTopic" style="width:100%; margin-top:6px;">
-              <option value="all">Všechny okruhy</option>
-            </select>
+            <label class="stat-label">Okruhy otázek</label>
+            <details class="topic-picker topic-picker-exam" id="examTopicPicker">
+              <summary><span class="topic-picker-label">Vybrat okruhy</span><span class="topic-picker-value" data-topic-summary>Všechny okruhy</span></summary>
+              <div class="topic-picker-panel"><div class="topic-picker-options" data-topic-options></div><p class="topic-picker-hint">Zaškrtni jeden nebo více okruhů.</p></div>
+            </details>
           </div>
           <div>
             <label class="stat-label" for="examSource">Výběr otázek</label><br />
@@ -5516,29 +5579,93 @@
     let fcIndex = 0;
     let fcFlipped = false;
 
-    const elFilterTopic = document.getElementById("filterTopic");
+    const elFilterTopicPicker = document.getElementById("filterTopicPicker");
+    const elExamTopicPicker = document.getElementById("examTopicPicker");
     const elFilterStatus = document.getElementById("filterStatus");
     const elShuffleQ = document.getElementById("chkShuffleQuestions");
     const elShuffleO = document.getElementById("chkShuffleOptions");
 
+    function updateTopicPickerSummary(picker) {
+      const checked = Array.from(picker.querySelectorAll("[data-topic]:checked"));
+      const value = picker.querySelector("[data-topic-summary]");
+      const allChecked = picker.querySelector("[data-topic-all]").checked;
+      const total = picker.querySelectorAll("[data-topic]").length;
+      const text = allChecked || checked.length === total
+        ? "Všechny okruhy"
+        : checked.length === 0
+          ? "Žádné okruhy"
+          : checked.length === 1
+            ? checked[0].closest(".topic-option").querySelector(".topic-option-name").textContent
+            : `Vybráno ${checked.length} okruhů`;
+      value.textContent = text;
+      picker.querySelector("summary").setAttribute("aria-label", `${picker.id === "filterTopicPicker" ? "Procvičování" : "Test"}: ${text}`);
+    }
+
+    function setSelectedTopics(picker, topics) {
+      const selected = topics instanceof Set ? topics : null;
+      const allSelected = !selected || selected.size === 0 || selected.size === picker.querySelectorAll("[data-topic]").length;
+      picker.querySelector("[data-topic-all]").checked = allSelected;
+      picker.querySelectorAll("[data-topic]").forEach(input => {
+        input.checked = !allSelected && selected.has(input.value);
+      });
+      updateTopicPickerSummary(picker);
+    }
+
+    function selectedTopics(picker) {
+      if (picker.querySelector("[data-topic-all]").checked) return null;
+      return new Set(Array.from(picker.querySelectorAll("[data-topic]:checked"), input => input.value));
+    }
+
     function populateTopicSelects() {
       const counts = {};
       for (const q of QUESTIONS) counts[q.topic] = (counts[q.topic] || 0) + 1;
-      [elFilterTopic, document.getElementById("examTopic")].forEach(sel => {
-        const firstText = sel.id === "examTopic" ? "Všechny okruhy (252)" : "Všechny okruhy (252)";
-        sel.innerHTML = `<option value="all">${firstText}</option>`;
+      [elFilterTopicPicker, elExamTopicPicker].forEach(picker => {
+        const options = picker.querySelector("[data-topic-options]");
+        options.innerHTML = "";
+        const allLabel = document.createElement("label");
+        allLabel.className = "topic-option topic-option-all";
+        const allCheckbox = document.createElement("input");
+        allCheckbox.type = "checkbox";
+        allCheckbox.checked = true;
+        allCheckbox.dataset.topicAll = "true";
+        const allName = document.createElement("span");
+        allName.className = "topic-option-name";
+        allName.textContent = "Všechny okruhy";
+        allLabel.append(allCheckbox, allName);
+        options.appendChild(allLabel);
         for (const [key, label] of Object.entries(TOPICS)) {
-          const opt = document.createElement("option");
-          opt.value = key;
-          opt.textContent = `${label} (${counts[key] || 0})`;
-          sel.appendChild(opt);
+          const optionLabel = document.createElement("label");
+          optionLabel.className = "topic-option";
+          const checkbox = document.createElement("input");
+          checkbox.type = "checkbox";
+          checkbox.value = key;
+          checkbox.dataset.topic = "true";
+          const name = document.createElement("span");
+          name.className = "topic-option-name";
+          name.textContent = label;
+          const count = document.createElement("span");
+          count.className = "topic-option-count";
+          count.textContent = counts[key] || 0;
+          optionLabel.append(checkbox, name, count);
+          options.appendChild(optionLabel);
         }
+        picker.addEventListener("change", event => {
+          if (event.target.matches("[data-topic-all]")) {
+            picker.querySelectorAll("[data-topic]").forEach(input => { input.checked = false; });
+          } else if (event.target.matches("[data-topic]")) {
+            const checked = picker.querySelectorAll("[data-topic]:checked");
+            const total = picker.querySelectorAll("[data-topic]").length;
+            picker.querySelector("[data-topic-all]").checked = checked.length === total;
+          }
+          updateTopicPickerSummary(picker);
+        });
+        updateTopicPickerSummary(picker);
       });
     }
 
-    function getFilteredList(topicVal = elFilterTopic.value, statusVal = elFilterStatus.value, shuffle = elShuffleQ.checked) {
+    function getFilteredList(topicVal = selectedTopics(elFilterTopicPicker), statusVal = elFilterStatus.value, shuffle = elShuffleQ.checked) {
       let list = QUESTIONS.filter(q => {
-        if (topicVal !== "all" && q.topic !== topicVal) return false;
+        if (topicVal && !topicVal.has(q.topic)) return false;
         if (statusVal === "unseen") return !progress.mastered[q.id] && !progress.wrong[q.id];
         if (statusVal === "wrong") return !!progress.wrong[q.id];
         if (statusVal === "bookmarked") return !!progress.bookmarked[q.id];
@@ -5658,7 +5785,7 @@
     }
 
     window.resetFiltersToAll = function() {
-      elFilterTopic.value = "all";
+      setSelectedTopics(elFilterTopicPicker, null);
       elFilterStatus.value = "all";
       refreshFilters(true);
     };
@@ -5985,11 +6112,11 @@
 
     function startExam() {
       const count = parseInt(document.getElementById("examCount").value, 10);
-      const topic = document.getElementById("examTopic").value;
+      const topics = selectedTopics(elExamTopicPicker);
       const source = document.getElementById("examSource").value;
       const mins = parseInt(document.getElementById("examTimer").value, 10);
 
-      let pool = QUESTIONS.filter(q => topic === "all" || q.topic === topic);
+      let pool = QUESTIONS.filter(q => !topics || topics.has(q.topic));
       if (source === "random") {
         pool = shuffleArray(pool);
       } else if (source === "weak") {
@@ -6249,7 +6376,7 @@
     });
 
     function renderBrowse() {
-      const list = getFilteredList(elFilterTopic.value, elFilterStatus.value, false);
+      const list = getFilteredList(selectedTopics(elFilterTopicPicker), elFilterStatus.value, false);
       const query = normalizeText(elBrowseSearch.value);
       const finalItems = query
         ? list.filter(q => {
@@ -6405,7 +6532,7 @@
     });
 
     // Global Filter Listeners
-    elFilterTopic.addEventListener("change", () => refreshFilters(true));
+    elFilterTopicPicker.addEventListener("change", () => refreshFilters(true));
     elFilterStatus.addEventListener("change", () => refreshFilters(true));
     elShuffleQ.addEventListener("change", () => refreshFilters(true));
     elShuffleO.addEventListener("change", () => {
