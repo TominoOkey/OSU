@@ -2241,7 +2241,7 @@
 
     function setSelectedTopics(picker, topics) {
       const selected = topics instanceof Set ? topics : null;
-      const allSelected = !selected || selected.size === 0 || selected.size === picker.querySelectorAll("[data-topic]").length;
+      const allSelected = !selected || selected.size === picker.querySelectorAll("[data-topic]").length;
       picker.querySelector("[data-topic-all]").checked = allSelected;
       picker.querySelectorAll("[data-topic]").forEach(input => {
         input.checked = !allSelected && selected.has(input.value);
