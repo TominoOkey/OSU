@@ -510,7 +510,9 @@ function renderCards() {
       : "";
   const back = isOpen(q)
     ? `<div class="flashcard-answer">${escapeHtml(answerText(q) || "Odpověď není uvedena.")}</div>`
-    : `<div class="flashcard-options answer-reveal">${cardOrder.map((idx, i) => `<div class="${q.correct.includes(idx) ? "correct-option" : ""}"><span class="option-key">${LETTERS[i]}</span>${escapeHtml(q.options[idx])}${q.correct.includes(idx) ? " ✓" : ""}</div>`).join("")}</div>`;
+    : $("#showCardOptions").checked
+      ? `<p class="flashcard-answer">Správná odpověď: ${q.correct.map((idx) => `${LETTERS[cardOrder.indexOf(idx)]}. ${escapeHtml(q.options[idx])}`).join(" · ")}</p>`
+      : `<div class="flashcard-options answer-reveal">${cardOrder.map((idx, i) => `<div class="${q.correct.includes(idx) ? "correct-option" : ""}"><span class="option-key">${LETTERS[i]}</span>${escapeHtml(q.options[idx])}${q.correct.includes(idx) ? " ✓" : ""}</div>`).join("")}</div>`;
   const note = q.note ? `<p class="card-note">${escapeHtml(q.note)}</p>` : "";
   $("#flashcard").innerHTML =
     `<article class="flashcard ${cardRevealed ? "is-flipped" : ""}" id="flashcardFace" tabindex="0" role="button" aria-expanded="${cardRevealed}"><div class="flashcard-top"><span class="topic-chip">${escapeHtml(topicName(q.topic))}</span>${bookmarkButton(q)}</div><span class="flashcard-hint">${cardRevealed ? "Odpověď" : $("#showCardOptions").checked ? "Zkus odpovědět" : "Odpověz si v duchu"}</span><h2>${escapeHtml(q.q)}</h2>${frontOptions}${cardRevealed ? back + note : ""}<span class="flip-hint">${cardRevealed ? "Klikni pro návrat k otázce" : "Klikni nebo stiskni mezerník pro otočení"}</span></article>`;
@@ -583,7 +585,8 @@ function renderList() {
                 .map((i) => q.options?.[i])
                 .filter(Boolean)
                 .join(" · ");
-        return `<article class="list-item"><div class="list-item-head"><div><div class="list-item-meta"><span class="question-id">#${q.id}</span><span class="topic-chip">${escapeHtml(topicName(q.topic))}</span>${p.attempts ? `<span class="type-chip">${p.attempts}× · ${p.incorrect} chyb</span>` : ""}</div><h3>${escapeHtml(q.q)}</h3></div>${bookmarkButton(q)}</div><div class="list-answer">${answer ? `<p><strong>Odpověď:</strong> ${escapeHtml(answer)}</p>` : ""}${q.note ? `<p class="card-note">${escapeHtml(q.note)}</p>` : ""}</div></article>`;
+        const options = !isOpen(q) ? `<div class="list-options">${q.options.map((option, i) => `<div class="list-option ${(q.correct || []).includes(i) ? "correct-option" : ""}"><b>${LETTERS[i]}.</b> ${escapeHtml(option)}${(q.correct || []).includes(i) ? '<span class="correct-mark">✓</span>' : ""}</div>`).join("")}</div>` : `<p><strong>Odpověď:</strong> ${escapeHtml(answer)}</p>`;
+        return `<article class="list-item"><div class="list-item-head"><div><div class="list-item-meta"><span class="question-id">#${q.id}</span><span class="topic-chip">${escapeHtml(topicName(q.topic))}</span>${p.attempts ? `<span class="type-chip">${p.attempts}× · ${p.incorrect} chyb</span>` : ""}</div><h3>${escapeHtml(q.q)}</h3></div>${bookmarkButton(q)}</div><div class="list-answer">${options}${q.note ? `<p class="card-note">${escapeHtml(q.note)}</p>` : ""}</div></article>`;
       })
       .join("") ||
     '<div class="empty-state"><strong>Nenašli jsme žádné otázky.</strong><span>Zkus změnit filtr nebo hledaný výraz.</span></div>';
@@ -877,7 +880,7 @@ function setupEvents() {
     listLimit += 60;
     renderList();
   });
-  $("#printQuestions").addEventListener("click", () => window.print());
+  $("#printQuestions").addEventListener("click", downloadQuestionSheet);
   $("#openProgress").addEventListener("click", () => {
     renderProgressDialog();
     $("#progressDialog").showModal();
@@ -947,14 +950,44 @@ function setupEvents() {
       cardRevealed = !cardRevealed;
       renderCards();
     }
+    if (!$("#cardsPanel").hidden && ["ArrowLeft", "ArrowRight"].includes(event.key)) {
+      event.preventDefault();
+      moveCard(event.key === "ArrowLeft" ? -1 : 1);
+    }
+    if (!$("#quizPanel").hidden && quizState && event.key === "ArrowLeft") {
+      event.preventDefault();
+      if (quizIndex > 0) { quizIndex--; quizState = null; renderQuiz(); }
+      return;
+    }
+    if (!$("#quizPanel").hidden && quizState && event.key === "ArrowRight") {
+      event.preventDefault();
+      quizIndex = (quizIndex + 1) % quizQuestions.length; quizState = null; renderQuiz();
+      return;
+    }
+    if (!$("#quizPanel").hidden && quizState && event.key === "Enter") {
+      event.preventDefault();
+      if (quizState.checked) { quizIndex = (quizIndex + 1) % quizQuestions.length; quizState = null; renderQuiz(); }
+      else if (isOpen(quizState.q)) quizCheck();
+      return;
+    }
     if (!$("#quizPanel").hidden && quizState && !quizState.checked) {
       const idx = Number(event.key) - 1;
       if (idx >= 0 && idx < quizState.q.options?.length)
         $("#quizCard").querySelector(`[data-answer="${idx}"]`)?.click();
       if (event.key.toLowerCase() === "b") toggleStar(quizState.q);
-      if (event.key === "Enter" && isOpen(quizState.q)) quizCheck();
     }
   });
+}
+
+function downloadQuestionSheet() {
+  const rows = filterQuestions().map((q) => {
+    const options = !isOpen(q) ? `<ol type="A">${q.options.map((option, i) => `<li>${escapeHtml(option)}${(q.correct || []).includes(i) ? " <strong>(správně)</strong>" : ""}</li>`).join("")}</ol>` : `<p><strong>Odpověď:</strong> ${escapeHtml(answerText(q))}</p>`;
+    return `<article><small>#${q.id} · ${escapeHtml(topicName(q.topic))}</small><h2>${escapeHtml(q.q)}</h2>${options}</article>`;
+  }).join("");
+  const page = `<!doctype html><html lang="cs"><meta charset="utf-8"><title>${escapeHtml(subjectData.title)} — přehled</title><style>body{font:15px/1.5 Arial,sans-serif;max-width:850px;margin:40px auto;color:#222}h1{font-size:28px}article{break-inside:avoid;border-bottom:1px solid #ddd;padding:12px 0}article h2{font-size:17px;margin:5px 0}small{color:#6558c8}ol{padding-left:30px}li{padding:2px 0}strong{color:#6558c8}@media print{body{margin:12mm}}</style><h1>${escapeHtml(subjectData.title)} — otázky a odpovědi</h1>${rows}</html>`;
+  const url = URL.createObjectURL(new Blob([page], { type: "text/html;charset=utf-8" }));
+  const link = document.createElement("a"); link.href = url; link.download = `studovna-${subjectId}-prehled.html`; link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 setupEvents();

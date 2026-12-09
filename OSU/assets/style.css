@@ -1217,9 +1217,14 @@ a {
   gap: 15px;
   padding: 0 2px 12px;
 }
-.question-list.answers-hidden .list-answer {
-  display: none;
-}
+.question-list.answers-hidden .list-answer { display: block; }
+.question-list.answers-hidden .list-option.correct-option { border-color: var(--line); background: var(--surface-soft); color: var(--text); }
+.question-list.answers-hidden .correct-mark { visibility: hidden; }
+.list-options { display: grid; gap: 5px; }
+.list-option { display: flex; gap: 7px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 8px; font-size: 12px; }
+.list-option b { flex: none; }
+.list-option.correct-option { border-color: #9fc4a5; background: var(--success-bg); color: var(--success); }
+.correct-mark { margin-left: auto; font-weight: 800; }
 .list-item-head {
   align-items: flex-start;
 }
