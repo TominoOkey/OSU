@@ -1,0 +1,520 @@
+{
+  "id": "str",
+  "title": "Sportovní trénink",
+  "icon": "🏋️",
+  "originalTitle": "Sportovní trénink",
+  "topics": {
+    "test2": "2. test",
+    "test3": "3. test"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "sourceId": 1,
+      "topic": "test2",
+      "q": "Jako prostředek pro rozvoj pohyblivosti se využívají:",
+      "options": [
+        "Uvolňovací cvičení",
+        "Protahovací cvičení",
+        "Žádná možnost odpověď není správná"
+      ],
+      "correct": [0, 1]
+    },
+    {
+      "id": 2,
+      "sourceId": 2,
+      "topic": "test2",
+      "q": "Kondiční příprava je zaměřena na:",
+      "options": [
+        "Ovlivňování pohybových dovedností",
+        "Vyvolání adaptačních změn v technice",
+        "Ovlivňování kvality technické složky",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 3,
+      "sourceId": 3,
+      "topic": "test2",
+      "q": "Senzitivní období pro rozvoj rychlostních schopností je mezi:",
+      "options": [
+        "11-12 roky věku",
+        "5-6 roky věku",
+        "12-13 roky věku",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 4,
+      "sourceId": 4,
+      "topic": "test2",
+      "q": "Při excentrické svalové kontrakci se sval:",
+      "options": [
+        "Zkracuje izometricky",
+        "Prodlužuje izometricky",
+        "Zkracuje",
+        "Prodlužuje"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 5,
+      "sourceId": 5,
+      "topic": "test2",
+      "q": "Rozvoj koordinačních schopností spočívá v:",
+      "options": [
+        "V seznamování se s mnoha pohybovými činnostmi, přitom nejde o absolutní automatizaci pohybu",
+        "V seznamování se s mnoha pohybovými činnostmi, přitom jde o absolutní automatizaci pohybu",
+        "V seznamování se s omezeným počtem pohybových činností, přitom jde o absolutní automatizaci pohybu",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0]
+    },
+    {
+      "id": 6,
+      "sourceId": 6,
+      "topic": "test2",
+      "q": "Vrchol vytrvalostního tréninku nastává:",
+      "options": [
+        "Kolem 25 let",
+        "Kolem 30 let",
+        "Kolem 20 let",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 7,
+      "sourceId": 7,
+      "topic": "test2",
+      "q": "Hbitost je:",
+      "options": [
+        "Synonymum pojmu Agility",
+        "Schopnost potřebná k výbušné změně rychlosti nebo režimu pohybu",
+        "Schopnost potřebná k co nejrychlejšímu překonání vzdáleností v přímém směru.",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0, 1]
+    },
+    {
+      "id": 8,
+      "sourceId": 8,
+      "topic": "test2",
+      "q": "Mezi sekundární metody rozvoje hbitosti patří:",
+      "options": [
+        "Metoda odporová",
+        "Metoda asistenční",
+        "Metoda rychlostní vytrvalosti",
+        "Fartlek"
+      ],
+      "correct": [0, 1]
+    },
+    {
+      "id": 9,
+      "sourceId": 9,
+      "topic": "test2",
+      "q": "Mezi metody rozvoje síly s maximální rychlostí pohybu patří:",
+      "options": [
+        "Metoda excentrická",
+        "Metoda opakovaných úsilí",
+        "Metoda vytrvalostní",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [3]
+    },
+    {
+      "id": 10,
+      "sourceId": 10,
+      "topic": "test2",
+      "q": "Mohou být tuky energetickým substrátem pro rychlou glykolýzu:",
+      "options": [
+        "Ano",
+        "Ne",
+        "Jen ve výjimečném případě"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 11,
+      "sourceId": 11,
+      "topic": "test2",
+      "q": "Projev maximální síly je charakterizován překonáváním:",
+      "options": [
+        "Vysokých až hraničních odporů malou rychlostí provedení",
+        "Nízkých odporů maximální rychlostí provedení",
+        "Středních odporů malou rychlostí provedení",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0]
+    },
+    {
+      "id": 12,
+      "sourceId": 12,
+      "topic": "test2",
+      "q": "Hlavním cílem tréninku v zóně intenzity 3 je:",
+      "options": [
+        "Zvýšení kapacity odolností sportovce při námaze během delšího časového období",
+        "Udržet vysokou intenzitu zatížení bez kumulace LA",
+        "Zvýšit odolnost vůči hromadění LA",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 13,
+      "sourceId": 13,
+      "topic": "test2",
+      "q": "Po jaké době se při rychlostním zatížení obnoví 100% zásob CP:",
+      "options": [
+        "Méně než 80 sekund",
+        "Méně než 120 sekund",
+        "Více než 120 sekund",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 14,
+      "sourceId": 14,
+      "topic": "test2",
+      "q": "Mezi terciální metody rozvoje hbitosti patří:",
+      "options": [
+        "Metody rozvoje pohyblivosti",
+        "Metody rozvoje síly",
+        "Metody rozvoje rychlostní vytrvalosti",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": 15,
+      "sourceId": 15,
+      "topic": "test2",
+      "q": "Senzitivní období pro rozvoj koordinačních schopností je:",
+      "options": [
+        "Mezi 5-6 roky věku",
+        "Kolem 12 let věku",
+        "Mezi 14-15 roky věku",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0, 1]
+    },
+    {
+      "id": 16,
+      "sourceId": 16,
+      "topic": "test2",
+      "q": "Základní cviky pro rozvoj síly:",
+      "options": [
+        "Zapojují jednu nebo více velkých svalových oblastí (hrudník, rameno, záda, kyčel, stehno)",
+        "Zapojují jeden nebo dva primární klouby",
+        "Zapojují jenom jeden primární kloub",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0]
+    },
+    {
+      "id": 17,
+      "sourceId": 17,
+      "topic": "test2",
+      "q": "Mezi metody rozvoje realizační rychlosti nepatří:",
+      "options": [
+        "Metoda asistenční",
+        "Metoda senzorická",
+        "Metoda odporová",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 18,
+      "sourceId": 18,
+      "topic": "test2",
+      "q": "Při rozvoji silových schopností se překonává:",
+      "options": [
+        "Odpor náčiní",
+        "Odpor těla",
+        "Odpor soupeře",
+        "Odpor prostředí",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [0, 1, 2, 3]
+    },
+    {
+      "id": 19,
+      "sourceId": 19,
+      "topic": "test2",
+      "q": "Rozsah intenzity zatížení v zóně 2 je mezi:",
+      "options": [
+        "70-75 % SFmax",
+        "80-93 % SFmax",
+        "93-100 % SFmax",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 20,
+      "sourceId": 20,
+      "topic": "test2",
+      "q": "HYPERTROFIE představuje:",
+      "options": [
+        "Zmnožení svalových vláken",
+        "Zvětšení příčného průřezu svalového vlákna",
+        "Zlepšení rychlosti přenosu vzruchu.",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 21,
+      "sourceId": 1,
+      "topic": "test3",
+      "q": "Distress označuje:",
+      "options": [
+        "Námahu, která může vést k poškození, zničení či odumření tkáně",
+        "Prospěšnou svalovou sílu a růst"
+      ],
+      "correct": [0]
+    },
+    {
+      "id": 22,
+      "sourceId": 2,
+      "topic": "test3",
+      "q": "Roční tréninkový cyklus:",
+      "options": [
+        "Je vázán na kalendářní rok",
+        "Není vázán na kalendářní rok",
+        "Je synonymum výrazu mezocyklus"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 23,
+      "sourceId": 3,
+      "topic": "test3",
+      "q": "Rozvoj rychlosti u dětí v prvních etapách sportovní přípravy je doporučován: (počet bodů: 0.5)",
+      "options": [
+        "Rozvíjet společně s Agility",
+        "Rozvíjet společně s koordinací",
+        "Rozvíjet pomocí překážkových drah"
+      ],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": 24,
+      "sourceId": 4,
+      "topic": "test3",
+      "q": "TAPPERING je:",
+      "options": [
+        "Snižování výkonnosti",
+        "Zvyšování výkonnosti",
+        "Udržování výkonnosti"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 25,
+      "sourceId": 5,
+      "topic": "test3",
+      "q": "Mezi fáze technické přípravy nepatří:",
+      "options": [
+        "Fáze nácviku",
+        "Fáze výcviku",
+        "Fáze tvořivé asociace"
+      ],
+      "correct": [2]
+    },
+    {
+      "id": 26,
+      "sourceId": 6,
+      "topic": "test3",
+      "q": "Jaký charakter má přípravné období:",
+      "options": [
+        "Analyticko-syntetický",
+        "Synteticko-analytický"
+      ],
+      "correct": [0]
+    },
+    {
+      "id": 27,
+      "sourceId": 7,
+      "topic": "test3",
+      "q": "Eustress označuje:",
+      "options": [
+        "Námahu",
+        "Prospěšnou svalovou sílu a růst"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 28,
+      "sourceId": 8,
+      "topic": "test3",
+      "q": "Psychologická příprava se zabývá:",
+      "options": [
+        "Regulací meziosobních vztahů",
+        "Modelovaným tréninkem",
+        "Regulací aktuálních psychických stavů",
+        "Ovlivňováním osobnosti sportovců"
+      ],
+      "correct": [0, 1, 2, 3]
+    },
+    {
+      "id": 29,
+      "sourceId": 9,
+      "topic": "test3",
+      "q": "Kolik výkonnostních vrcholů má roční tréninkový cyklus:",
+      "options": [
+        "Jeden",
+        "Dva",
+        "Tři"
+      ],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": 30,
+      "sourceId": 10,
+      "topic": "test3",
+      "q": "Hlavním cílem přípravného období je:",
+      "options": [
+        "Fyzická a psychická regenerace",
+        "Udržení vysoké úrovně výkonu",
+        "Tappering",
+        "Rozvoj kondičních schopností"
+      ],
+      "correct": [3],
+      "note": "V původním dokumentu je jako správná odpoveď uvedena možnost Tapperring (to je špatně, tak jsem přidal možnost Rozvoj kondičních schopností)."
+    },
+    {
+      "id": 31,
+      "sourceId": 11,
+      "topic": "test3",
+      "q": "Mezi základní koncepce tréninku dětí patří:",
+      "options": [
+        "Koncepce všeobecného tréninku",
+        "Koncepce specializovaného tréninku",
+        "Koncepce ranné specializace",
+        "Koncepce tréninku přiměřeného věku"
+      ],
+      "correct": [2, 3]
+    },
+    {
+      "id": 32,
+      "sourceId": 12,
+      "topic": "test3",
+      "q": "Přibližná délka mezocyklu:",
+      "options": [
+        "1 týden",
+        "1 měsíc",
+        "1 rok"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 33,
+      "sourceId": 13,
+      "topic": "test3",
+      "q": "Střední míra neurčitosti u řešení taktických dovedností je u:",
+      "options": [
+        "Standardních situací III.",
+        "Standardních situací I.",
+        "Standardních situací II."
+      ],
+      "correct": [2],
+      "note": "V původním dokumentu je jako správná odpoveď uvedena možnost Standardních situací I."
+    },
+    {
+      "id": 34,
+      "sourceId": 14,
+      "topic": "test3",
+      "q": "Etapa základního tréninku probíhá ve věkovém období:",
+      "options": [
+        "6-10 let",
+        "10-13 let",
+        "13-18 let"
+      ],
+      "correct": [1]
+    },
+    {
+      "id": 35,
+      "sourceId": 15,
+      "topic": "test3",
+      "q": "Anaerobní vytrvalost je možno u dětí rozvíjet:",
+      "options": [
+        "Od 12 let",
+        "Od 10 let",
+        "Kdykoliv"
+      ],
+      "correct": [0],
+      "note": "V dokumentu není označena správná odpověď."
+    },
+    {
+      "id": 36,
+      "sourceId": 16,
+      "topic": "test3",
+      "q": "Mezi nekondiční složky sportovního tréninku nepatří:",
+      "options": [
+        "Psychologická složka",
+        "Taktická složka",
+        "Technická složka",
+        "Žádná možnost není správná"
+      ],
+      "correct": [3],
+      "note": "Správnou odpovědí by byla odpoveď - Kondiční složka."
+    },
+    {
+      "id": 37,
+      "sourceId": 17,
+      "topic": "test3",
+      "q": "Periodizace sportovního tréninku je:",
+      "options": [
+        "Organizovaný přístup k tréninku, který zahrnuje progresivní cyklování různých aspektů",
+        "Tréninkového programu během určitého časového úseku",
+        "Koncept sportovní přípravy",
+        "Model sportovní přípravy"
+      ],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": 38,
+      "sourceId": 18,
+      "topic": "test3",
+      "q": "Aktuální psychické stavy dělíme na:",
+      "options": [
+        "Předstartovní",
+        "Posoutěžní",
+        "Soutěžní"
+      ],
+      "correct": [0, 1, 2]
+    },
+    {
+      "id": 39,
+      "sourceId": 19,
+      "topic": "test3",
+      "q": "Hlavním cílem předsoutěžního období je:",
+      "options": [
+        "Udržení vysoké výkonnosti",
+        "Regenerace",
+        "Rozvoj kondice",
+        "Žádná odpověď není správná"
+      ],
+      "correct": [3],
+      "note": "V původním dokumentu jsou jako správné odpovědi uvedeny možnosti Udržení vysoké výkonnosti a Regenerace podle AI není žádná odpoveď správně a ideální odpoveď by byla Tappering (Vyladění sportovní formy). Momentálně by byla nejblíže odpoveď - Udržení vysoké výkonnosti."
+    },
+    {
+      "id": 40,
+      "sourceId": 20,
+      "topic": "test3",
+      "q": "Mezi metody technické přípravy patří:",
+      "options": [
+        "Metoda disperze",
+        "Metoda opakovaných úsilí",
+        "Metoda koncentrace"
+      ],
+      "correct": [0, 2],
+      "note": "Nad možnostmi v dokumentu je poznámka: „Metoda disperze“."
+    }
+  ]
+}

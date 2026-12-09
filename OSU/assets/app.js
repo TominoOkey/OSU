@@ -34,6 +34,13 @@ const SUBJECTS = [
     tint: "#bd6e9a",
     description: "Pravidla her a signály rozhodčích.",
   },
+  {
+    id: "str",
+    label: "Sportovní trénink",
+    icon: "🏋️",
+    tint: "#d17a68",
+    description: "Základy sportovního tréninku, přípravy a periodizace.",
+  },
 ];
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const $ = (selector) => document.querySelector(selector);
@@ -585,7 +592,9 @@ function renderList() {
                 .map((i) => q.options?.[i])
                 .filter(Boolean)
                 .join(" · ");
-        const options = !isOpen(q) ? `<div class="list-options">${q.options.map((option, i) => `<div class="list-option ${(q.correct || []).includes(i) ? "correct-option" : ""}"><b>${LETTERS[i]}.</b> ${escapeHtml(option)}${(q.correct || []).includes(i) ? '<span class="correct-mark">✓</span>' : ""}</div>`).join("")}</div>` : `<p><strong>Odpověď:</strong> ${escapeHtml(answer)}</p>`;
+        const options = !isOpen(q)
+          ? `<div class="list-options">${q.options.map((option, i) => `<div class="list-option ${(q.correct || []).includes(i) ? "correct-option" : ""}"><b>${LETTERS[i]}.</b> ${escapeHtml(option)}${(q.correct || []).includes(i) ? '<span class="correct-mark">✓</span>' : ""}</div>`).join("")}</div>`
+          : `<p><strong>Odpověď:</strong> ${escapeHtml(answer)}</p>`;
         return `<article class="list-item"><div class="list-item-head"><div><div class="list-item-meta"><span class="question-id">#${q.id}</span><span class="topic-chip">${escapeHtml(topicName(q.topic))}</span>${p.attempts ? `<span class="type-chip">${p.attempts}× · ${p.incorrect} chyb</span>` : ""}</div><h3>${escapeHtml(q.q)}</h3></div>${bookmarkButton(q)}</div><div class="list-answer">${options}${q.note ? `<p class="card-note">${escapeHtml(q.note)}</p>` : ""}</div></article>`;
       })
       .join("") ||
@@ -950,24 +959,36 @@ function setupEvents() {
       cardRevealed = !cardRevealed;
       renderCards();
     }
-    if (!$("#cardsPanel").hidden && ["ArrowLeft", "ArrowRight"].includes(event.key)) {
+    if (
+      !$("#cardsPanel").hidden &&
+      ["ArrowLeft", "ArrowRight"].includes(event.key)
+    ) {
       event.preventDefault();
       moveCard(event.key === "ArrowLeft" ? -1 : 1);
     }
     if (!$("#quizPanel").hidden && quizState && event.key === "ArrowLeft") {
       event.preventDefault();
-      if (quizIndex > 0) { quizIndex--; quizState = null; renderQuiz(); }
+      if (quizIndex > 0) {
+        quizIndex--;
+        quizState = null;
+        renderQuiz();
+      }
       return;
     }
     if (!$("#quizPanel").hidden && quizState && event.key === "ArrowRight") {
       event.preventDefault();
-      quizIndex = (quizIndex + 1) % quizQuestions.length; quizState = null; renderQuiz();
+      quizIndex = (quizIndex + 1) % quizQuestions.length;
+      quizState = null;
+      renderQuiz();
       return;
     }
     if (!$("#quizPanel").hidden && quizState && event.key === "Enter") {
       event.preventDefault();
-      if (quizState.checked) { quizIndex = (quizIndex + 1) % quizQuestions.length; quizState = null; renderQuiz(); }
-      else if (isOpen(quizState.q)) quizCheck();
+      if (quizState.checked) {
+        quizIndex = (quizIndex + 1) % quizQuestions.length;
+        quizState = null;
+        renderQuiz();
+      } else if (isOpen(quizState.q)) quizCheck();
       return;
     }
     if (!$("#quizPanel").hidden && quizState && !quizState.checked) {
@@ -980,13 +1001,22 @@ function setupEvents() {
 }
 
 function downloadQuestionSheet() {
-  const rows = filterQuestions().map((q) => {
-    const options = !isOpen(q) ? `<ol type="A">${q.options.map((option, i) => `<li>${escapeHtml(option)}${(q.correct || []).includes(i) ? " <strong>(správně)</strong>" : ""}</li>`).join("")}</ol>` : `<p><strong>Odpověď:</strong> ${escapeHtml(answerText(q))}</p>`;
-    return `<article><small>#${q.id} · ${escapeHtml(topicName(q.topic))}</small><h2>${escapeHtml(q.q)}</h2>${options}</article>`;
-  }).join("");
+  const rows = filterQuestions()
+    .map((q) => {
+      const options = !isOpen(q)
+        ? `<ol type="A">${q.options.map((option, i) => `<li>${escapeHtml(option)}${(q.correct || []).includes(i) ? " <strong>(správně)</strong>" : ""}</li>`).join("")}</ol>`
+        : `<p><strong>Odpověď:</strong> ${escapeHtml(answerText(q))}</p>`;
+      return `<article><small>#${q.id} · ${escapeHtml(topicName(q.topic))}</small><h2>${escapeHtml(q.q)}</h2>${options}</article>`;
+    })
+    .join("");
   const page = `<!doctype html><html lang="cs"><meta charset="utf-8"><title>${escapeHtml(subjectData.title)} — přehled</title><style>body{font:15px/1.5 Arial,sans-serif;max-width:850px;margin:40px auto;color:#222}h1{font-size:28px}article{break-inside:avoid;border-bottom:1px solid #ddd;padding:12px 0}article h2{font-size:17px;margin:5px 0}small{color:#6558c8}ol{padding-left:30px}li{padding:2px 0}strong{color:#6558c8}@media print{body{margin:12mm}}</style><h1>${escapeHtml(subjectData.title)} — otázky a odpovědi</h1>${rows}</html>`;
-  const url = URL.createObjectURL(new Blob([page], { type: "text/html;charset=utf-8" }));
-  const link = document.createElement("a"); link.href = url; link.download = `studovna-${subjectId}-prehled.html`; link.click();
+  const url = URL.createObjectURL(
+    new Blob([page], { type: "text/html;charset=utf-8" }),
+  );
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `studovna-${subjectId}-prehled.html`;
+  link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 

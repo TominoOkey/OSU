@@ -1,6 +1,6 @@
 # Studovna
 
-Přehlednější, modulární verze studijního webu. Zachovává všech pět předmětů a všech **810 původních otázek/karet**. HTML obsahuje jen strukturu stránky, vzhled je v `assets/style.css`, logika v `assets/app.js` a obsah předmětů v samostatných JSON souborech ve složce `data/`.
+Přehlednější, modulární verze studijního webu. Zachovává všech pět předmětů a všech **845 otázek/karet**. HTML obsahuje jen strukturu stránky, vzhled je v `assets/style.css`, logika v `assets/app.js` a obsah předmětů v samostatných JSON souborech ve složce `data/`.
 
 ## Spuštění
 
