@@ -1,0 +1,1318 @@
+{
+  "id": "PPO",
+  "title": "První pomoc",
+  "icon": "🩹",
+  "originalTitle": "První pomoc",
+  "topics": {
+    "resuscitace": "Resuscitace a AED",
+    "dychaci_cesty": "Dýchací cesty, dušení a tonutí",
+    "bezvedomi": "Bezvědomí, křeče a polohování",
+    "urazy": "Úrazy a poranění",
+    "krvaceni": "Krvácení, rány a šok",
+    "nemoci": "Náhlé zdravotní potíže",
+    "otravy": "Otravy, teplo, chlad a bodnutí",
+    "organizace": "Organizace pomoci a zvláštní situace"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "resuscitace",
+      "q": "Resuscitace (oživování) je:",
+      "options": [
+        "postup sloužící pro dočasnou náhradu a případné obnovení životních funkcí (oběhu a dýchání).",
+        "postup sloužící k omezení následků šoku.",
+        "latinský ekvivalent termínu „první pomoc“."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "topic": "resuscitace",
+      "q": "Základní postup resuscitace dospělého laikem se skládá z těchto kroků:",
+      "options": [
+        "přivolání pomoci, záklonu hlavy, zahájení a provádění nepřímé masáže srdce a případně dýchání z plic do plic.",
+        "provedení trojitého manévru, vyčištění úst a dvou vdechů z plic do plic. Pokud se postižený nebudí, následuje přivolání záchranné služby a zahájení a provádění nepřímé masáže a dýchání z úst do úst v poměru 30:2.",
+        "provedení trojitého manévru, uložení do „stabilizované“ polohy a nahmatání pulsu. Pokud není puls hmatný, následuje přivolání záchranné služby a zahájení a provádění dýchání z úst do úst, případně nepřímé masáže srdce."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "resuscitace",
+      "q": "Hlavní odlišností resuscitace dítěte od dospělého (kromě použití přiměřené síly a objemů dechu) je:",
+      "options": [
+        "u dětí je podstatný jiný poměr vdechů a kompresí hrudníku.",
+        "prioritním krokem u dětí je uvolnění dýchacích cest a provedení \"vypuzovacích manévrů\".",
+        "u dětí nikdy neprovádáme dýchání z plic do plic."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "dychaci_cesty",
+      "q": "Mezi \"vypuzovací manévry\" NEPATŘÍ",
+      "options": [
+        "Gordonův manévr (údery plochou dlaní mezi lopatky).",
+        "Heimlichův manévr (prudké mačkání nadbřišku postiženého).",
+        "Esmarchův manévr (uvedení do stabilizované polohy se záklonem hlavy)."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "topic": "resuscitace",
+      "q": "Základní laická resuscitace by měla být zahájena tehdy, pokud:",
+      "options": [
+        "postižený nereaguje a nevyvíjí žádnou spontánní aktivitu s výjimkou případných ojedinělých nádechů („lapavých dechů“).",
+        "postižený nereaguje, je bledý, dýchá nápadně rychle.",
+        "postižený nereaguje a nemá hmatný puls."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "topic": "resuscitace",
+      "q": "Kolaga, se kterým jste sami v kanceláři, náhle zkolaboval, nehýbe se, nedýchá, nereaguje na poplácání po tváři a oslovení.  První, co uděláte, bude:",
+      "options": [
+        "pokus o nahmatání pulsu na krkavici nebo na zápěstí.",
+        "zahájení dýchání z plic do plic.",
+        "přivolání pomoci."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "resuscitace",
+      "q": "Spoluhráč při volajbalu náhle zkolaboval, leží, nehýbe se, asi 1x za dvacet sekund se zhluboka lapavě nadechne. Je potřeba přivolat pomoc a ihned:",
+      "options": [
+        "zahájit dýchání z plic do plic, protože tato frekvence je příliš nízká.",
+        "zahájit nepřímou masáž srdce.",
+        "otočit postiženého do stabilizované polohy, protože hrozí riziko vdechnutí zvratků."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "topic": "resuscitace",
+      "q": "Pro uvolnění dýchacích cest laiky se doporučuje především:",
+      "options": [
+        "provést záklon hlavy.",
+        "provést „trojitý manévr“ (záklon hlavy, otevření úst a vytažení jazyka).",
+        "rukou nebo vhodným nástrojem zkusit vytáhnout jazyk z úst."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "topic": "resuscitace",
+      "q": "Nepřímá masáž srdce se provádí stlačováním hrudníku nataženýma rukama propnutýma v loktech:",
+      "options": [
+        "na hrudní kosti asi uprostřed hrudníku.",
+        "na hrudníku dva prsty vlevo od hrudní kosti v místě srdečního hrotu.",
+        "na hrudní kosti při jejím spodním okraji."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "topic": "resuscitace",
+      "q": "Při dýchání z plic do plic by měl objem vydechovaného vzduchu odpovídat asi:",
+      "options": [
+        "polovině normálního nádechu zachránce, ale vždy se provádějí dva vdechy za sebou.",
+        "hlubokému nádechu zachránce.",
+        "normálnímu nádechu zachránce."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "resuscitace",
+      "q": "kolaps dospělého postiženého, výhodnější provádět v rámci resuscitace pouze nepřímou srdeční masáž. V ostatních situacích platí doporučený univerzální poměr kompresí hrudníku a dýchání z plic do plic:",
+      "options": [
+        "u dospělých 30:2, u dětí 5:2.",
+        "vždy 30:2 (s výjimkou novorozenců).",
+        "u dětí i dospělých 15:2."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 12,
+      "topic": "resuscitace",
+      "q": "Pokus o nahmatání pulsu by měl laik provést:",
+      "options": [
+        "jen tehdy, pokud postižený je v bezvědomí a nedýchá.",
+        "vždy, pokud postižený upadl do bezvědomí.",
+        "nikdy – laikům se nedoporučuje hmatat puls pro velkou pravděpodobnost falešného výsledku."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 13,
+      "topic": "resuscitace",
+      "q": "Pro laiky je nejlepší hmatat puls:",
+      "options": [
+        "na tepně na zápěstí.",
+        "nikde – laikům se nedoporučuje hmatat puls pro velkou pravděpodobnost falešného výsledku.",
+        "na krční tepně."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 14,
+      "topic": "resuscitace",
+      "q": "„Lapavé dechy“ – nádechy v nápadně dlouhých intervalech nebo ojedinělé nadechnutí:",
+      "options": [
+        "jsou typickou známkou náhlé zástavy oběhu, kdy je potřeba ihned začít s resuscitací (zejména nepřímou masáží srdce).",
+        "jsou typickou známkou otravy alkoholem nebo drogami, postiženého je nutné ihned uložit do „stabilizované polohy\".",
+        "jsou pro dýchání sice nedostatečné, ale znamenají, že krevní oběh je v pořádku."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "resuscitace",
+      "q": "Resuscitaci ukončíme:",
+      "options": [
+        "pokud začne postižený normálně dýchat.",
+        "jakmile se postižený aspoň jednou zřetelně nadechne.",
+        "pokud nemůžeme provádět dýchání z plic do plic."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 16,
+      "topic": "resuscitace",
+      "q": "Pokud v průběhu resuscitace přetrvávají lapavé dechy (nádechy v nápadně dlouhých intervalech):",
+      "options": [
+        "přerušíme resuscitaci a zkontrolujeme tep na krčení tepně. Pokud není tep hmatný, pokračujeme v resuscitaci.",
+        "pokračujeme v resuscitaci, dýchání z plic do plic se snažíme provádět synchronizovaně s lapavými nádechy.",
+        "pokračujeme v resuscitaci bez dýchání z plic do plic, které je za těchto okolností nevhodné."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 17,
+      "topic": "resuscitace",
+      "q": "bezvědomí. Po vytažení na břeh nereaguje, nedýchá. Je přivolána záchranka a zahájena neodkladná resucitace. Místo je ale velmi špatně dostupné a příjezd záchranné služby lze očekávat až za několik desítek minut. Kdy je možné ukončit resuscitaci?",
+      "options": [
+        "po bezvýsledném úsilí trvajícím alespoň 20 minut.",
+        "při úplném vyčerpání zachránců.",
+        "pokud je postižený prochlazený a nedaří se obnovit tělesnou teplotu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 18,
+      "topic": "resuscitace",
+      "q": "Pro kvalitu resuscitace má největší význam:",
+      "options": [
+        "správný poměr mezi masáží srdce a vdechy z plic do plic.",
+        "co nejméně přerušovaná nepřímá masáž srdce, prováděná správnou frekvencí a dostatečně hluboko.",
+        "účinné vdechy z úst do úst co největším objemem."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 19,
+      "topic": "resuscitace",
+      "q": "Optimální frekvence kompresí při nepřímé masáži srdce je:",
+      "options": [
+        "100x za minutu (téměř 2x za vteřinu) u všech postižených.",
+        "60x za minutu u dospělých, 80x za minutu u dětí.",
+        "libovolná, podstatné je pravidelné střídání s vdechy z plic do plic."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 20,
+      "topic": "resuscitace",
+      "q": "Optimální hloubka kompresí při nepřímé masáži srdce u dospělého:",
+      "options": [
+        "je 5-6 cm",
+        "je 3-4 cm",
+        "je 1/3 hrudníku"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 21,
+      "topic": "resuscitace",
+      "q": "Pokud z jakéhokoliv důvodu během resuscitace nemůžeme nebo nechceme provádět dýchání z plic do plic:",
+      "options": [
+        "ukončíme resuscitaci - samotná nepřímá masáž srdce je neúčinná a zbytečná.",
+        "pokračujeme v nepřímé masáži srdce a vždy po 30 kompresích uděláme cca 10 sekund pauzu.",
+        "pokračujeme v nepřetržité nepřímé masáži srdce."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 22,
+      "topic": "resuscitace",
+      "q": "Normální klidová dechová frekvence dospělého je:",
+      "options": [
+        "15 – 20 dechů za minutu.",
+        "30 – 40 dechů za minutu.",
+        "4 - 6 dechů za minutu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 23,
+      "topic": "resuscitace",
+      "q": "Pokud není při zástavě oběhu prováděna resuscitace, začínají mozkové buňky nezvratně odumírat cca po:",
+      "options": [
+        "3-5 minutách.",
+        "jedné minutě.",
+        "15 minutách."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 24,
+      "topic": "resuscitace",
+      "q": "Pokud si nejsme jisti, zda postižený v bezvědomí dýchá nebo nedýchá:",
+      "options": [
+        "přiložíme k ústům zrcátko nebo brýle a sledujeme, zda se mlží.",
+        "postupujeme tak, jako kdyby postižený nedýchal, tj. zahájíme resuscitaci.",
+        "uložíme postiženého do „stabilizované“ polohy a vyčkáme cca 5 minut, zda dojde ke změně barvy rtů nebo obličeje."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 25,
+      "topic": "resuscitace",
+      "q": "Použití automatického defibrilátoru („AED“ - přístroje pro obnovení účinné srdeční akce elektrickým výbojem, který bývá umístěný na veřejně dostupných místech) laikem bez příslušného proškolení je v ČR:",
+      "options": [
+        "zakázáno (neškolené obsluze hrozí úraz elektrickým proudem, zvláště v prostředí s vysokou vlhkostí – za deště, u bazénu, na lodích apod.).",
+        "možné jen na pokyn dispečera/dispečerky tísňové linky (laik nedokáže posoudit nutnost provedení výboje).",
+        "možné bez omezení, u člověka s náhlou zástavou oběhu může jít o život zachraňující výkon."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 26,
+      "topic": "dychaci_cesty",
+      "q": "Tonoucího, který byl vytažen z vody, je v bezvědomí a chrčivě, ale zřetelně a pravidelně dýchá:",
+      "options": [
+        "uložíme do polohy na boku, vyčistíme dýchací cesty, podpoříme vykašlávání několika \"herdami\" mazi lopatky a pečlivě sledujeme stav dýchání.",
+        "uložíme do polohy na břiše, pokud možno hlavou dolů, a opakovaným mačkáním hrudníku vytlačíme co nejvíc vody z plic a dýchacích cest.",
+        "uložíme na záda a ihned zahájíme resuscitaci."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 27,
+      "topic": "bezvedomi",
+      "q": "Postižený zkolaboval, má křeče (záškuby) celého těla či končetin, nedýchá, modrá. Postiženého:",
+      "options": [
+        "otočíme na záda, zakloníme hlavu a (pokud je to nutné i násilím pomocí vhodného nástroje) otevřeme ústa a vytáhneme jazyk, aby se nedusil.",
+        "ponecháme v poloze jaké je, zajistíme jeho bezpečnost, aby se během křečí o něco nezranil, voláme záchrannou službu a s dalšími kroky vyčkáme, až křeče odezní.",
+        "otočíme jej do stabilizované polohy na boku, přiměřenou silou bráníme křečím a počkáme cca 5-10 minut až křeče odezní a stav se upraví. Pokud se stav do té doby nezlepší, voláme záchrannou službu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 28,
+      "topic": "bezvedomi",
+      "q": "Postižený zkolaboval, nevnímá, měl křeče celého těla, které již odezněly. Postiženého:",
+      "options": [
+        "otočíme na záda, ověříme stav dýchání, a pokud nedýchá zřetelně a pravidelně, zahájíme resuscitaci.",
+        "uložíme do „stabilizované“ polohy, zřejmě šlo o záchvat padoucnice, postižený se zpravidla sám vzpamatuje, pokud by se do 10 minut neprobral, zavoláme záchranku.",
+        "otočíme na záda, a pokud nedýchá, zahájíme dýchání z plic do plic."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 29,
+      "topic": "bezvedomi",
+      "q": "Postiženého, který je po úrazu v bezvědomí, ale pravidelně a zřetelně dýchá, do příjezdu záchranné služby:",
+      "options": [
+        "ponecháme v poloze v jaké je, trvale sledujeme stav dýchání zda případně nezvrací (pokud ano, otočíme jej šetrně na bok, aby zvratky vytékaly).",
+        "uložíme do „stabilizované“ polohy.",
+        "otočíme do polohy na zádech a důkladně zakloníme hlavu, abychom lépe uvolnili dýchací cesty."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 30,
+      "topic": "bezvedomi",
+      "q": "Postižený včera večer upadl, uhodil se do hlavy, dnes ráno je nápadně ospalý, při pokusu o komunikaci zmatený, zvrací.  Odbornou lékařskou pomoc:",
+      "options": [
+        "je zbytečné volat, do 24 hodin se stav zpravidla upraví sám.",
+        "lékařskou pomoc voláme až podle toho, jak se rozhodne postižený.",
+        "vždy je nutné vyhledat lékařskou pomoc (případně zavolat záchrannou službu)."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 31,
+      "topic": "bezvedomi",
+      "q": "Postižený spadl z výšky, je zmatený, nepamatuje si, co se stalo, posedává. Voláme záchrannou službu, ale než dorazí, je nejlepší:",
+      "options": [
+        "pokusit se jej „rozchodit“, aby neupadl do šoku.",
+        "pokud nehrozí nebezpečí dalšího úrazu, nechat jej zaujmout polohu jaká mu vyhovuje, přikrýt ho, aby neprochladl.",
+        "uložit jej do \"protišokové polohy\" (se sníženou hlavou a zvýšenými dolními končetinami)."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 32,
+      "topic": "urazy",
+      "q": "Postižený během horské túry nešťastně upadl, stěžuje si na bolest pažní kosti, která je také zřetelně deformovaná.  V rámci první pomoci:",
+      "options": [
+        "končetinu se pokusíme co nejvíce narovnat a přiložíme improvizovanou dlahu od dlaně k rameni.",
+        "končetinu připažíme k trupu a pevně zabandážujeme tak, aby tělo působilo jako dlaha.",
+        "končetinu šetrně umístíme na závěs, vytvořený nejlépe z trojcípého šátku uvázaného kolem krku."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 33,
+      "topic": "urazy",
+      "q": "pro bolest s nohou ani nepohne. Pokud je to možné, přivoláme pomoc, postiženého přikryjeme a nemanipulujeme s ním. Pokud je ale nutné postiženého někam improvizovaně dopravit, provedeme znehybnění postižené končetiny nejlépe:",
+      "options": [
+        "fixací k druhostranné končetině.",
+        "pomocí dlahy od kotníku ke kyčli.",
+        "pomocí dlahy od kotníku do podpaždí."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 34,
+      "topic": "krvaceni",
+      "q": "Zaškrcení končetiny se používá:",
+      "options": [
+        "pouze výjimečně, pokud krvácení nelze zvládnout přiložením tlakového obvazu několika vrstvách.",
+        "přednostně, pokud jde o krvácení z končetiny.",
+        "již se nepoužívá."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 35,
+      "topic": "nemoci",
+      "q": "Nejlepší poloha pro postiženého, který je při vědomí, ale udává, že se mu špatně dýchá, je:",
+      "options": [
+        "vleže na zádech s podloženýma nohama (\"protišoková poloha\").",
+        "v polosedě nebo v sedě s možností zapřít ruce o podložku.",
+        "stabilizovaná (zotavovací) poloha na boku."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 36,
+      "topic": "urazy",
+      "q": "Postižený při trhání třešní spadl ze stromu, nyní leží, hlasitě naříká, je bledý, stěžuje si na silnou bolest zad, pravá noha je v bérci zjevně zlomená. Přivoláme záchranáře a než dorazí, postiženého:",
+      "options": [
+        "Ponecháme v poloze, v jaké se nachází, a pokud není zrovna horký letní den, přikryjeme jej bundou nebo dekou.",
+        "Optarně zafixujeme zlomeni vhodnou improvizovanou dlahou (např, z větve) a otočíme postiženého na bok do stabilizované polohy.",
+        "Postiženého opatrně otočíme na záda a podepřeme mu dolní končetiny např. židlí."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 37,
+      "topic": "urazy",
+      "q": "Motocyklista po nehodě leží v bezvědomí, promodralý, obličejem k zemi, není zřetelně patrné dýchání. Záchranáři jsou již na cestě. Náš postup:",
+      "options": [
+        "Ponecháme postiženého v poloze, v jaké je. Po nehodě tohoto charakteru je pravděpodobný úraz páteře a jakákoliv manipulace by mohla situaci ještě zhoršit a vést k ochrnutí.",
+        "Postiženého otočíme na záda na pokud možno rovnou plochu poblíž, opatrněně, tahem v dlouhé ose těla, sejmeme přilbu, mírně zakloníme hlavu a pokud nedojde k obnovení dýchání, zahájíme resuscitaci.",
+        "Postiženého uložíme na bok se zakloněnou hlavou, vyčistíme dutinu ústní a přikryjeme teplou bundou. Přilbu zásadně nesnímáme před příjezdem záchranářů."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 38,
+      "topic": "urazy",
+      "q": "vědomí, komunikuje, otřesený, bledý, stěžuje si na prudkou bolest v noze, má bolestivě naražená žebra a zjevně zlomenou ruku v lokti. Odborná pomoc je již na cestě. Prioritou laické první pomoci bude:",
+      "options": [
+        "Fixace zlomenin jako prevence dalších poranění tkání od úlomků kostí.",
+        "Zabalení do teplého jako prevence rozvoje šokového stavu.",
+        "Uložení na pevnou rovnou plochu jako pevence poškození míchy při úrazu páteře."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 39,
+      "topic": "dychaci_cesty",
+      "q": "Sousedka křičí o pomoc - chvilku nechala roční dítě bez dozoru a nyní je nalezla na zemi s pytlíkem buráků, promodralé, nedýchající. Záchranka už je na cestě. První krok první pomoci bude:",
+      "options": [
+        "zahájení nepřímé masáže srdce - dvěma prsty uprostřed hrudníku.",
+        "dítě zabalíme do deky abychom zabránili prochladnutí a utíkáme na ulici v ústrety záchranářům.",
+        "položíme dítě na předloktí bříškem dolů, dlaní podepřeme hlavu a opakovaně je energicky poplácáme po zádíčkách."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 40,
+      "topic": "urazy",
+      "q": "Postižený, řidič po dopravní nehodě, sedí v kabině vozu, zhroucený na volantu, nereaguje, nedýchá. Po přivolání pomoci:",
+      "options": [
+        "Postiženého opatrně opřeme zpět do sedačky a mírně zakloníme hlavu. Pokud nezačne dýchat, vyprostíme jej ven z kabiny a zahájíme resuscitaci. Při vyprošťování postupujeme co nejšetrněji s ohledem na možnost úrazu páteře a míchy, ale prioritu má obnovení životních funkcí.",
+        "Kvůli zachování kriminalistických stop a bezpečnosti okolí zajistíme, aby se další osoby nepřibližovaly k vraku, s postiženým zásadně nemanipulujeme, protože hrozí nebezpečí poškození páteře a míchy.",
+        "postiženého zásadně nevyndaváme z vozidla, pouze provedeme maximální možný záklon hlavy, abychom uvolnili dýchací cesty."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 41,
+      "topic": "krvaceni",
+      "q": "Postižený upadl na hřebík tak nešťastně, že si jej prorazil skrz dlaň. Před transportem postiženého k ošetření:",
+      "options": [
+        "Je nezbytné co nejdříve hřebík vytáhnout a ránu důkladně desinfikovat.",
+        "Pokud to jde zcela hladce a bez rizika poškození tkáně, můžeme hřebík z ruky nebo nohy vytáhnout, ránu obvážeme a postiženého odvezeme k lékaři.",
+        "Hřebík ani jiné cizí těleso za žádných okolnotí z rány nevytahujeme."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 42,
+      "topic": "urazy",
+      "q": "Předloktí popálené vroucí vodou je před příjezdem záchranné služby nejlépe ošetřit:",
+      "options": [
+        "protišokovými opatřeními, zejména udržením postiženého místa v teple (např. krytím několika vrstvami sterilního obvazu).",
+        "potřením jakoukoliv mastí, v nouzi i zubní pastou.",
+        "několikaminutovým chlazením čistou vodou."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 43,
+      "topic": "urazy",
+      "q": "Prst popálený o horká kamna ošetříme:",
+      "options": [
+        "přiložením obvazu a pokud se později vytvoří puchýř, propíchneme jej, odstřihneme a ošetříme dezinfekcí.",
+        "potřením jakoukoliv mastí (v nouzi i zubní pastou), pak prst obvážeme sterilním obvazem.",
+        "několikaminutovým chlazením čistou vodou. Zpravidla není třeba dalšího ošetření. Pokud se později vytvoří puchýř, nepropichujeme jej."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 44,
+      "topic": "otravy",
+      "q": "Postiženého těžkým prochladnutím s necitlivými, bílými prsty u nohou a rukou, ještě před příjezdem záchranné služby:",
+      "options": [
+        "uložíme do místnosti s pokojovou teplotou, teple přikryjeme, podáme teplé nápoje.",
+        "ponecháme v mírnějším chladu (např. v zádveří) a sněhem nebo ledem třeme postižené končetiny, až se opět prokrví, pak je možné jej opatrně přemístit do místnosti s pokojovou teplotou.",
+        "co nejrychleji zahřejeme, nejlépe ponořením do horké vany."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 45,
+      "topic": "urazy",
+      "q": "Postižený po nehodě je při vědomí, stěžuje si na potíže s dýcháním, bolest břicha a krutou bolest nohy, která je v bérci ohnutá v nepřirozeném úhlu. Sedí opřený o strom. Nejvýznamnějším výkonem první pomoci bude v tuto chvíli:",
+      "options": [
+        "přikrytí dekou nebo bundou k udržení tělesné teploty.",
+        "opatrné narovnání a zadlahování postižené končetiny.",
+        "podání několika doušků alkoholu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 46,
+      "topic": "nemoci",
+      "q": "Postižený během sportování ucítil svíravou, pálivou bolest za hrudní kostí, opotil se, zvracel. Jako svědci příhody:",
+      "options": [
+        "zkusíme, zda se při pohybu (např. krátký běh) stav zhorší, a pokud ano, voláme záchrannou službu, jinak ponecháme postiženého v klidu a pokud by potíže trvaly, převezeme jej k praktickému lékaři.",
+        "počkáme 30 – 60 minut, a pokud se stav neupraví, odvezeme postiženého k praktickému lékaři.",
+        "ihned voláme záchrannou službu, do jejího příjezdu postiženého pečlivě sledujeme, zda komunikuje a dýchá."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 47,
+      "topic": "nemoci",
+      "q": "Nejlepší poloha pro postiženého, který je při vědomí, ale hlásí, že se mu špatně dýchá, je:",
+      "options": [
+        "vsedě nebo polosedě s možností zapřít ruce o židli nebo podložku.",
+        "vleže na zádech se zakloněnou hlavou.",
+        "„stabilizovaná“ poloha vleže na boku."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 48,
+      "topic": "bezvedomi",
+      "q": "„Stabilizovanou“ (někdy také „zotavovací“) polohou se rozumí poloha:",
+      "options": [
+        "na zádech s hlavou v mírném předklonu.",
+        "na boku s hlavou otočenou k podložce.",
+        "na břiše s hlavou otočenou na stranu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 49,
+      "topic": "otravy",
+      "q": "Nešťastnou náhodou došlo k požití cca 1/3 litru nemrznoucí kapaliny do chladicí soustavy motoru.",
+      "options": [
+        "Nejde o závažnou příhodu, postačí zapít větším množstvím vody. Kvůli chemické struktuře podobné alkoholu se ale postižený musí chovat jako po požití (např. nesmí řídit auto apod.).",
+        "Jde o závažnou příhodu, kapalina může pěnit a způsobit udušení, postižený by měl zůstat v klidu vleže, nic nejíst ani nepít.",
+        "Jde o život ohrožující příhodu, vyvoláme zvracení, podáme cca 0,2 l tvrdého alkoholu, vyhledáme lékaře."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 50,
+      "topic": "otravy",
+      "q": "Dítě nešťastnou náhodou požilo doušek saponátu na nádobí. První pomoc bude:",
+      "options": [
+        "ponechání v klidu, nic nejíst ani nepít, transport k lékaři nebo přivolání záchranné služby.",
+        "podání cca ¼ litru vlažné vody se solí k vyvolání zvracení, a dále transport k lékaři nebo přivolání záchranné služby.",
+        "podání cca ¼ litru mléka a vyvolání zvracení."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 51,
+      "topic": "krvaceni",
+      "q": "Postižený nešťastnou náhodou upadl na ostrý předmět a způsobil si hlubokou řeznou ránu na ruce. Z rány v pravidelných intervalech vystřikuje proud krve. V rámci první pomoci:",
+      "options": [
+        "zaškrtíme končetinu těsně nad ránou (v zápěstí) a pokud krvácení stále trvá, přiložíme ještě tlakový obvaz přímo na ránu.",
+        "zaškrtíme končetinu těsně nad ránou (v zápěstí) a pokud krvácení stále trvá, přiložíme další škrtidlo o něco blíže k trupu – na předloktí.",
+        "ránu ihned stlačíme prsty, přiložíme tlakový obvaz (případně v několika vrstvách) a pokud krvácení stále trvá, zaškrtíme končetinu v oblasti mezi loktem a ramenem."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 52,
+      "topic": "krvaceni",
+      "q": "Postižený nešťastnou náhodou šlápl na ostrý předmět a způsobil si hlubokou řeznou ránu nohy. Z rány v pravidelných intervalech vystřikuje proud krve. V rámci první pomoci:",
+      "options": [
+        "zaškrtíme končetinu v oblasti kotníku nebo bérce a pokud krvácení stále trvá, přiložíme ještě tlakový obvaz přímo na ránu.",
+        "ránu ihned stlačíme prsty, přiložíme tlakový obvaz a pokud krvácení stále trvá, zaškrtíme končetinu v oblasti stehna.",
+        "zaškrtíme končetinu v oblasti kotníku a pokud krvácení stále trvá, přiložíme další škrtidlo do oblasti bérce."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 53,
+      "topic": "krvaceni",
+      "q": "Postižený se při pádu na sklo řízl do krku. Z rány vystřikuje jasně červená krev. V rámci první pomoci:",
+      "options": [
+        "ránu ihned stlačíme prsty případně jakýmkoliv vhodným polotuhým předmětem (např. obvazovým balíčkem), přivoláme pomoc.",
+        "ránu ihned stlačíme prsty, co nejdříve přiložíme kolem krku tlakový obvaz, důkladně utáhneme a přivoláme pomoc.",
+        "naložíme škrtidlo v oblasti krku co nejníže a tak, aby postižený byl schopen dýchat, a přivoláme pomoc."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 54,
+      "topic": "krvaceni",
+      "q": "Postižený, řidič po dopravní nehodě, sedí v kabině vozu, zhroucený na volantu, nereaguje, nedýchá. Po přivolání pomoci:",
+      "options": [
+        "zajistíme, aby se další osoby nepřibližovaly k vraku, s postiženým zásadně nemanipulujeme, protože hrozí nebezpečí poškození páteře a míchy.",
+        "postiženého vyprostíme, uložíme na záda, mírně zakloníme hlavu a vyčistíme ústa. Pokud nezačne dýchat, zahájíme resuscitaci. Při vyprošťování postupujeme co nejšetrněji s ohledem na možnost úrazu páteře a míchy, ale prioritu má obnovení životních funkcí.",
+        "s postiženým zbytečně nehýbeme, pouze provedeme maximální možný záklon hlavy, abychom uvolnili dýchací cesty."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 55,
+      "topic": "urazy",
+      "q": "Při broušení zasáhlo postiženého cizí těleso do oka, stěžuje na prudkou bolest. V rámci první pomoci:",
+      "options": [
+        "postižené oko vypláchneme vodou a překryjeme suchým obvazem a počkáme nejméně 24 hodin, zda se stav nezlepší.",
+        "postižené oko zásadně ničím nepřekrýváme, použijeme cibuli a snažíme se přimět postiženého k mrkání, aby se cizí těleso slzením a mrkáním vyplavilo.",
+        "suchým obvazem lehce překryjeme obě oči a transportujeme postiženého k lékaři."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 56,
+      "topic": "otravy",
+      "q": "První pomoc při přehřátí a úpalu poskytneme tak, že:",
+      "options": [
+        "přesuneme postiženého do stínu, podáváme chladné nápoje (nejlépe minerální vodu), studené obklady na hlavu.",
+        "přesuneme postiženého do teplé místnosti a podáme větší množství alkoholických nápojů.",
+        "přesuneme postiženého do stínu a zejména pokud zvrací, nedáváme nic jíst ani pít, a přivoláme záchrannou službu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 57,
+      "topic": "nemoci",
+      "q": "Při opakovaných průjmech:",
+      "options": [
+        "podáváme pouze dietní stravu, živočišné uhlí a neslazené tekutiny, pokud se stav neupraví do 24 hodin, vyhledáme lékaře.",
+        "vyvoláme zvracení, nedáváme nic jíst ani pít, vyhledáme lékaře.",
+        "nařídíme dietní stravu, doplněnou menšími dávkami alkoholu a ovocné šťávy a při horečce navíc jakákoliv antibiotika."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 58,
+      "topic": "krvaceni",
+      "q": "Při žilním krvácení:",
+      "options": [
+        "volně vytéká jasně červená krev.",
+        "vystřikuje jasně červená krev.",
+        "volně vytéká temně červená krev."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 59,
+      "topic": "krvaceni",
+      "q": "Při tepenném krvácení:",
+      "options": [
+        "vystřikuje jasně červená krev.",
+        "volně vytéká temně červená krev.",
+        "volně vytéká jasně červená krev."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 60,
+      "topic": "nemoci",
+      "q": "Nemocný těžkou cukrovkou je nápadně opocený, bledý, komunikuje, ale chová se zmateně až agresivně. V rámci první pomoci:",
+      "options": [
+        "pokusíme se podat mu jakýkoliv sladký nápoj, čokoládu nebo kostku cukru.",
+        "podáme 1-2 cl. alkoholu a větší množství minerálních vod.",
+        "podáme nejprve sedativa, a po uklidnění jakékoliv výživné jídlo nebo cukr."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 61,
+      "topic": "nemoci",
+      "q": "Léčený astmatik má \"svůj\" záchvat, nemůže mluvt, posunky žádá podat léky, které má pro podobnou příležitost předepsány od lékaře. Příslušné léky mu přineseme a dále:",
+      "options": [
+        "vyčkáme cca 5-10 minut a pokud se stav nelepší, zavoláme záchrannaou službu.",
+        "vyčkáme cca 5-10 minut a pokud se stav nelepší, podáme druhoudávku léků.",
+        "bez ohledu na výsledek ihned voláme záchrannou službu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 62,
+      "topic": "nemoci",
+      "q": "Nemocný těžkou cukrovkou je nápadně opocený, bledý, nereaguje na oslovení, ale zřetelně dýchá normální frekvencí. V rámci první pomoci:",
+      "options": [
+        "přivoláme záchrannou službu, nedáváme nic jíst ani pít.",
+        "podáme jakýkoliv sladký nápoj ve větším množství.",
+        "podáme 1-2 cl. alkoholu a větší množství minerálních vod."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 63,
+      "topic": "otravy",
+      "q": "Postižený se napil limonády v níž byla vosa a dostal žihadlo do kořene jazyka. Po zavolání záchranné služby v rámci první pomoci:",
+      "options": [
+        "podáme větší množství sedativ (prášků na spaní), postiženého položíme na záda a jako prevenci udušení vytvoříme ostrým nožíkem otvor do dýchacích cest v místě pod štítnou chrupavkou.",
+        "podáme jakékoliv protialergické léky, jsou-li k dispozici (1-2 tabletky rozkousat a zapít douškem studené vody), přiložíme chladné obklady na krk, posadíme postiženého do klidu, trvale sledujeme stav vědomí a dýchání.",
+        "vyvoláme zvracení (aby nedošlo ještě k dalšímu bodnutí v žaludku, které bývá smrtelné), podáváme ledově chlazené alkoholické nápoje."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 64,
+      "topic": "nemoci",
+      "q": "Účinná dávka paracetamolu (Paralen, Panadol apod.) u dospělého např. pro snížení teploty a omezení bolsti hlavy a svalů při chřipce je cca:",
+      "options": [
+        "1 tableta",
+        "2 tablety",
+        "1/2 tablety"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 65,
+      "topic": "nemoci",
+      "q": "Denní dávka paracetamolu (Paralenu, Panadolu apod. ) u dospělého nesmí překročit:",
+      "options": [
+        "cca 3-4 tablety.",
+        "cca 8-10 tablet.",
+        "cca 20-30 tablet."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 66,
+      "topic": "nemoci",
+      "q": "\"Živočišné uhlí\", podávané v případě střevních nevolností s průjmem, se podává:",
+      "options": [
+        "po jednotlivých tabletách v intervalu cca 1 hodiny, zapíjíme pokud možno mlékem.",
+        "po tabletkách, pro dospělého v dávce 4-5 tablet najednou.",
+        "podáváme 3-10 tablet rozdrcených na prášek, smíchaných s přiměřeným množstvím vody."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 67,
+      "topic": "otravy",
+      "q": "Asi desetileté dítě bodla vosa do nohy. V rámci první pomoci:",
+      "options": [
+        "ochladíme postižené místo studenou vodou, případně přiložíme obklady. Máme-li je k dispozici, podáme protialergické léky (1 tabletku rozkousat nebo potřeme protialergickým gelem). Pokud postižený nemá během nejbližších 30 minut žádné další potíže, nejsou další opatření nutná.",
+        "vždy voláme záchrannou službu. Jsou-li k dispozici, podáme léky proti alergii (2-3 tablety, zapít větším množstvím vody), postižený by měl chodit, aby se urychlil oběh krve a tím vylučování škodlivých látek.",
+        "postižené místo co nejrychleji vysajeme ústy a potřeme jakoukoliv mastí, dítě dopravíme k lékaři."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 68,
+      "topic": "dychaci_cesty",
+      "q": "Postiženému, který jedl za chůze, zaskočilo sousto a nyní se v předklonu drží za hrdlo, zjevně se dusí. Ani opakovaný úder – „herda“ - mezi lopatky nepomáhá.  Další možností, jak se pokusit vypudit cizí těleso z dýchacích cest, je:",
+      "options": [
+        "Heimlichův manévr, neboli prudké stisknutí nadbřišku směrem dozadu a nahoru osobou stojící za postiženým.",
+        "prekordiální úder, neboli prudký úder pěstí na střed hrudní kosti.",
+        "vypuzovací poloha neboli poloha na zádech s nohama zvednutýma co nejvýše nahoru."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 69,
+      "topic": "krvaceni",
+      "q": "Mezi příznaky rozvinutého šoku při vnitřním krvácení patří:",
+      "options": [
+        "nápadně silná reakce na bolest, křik nebo agitované jednání, hyperaktivita.",
+        "bledost, opocení, schvácený výraz, pocit strachu o život, apatie.",
+        "zvýšená teplota a nápadně horké ruce."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 70,
+      "topic": "bezvedomi",
+      "q": "Po příjezdu za samostatně žijící babičkou ji nalezla rodina v posteli, bledou, opocenou, reagující se zpožděním, působící \"ospalým\" dojmem. Postup:",
+      "options": [
+        "Ihned přivoláme záchrannou službu.",
+        "Podáme velké množství tekutin, záchrannou službu přivoláme, pokud se stav do dvou hodin nezlepší.",
+        "Postiženou především se snažíme uklidnit, pokud máme k dispozici, podáme sedativa a anitipyretika (léky proti horečce)."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 71,
+      "topic": "krvaceni",
+      "q": "Žilní krvácení z končetiny ošetřujeme tak, že:",
+      "options": [
+        "přiložíme tlakový obvaz, případně končetinu uložíme na zvýšenou podložku.",
+        "postiženého uložíme do protišokové polohy a končetinu zaškrtíme.",
+        "zraněného uložíme do „stabilizované“ polohy a stiskneme tepnu na postižené končetině v tlakovém bodě."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 72,
+      "topic": "krvaceni",
+      "q": "Při krvácení z nosu:",
+      "options": [
+        "postiženého posadíme s lehce předkloněnou hlavou, stisknout nosní křídla, na zátylek studené obklady. Pokud krvácení během cca 30 minut neustane, dopravíme postiženého k lékaři nebo přivoláme záchrannou službu.",
+        "palcem a ukazovákem stiskneme nosní křídla a počkáme několik minut. Pokud se krvácení ani po opakovaných pokusech nezastaví nebo se dokonce zvětšuje, dopravíme postiženého k lékaři.  umístíme postiženého do polohy na zádech se zvednutýma nohama, přivoláme záchrannou službu.",
+        "umístíme postiženého do polohy vsedě, zakloníme hlavu, podáme větší množství horkých tekutin."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 73,
+      "topic": "bezvedomi",
+      "q": "Postižený trochu „přebral“, obtížně drží stabilitu a „podlamují“ se mu nohy. Kamarádi jej dopravili domů pod dohled rodiny. Zde by měl být uložen pokud možno:",
+      "options": [
+        "do polohy na zádech, aby bylo možné dobře sledovat stav dýchání.",
+        "do polohy vsedě (např. do kouta místnosti), protože v této poloze se bude postiženému nejlépe dýchat.",
+        "do polohy na boku s hlavou otočenou k podložce („stabilizovaná“ poloha), protože tato poloha omezuje riziko vdechnutí zvratků, které je zde vysoké."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 74,
+      "topic": "organizace",
+      "q": "Jsme svědky nečekaného porodu. Novorozenec je růžový, hlasitě křičí. Nyní je potřeba jej především:",
+      "options": [
+        "opláchnout novorozence studenou vodou, předat mamince k pochování. Pupeční šňůru je potřeba přestřihnout a na obou koncích zauzlit.",
+        "Otřít ručníkem nebo plenou a zabalit do několika vrstev tak, aby neprochladl. Pupeční šňůru pokud možno podvážeme obvazem.",
+        "Ihned jakýmkoliv způsobem dopravit dítě k lékaři, neztrácíme čas zbytečným ošetřováním. Pupeční šňůru přestřihneme nebo přeřízneme."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 75,
+      "topic": "organizace",
+      "q": "Přímé národní tísňové číslo záchranné služby v České republice je:",
+      "options": [
+        "155",
+        "112",
+        "158"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 76,
+      "topic": "krvaceni",
+      "q": "Tzv. \"protišoková\" poloha (postižený leží na zádech podloženýma nohama) je u pacienta se známkami šoku jakéhokoliv původu:",
+      "options": [
+        "Život zachraňující.",
+        "Vhodná pouze pokud hrozí šok následkem závažného onemocnění (u úrazu se šokem musíme předpokládat hrozí poškození páteře a tudíž bychom neměli s postiženým zbytečně manipulovat).",
+        "Zcela nevhodná, jde o jeden z mýtů první pomoci."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 77,
+      "topic": "resuscitace",
+      "q": "Přijeli jsme k nehodě plně obsazeného autobusu, který se převrátil na střechu. Při obhlídce místa nehody vidíme, že částečně pod autobusem je zachycený muž, je v bezvědomí a nedýchá. Postiženému zakloníme hlavu a pokud nezačně dýchat,...",
+      "options": [
+        "...zahájíme neodkladnou resuscitaci.",
+        "...zahájíme dýchání z plic do plic.",
+        "...označíme jej jako zemřelého a věnujeme se ostatním postiženým."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 78,
+      "topic": "resuscitace",
+      "q": "Při fotbalovém utkání postlihl hráče záchvat - náhle se zhroutil, zmodral v obličeji, má křečovitě stažené čelisti, záškuby končetin, je promodralý, nedýchá. Voláme záchrannou službu a dále:",
+      "options": [
+        "za každou cenu (třeba i násilím) vypáčíme dolní čelist a vytáhneme jazyk.",
+        "ponecháme postiženého v poloze jaké je a vyčkáme, až křeče odezní, poté otočíme na záda, zakloníme hlavu a dále podle stavu.",
+        "Postiženého otočíme do stabilizovabné polohy a v ní jej držíme (třeba i násliím) a vyčkáme, než křeče odezní a postižený se \"probudí\"."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 79,
+      "topic": "bezvedomi",
+      "q": "Motocyklistovi, který je po nehodě v bezvědomí, můžeme sejmout přilbu:",
+      "options": [
+        "Tahem v dlouhé ose těla (pomocník fixuje hlavu zespoda postupně uchopením oběma rukama kolem krku, čelisti a zátylku).",
+        "Opatrným spirálovitý pohybem (vyvarujeme se přitom jakéhokoliv silného tahu).",
+        "Jako laici přilbu motocyklistovi za žádných okolností nesnímáme, pouze zakloníme hlavu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 80,
+      "topic": "krvaceni",
+      "q": "Při řezání dřeva si postižený nešťastnou náhodou amputoval ruku. Zavoláme záchrannou službu, obvážeme ránu a amputát (oddělenou část) uložíme:",
+      "options": [
+        "pokud možno do sterilního obvazu, případně do vyžehlené utěrky či ručníku.",
+        "do igelitového pytlíku, kam nasypeme také led nebo alespoň mražené potraviny.",
+        "do igelitového pytlíku, který vložíme do dalšího pytlíku s vodou a ledem."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 81,
+      "topic": "organizace",
+      "q": "Na silnici mimo obec došlo k dopravní nehodě - čelní srážce dvou aut. Přijíždíte vzápětí po nárazu, odstavíte vozidlo na bezpečném místě, kolegu pošlete s trojúhelníkem a sami především:",
+      "options": [
+        "zahájíte poskytování první pomoci zejména u postižených, u nichž došlo k závažnému krvácení.",
+        "obhlédnete místo nehody, abyste odhadli počet postižených a závažnost poranění, a pak voláte záchrannou službu.",
+        "neprodleně voláte záchrannou službu a pak zahájíte poskytování první pomoci, prioritně osobám, které křičí o pomoc."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 82,
+      "topic": "organizace",
+      "q": "Na místě dopravní nehody je velké množství zraněných. Nejnaléhavěji potřebují pomoc postižení, kteří:",
+      "options": [
+        "mají zlomeninu dlouhé kosti (paže, předloktí, stehno nebo bérec).",
+        "jsou v bezvědomí a nedýchají ani po pokusu o uvolnění dýchacích cest.",
+        "mají silné (tepenné) krvácení."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 83,
+      "topic": "dychaci_cesty",
+      "q": "Vodáci se při sjíždění nezebzpečného jezu \"cvakli\" a jeden je nyní ve válci pod jezem. Jako náhodní svědci a dobří plavci:",
+      "options": [
+        "použijeme jakoukoliv plovoucí pomůcku (PET lahev, kus dřeva apod.), navážeme ji na šňůru a snažíme se ji hodit co nejblíž k topícímu se.",
+        "ihned plaveme k postiženému, zezadu jej uchopíme a snažíme se jej odvléct ke břehu.",
+        "ihned plaveme k postiženému, zezadu jej uchopíme a snažíme potopit se do proudu, který při dnu odchází od jezu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 84,
+      "topic": "organizace",
+      "q": "Na místo nehody přilétá vrtulník záchranné služby. Před přistáním bychom se měli pokud možno držet:",
+      "options": [
+        "před předpokládaným místem přistání obličejem proti větru, pokud možno v zorném poli pilota.",
+        "za předpokládaným místem přistání ve vzdálenosti alespoň 10 m otočeni zády k vrtuilníku.",
+        "uprostřed místa pro přistání za stálého mávání světlým předmětem (tričkem apod.), těsně před dosednutím odběhneme stranou."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 85,
+      "topic": "organizace",
+      "q": "Mezinárodní signál potvrzující požadavek na přistání záchrannébo vrtulníku, se dává:",
+      "options": [
+        "vzpažením jedné a upažením druhé ruky (podoba písmene L = landing).",
+        "šikmým vzpažením obou rukou (podoby písmene Y = yes).",
+        "kroužením rukou nad hlavou (symbol rotoru vrtulníku)."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 86,
+      "topic": "resuscitace",
+      "q": "Pokud si zachránce není jistý, zda vidí známky dýchání u postiženého v bezvědomí:",
+      "options": [
+        "postupuje tak, jako by nedýchal.",
+        "přiloží k ústům ucho a naslouchá, zda neuslyší dýchací šelesty.",
+        "přiloží k ústům zrcátko nebo jiný vhodný předmět a sleduje, zda se mlží."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 87,
+      "topic": "dychaci_cesty",
+      "q": "K vytažení \"zapadlého jazyka\" u postiženého v bezvědomí používíme:",
+      "options": [
+        "kleště nebo podobný vhodný nástroj.",
+        "kapeseník nebo gumové rukavice.",
+        "jazyk nikdy aktivně nevytahujeme, je to zcela zbytečné (postačí záklon hlavy) a navíc hrozí roztržení jazyka o zuby a následné silní krvácení."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 88,
+      "topic": "urazy",
+      "q": "Klíčový výkon laické první pomoci u pacienta, který utrpěl závažný úraz,k ale je při vědomí, je:",
+      "options": [
+        "imobilizace zlomenin.",
+        "ošetření krvácejících ran, zejména v obličeji.",
+        "udržení tepelného kompfortu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 89,
+      "topic": "urazy",
+      "q": "Pro pacienta, který utrpěl závažný úraz, ale je při vědomí, je nejlepší poloha:",
+      "options": [
+        "\"protišková\" s podepřenýma nohama.",
+        "\"stabilizovaná\" na boku.",
+        "taková, kterou pacient sám aktivně zaujímá."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 90,
+      "topic": "dychaci_cesty",
+      "q": "Asi třecetiletý muž se ve vzdálenosti cca 50 m od břehu břehu přehradního jezera topí, střídavě mizí pod hladinou, zmateně mává rukama, chrčivě a přerývaně se snaží vykřiknout o pomoc. Při záchraně:",
+      "options": [
+        "vždy použijeme vhodnou pomůcku (kruh, PET lahev, loďku apod.), jinak se do záchrany nepouštíme.",
+        "pokud možno použijeme vhodnou pomůcku (kruh, PET lahev, loďku apod.), ale pokud není nic k dispozici, zkusíme k postiženému doplavat a zachránit jej bez pomůcek.",
+        "co nejrychleji plaveme k postiženému, abychom jej uklidnili a případně odtáhli ke břehu a současně požádáme další svědky na břehu, zda by nezkusili sehnat jakoukoliv plavající pomůcku."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 91,
+      "topic": "organizace",
+      "q": "Podle zákona je v ČR povinnost poskytnout laickou pomoc daná",
+      "options": [
+        "každému bez výjimky.",
+        "jen pokud tím dotyčný neohrozí bezpečnost sebe nebo jiného.",
+        "jen pokud tím dotyčný neohrozí bezpečnost sebe nebo jiného, s výjimkou řidiče dopravního prostředku - ten je povinen poskytnout pomoc vždy."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 92,
+      "topic": "organizace",
+      "q": "Před voláním tísňové linky je nejpodstanější vědět:",
+      "options": [
+        "kde se nacházíme.",
+        "jaká je diagnóza postiženého.",
+        "jaká je pojišťovna postiženého."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 93,
+      "topic": "otravy",
+      "q": "Otrava kysličníkem uhelnatým má nejčastěji podobu",
+      "options": [
+        "dramatického stavu s bezvědomím a poruchou dýchání.",
+        "závažného stavu, kterému dominuje pocti dušnosti (špatného dechu).",
+        "nenápadného stavu, jemuž dominuje nevolnost, motání hlavy."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 94,
+      "topic": "otravy",
+      "q": "Postižená mladá dívka je nalezena v koupelně, v níž je i plynový ohřívač. Je v bezvědomí, promodralá, chrčivě dýchá. Klíčový krok první pomoci bude:",
+      "options": [
+        "položení na záda, záklon hlavy a případně zahájení dýchání z plic do plic.",
+        "vynesení z koupelny.",
+        "posazní do polosedu ke zlepšení dýchání."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 95,
+      "topic": "otravy",
+      "q": "Nejlepší postup pro vyjmutí klíštěte je:",
+      "options": [
+        "desinfikovat místo a kývavými či kroutivými pohyby vyjmout klíště.",
+        "pomazat klíště mastí jakoukoliv a vyčkat, až samo odpadne.",
+        "vyjmout klíště otáčením ve směru hodinových ručiček."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 96,
+      "topic": "otravy",
+      "q": "Uštknutí zmijí ve volné přírodě je v našich podmínkách zpravidla",
+      "options": [
+        "závažná až život ohrožující příhoda - zmijí jed způsobuje postupně paralýzu dýchacích svalů.",
+        "zpravidla nezávažná příhoda, ale postiženého může ohrozit alergická reakce.",
+        "vždy nezávažná příhoda, pověsti o jedovaté zmiji patří mezi mýty první pomoci."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 97,
+      "topic": "urazy",
+      "q": "Po hádce v hospodě jeden z účastníků poranil druhého kuchyňským nožem. Postižený má vedle pupku cca 2 cm dlouhou ranku v kůži, která téměř nekrvácí.",
+      "options": [
+        "Jde jen o lehčí zranění, postačí běžné ošetření.",
+        "Může jít i o vážnější zranění, postiženého sledujeme, a pokud by se objevily známky šoku, dopravíme jej k lékaři.",
+        "Z podoby rány na kůži nelze usoudit na závažnost poranění, je nutné postiženého ihned dopravit do nemocnice nebo přivolat záchrannou službu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 98,
+      "topic": "krvaceni",
+      "q": "Při ošetřování postiženého s krvácejícím poraněním po dopravní nehodě",
+      "options": [
+        "hrozí nebezpečí přenosu infekce, je vhodné vždy použít gumové rukavice.",
+        "prakticky nehrozí nebezpečí přenosu infekce (pokud nemá zachránce sám na rukou krvácející poranění).",
+        "je vhodné použít gumové rukavice, ale pokud si zachránce po ukončení ošetření do pěti minut umyje ruce, nebezpečí přenosu infekce je minimální."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 99,
+      "topic": "nemoci",
+      "q": "Asi pětileté dítě má teplotu, nyní se stav zhoršil a začíná sípavě dýchat, štěkavě pokašlává. Po přivolání záchranné služby je optimální první pomocí:",
+      "options": [
+        "zabalení do deky a podání léků snižujících teplotu (např. Paralen pro děti nebo cca 1/2 tablety pro dospělé).",
+        "zabalení do deky a podání sedativa jako prevence křečí z horečky.",
+        "zabalení do deky inhalace co nejstudenějšího vzduchu z mrazáku nebo u otevřeného okna."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 100,
+      "topic": "bezvedomi",
+      "q": "Postižený uklouzl na náledí, upadl na záda, udeřil se do hlavy. Po chvilce se posadil, je otřesený, zezadu ve vlasech je vidět krev. Voláme záchrannou službu, ale postižený se po chvilce zvedá a chce odejít. Jako laičtí svědci příhody",
+      "options": [
+        "jsme oprávněni zadržet postiženého až do příjezdu záchranné služby.",
+        "jsme povinni zadržet postiženého až do příjezdu záchranné služby.",
+        "informujeme postiženého, že je záchranka na cestě, a snažíme se ho přimět, aby zůstal, ale nejsme povinni ani oprávněni ho zadržet."
+      ],
+      "correct": [
+        2
+      ]
+    }
+  ]
+}

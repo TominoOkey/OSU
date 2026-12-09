@@ -1,0 +1,2119 @@
+{
+  "id": "SML",
+  "title": "Sportovní management a legislativa",
+  "icon": "🏅",
+  "originalTitle": "Sportovní management a legislativa ve sportu",
+  "topics": {
+    "topic1": "Manažerské funkce ve sportu",
+    "topic2": "Strategické řízení, mise a vize",
+    "topic3": "Pracovněprávní a smluvní vztahy",
+    "topic4": "Financování projektů a osobní finance",
+    "topic5": "HR a vedení lidí",
+    "topic6": "Organizace sportovní akce",
+    "topic7": "České právo, veřejná správa a správní řízení",
+    "topic8": "Férovost a střet zájmů ve sportu",
+    "topic9": "Sportovec jako značka"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "topic1",
+      "q": "Jak je členěna divizní struktura sportovní organizace?",
+      "options": [
+        "Na přímé řídicí linie doplněné poradními odbornými rolemi.",
+        "Na relativně samostatné sportovní oddíly se společným vedením.",
+        "Na dočasné týmy vytvořené pro jednotlivé klubové projekty.",
+        "Na odborné útvary, například ekonomický a marketingový."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "topic": "topic1",
+      "q": "Která činnost přísluší kontrolní komisi sportovního spolku, pokud ji stanovy zřizují?",
+      "options": [
+        "Schvalování změn stanov a volba členů výboru.",
+        "Dohled nad hospodařením a dodržováním stanov.",
+        "Sestavování rozpočtu a vedení účetnictví spolku.",
+        "Uzavírání smluv a zastupování spolku navenek."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "topic1",
+      "q": "Která trojice tvoří průběžné manažerské funkce?",
+      "options": [
+        "Registrace, evidence a vyúčtování.",
+        "Plánování, organizování a kontrola.",
+        "Personalistika, vedení a plánování.",
+        "Analýza, rozhodování a implementace."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "topic1",
+      "q": "Výbor plánuje na pět let vybudování mládežnické akademie, které změní směřování celého klubu. O jaké plánování jde?",
+      "options": [
+        "Strategické plánování.",
+        "Následné hodnocení investičního projektu.",
+        "Taktické plánování.",
+        "Operativní plánování."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "topic": "topic1",
+      "q": "Vedoucí oddílu připravuje otevření druhého družstva přípravky v příští sezóně. Na jaké úrovni plánuje?",
+      "options": [
+        "Na strategické úrovni.",
+        "Na taktické úrovni.",
+        "Na operativní úrovni.",
+        "Na úrovni následné kontroly."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "topic": "topic1",
+      "q": "Která formulace vymezuje časově ohraničený a měřitelný výsledek náboru v duchu SMART?",
+      "options": [
+        "Do června zvýšíme počet registrovaných dětí ze 40 na 60.",
+        "Do června uskutečníme poradu o možnostech rozšíření náboru.",
+        "Do konce roku projednáme výsledky náboru na členské schůzi.",
+        "V příští sezóně zlepšíme dostupnost dětských tréninků v obci."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "topic1",
+      "q": "Předseda deleguje přípravu turnaje. Jak se tím mění pravomoc a odpovědnost?",
+      "options": [
+        "Předá rozhodování výboru a pověřenému svěří kontrolu výsledku.",
+        "Předá potřebnou pravomoc a nadále spolunese odpovědnost za výsledek.",
+        "Ponechá rozhodování u sebe a pověřenému svěří odpovědnost za výsledek.",
+        "Předá potřebnou pravomoc a odpovědnost za výsledek přejde na pověřeného."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "topic": "topic1",
+      "q": "Předsedovi se přímo hlásí patnáct trenérů a nestíhá je řídit. Který pojem označuje počet jeho přímých podřízených?",
+      "options": [
+        "Rozpětí řízení.",
+        "Časová kapacita sportoviště.",
+        "Dělba práce.",
+        "Stupeň delegování."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "topic": "topic1",
+      "q": "Jaký styl vedení využívá projednání plánu sezóny se zapojením trenérů do rozhodování?",
+      "options": [
+        "Liberální styl.",
+        "Demokratický styl.",
+        "Liniový styl.",
+        "Autokratický styl."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "topic": "topic1",
+      "q": "Kontrola odhalila vyšší čerpání rozpočtu. Který krok patří do fáze nápravy?",
+      "options": [
+        "Omezení výdajů a úprava finančního plánu.",
+        "Zjištění částky skutečně zaplacených výdajů.",
+        "Vyčíslení rozdílu mezi plánem a skutečností.",
+        "Stanovení výchozího rozpočtového standardu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "topic1",
+      "q": "Jakým typem kontroly je ověření platnosti trenérských licencí před zahájením akce?",
+      "options": [
+        "Preventivní kontrolou.",
+        "Následnou kontrolou.",
+        "Průběžnou kontrolou.",
+        "Rozpočtovým plánováním."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "topic": "topic1",
+      "q": "Jaká struktura stojí na jasné hierarchii, v níž má každý pracovník jednoho nadřízeného?",
+      "options": [
+        "Liniová struktura.",
+        "Maticová struktura.",
+        "Divizní struktura.",
+        "Funkční struktura."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "topic": "topic1",
+      "q": "Výbor řídí klub, právník a účetní mu radí bez vlastní řídicí pravomoci. Jakou strukturu to vystihuje?",
+      "options": [
+        "Funkční strukturu.",
+        "Divizní strukturu.",
+        "Liniově-štábní strukturu.",
+        "Projektovou strukturu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 14,
+      "topic": "topic1",
+      "q": "Pracovník podléhá vedoucímu oddílu i vedoucímu projektu. Jaké riziko je typické pro toto maticové uspořádání?",
+      "options": [
+        "Přetížení vrcholu soustředěním rozhodování do jedné řídicí linie.",
+        "Střet priorit a časových požadavků obou vedoucích.",
+        "Nedostatek měřitelných ukazatelů pro vyhodnocení klubové mise.",
+        "Soupeření samostatných oddílů o společný rozpočet organizace."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "topic2",
+      "q": "Na kterou otázku odpovídá mise sportovního klubu?",
+      "options": [
+        "Jakou měřitelnou změnu klub provede do termínu?",
+        "Jak má klub vypadat v žádoucí budoucnosti?",
+        "Proč klub existuje a komu svou činností slouží?",
+        "Kdo smí klub zastupovat při uzavírání smluv?"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 16,
+      "topic": "topic2",
+      "q": "Co vyjadřuje vize sportovního klubu?",
+      "options": [
+        "Žádoucí budoucí podobu organizace.",
+        "Rozdělení pravomocí mezi orgány organizace.",
+        "Současné poslání a přínos organizace.",
+        "Výchozí kapacitu pro měření plánované změny."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 17,
+      "topic": "topic2",
+      "q": "Klub má několik rozvojových záměrů, ale omezený čas a peníze. Co v této situaci vyjadřuje strategická volba?",
+      "options": [
+        "Rozdělení zdrojů rovným dílem mezi všechny navržené změny.",
+        "Upřednostnění změn, na které klub soustředí dostupné zdroje.",
+        "Popsání řídicích vazeb ve stávající organizační struktuře.",
+        "Seřazení záměrů podle data, kdy je členové poprvé navrhli."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 18,
+      "topic": "topic2",
+      "q": "Cílem je přijmout děti z čekací listiny. Hala je vytížená a trenéři kapacitně naplnění. Které opatření řeší uvedené překážky?",
+      "options": [
+        "Náborová kampaň a rozšíření seznamu zájemců.",
+        "Nové dresy a propagační materiály pro rodiče.",
+        "Nová nominační pravidla a změna rozdělení věkových kategorií.",
+        "Další využitelný čas v hale a zajištění trenéra."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 19,
+      "topic": "topic2",
+      "q": "Cíl zní: „Do června otevřeme dvě skupiny po dvanácti místech.“ Která část určuje měřítko výsledku?",
+      "options": [
+        "Výbor pověřený schválením záměru.",
+        "Dvacet čtyři nově vytvořených míst.",
+        "Červnový termín otevření skupin.",
+        "Výchozí počet současných členů."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 20,
+      "topic": "topic2",
+      "q": "Který údaj měří výsledek rozšíření kapacity dětských tréninků?",
+      "options": [
+        "Počet nově dostupných míst ve skupinách.",
+        "Počet zveřejněných příspěvků o náboru.",
+        "Počet přípravných porad o nových skupinách.",
+        "Počet trenérů přítomných na poradě výboru."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 21,
+      "topic": "topic2",
+      "q": "Klub sleduje počet volných míst před rozšířením tréninků i po něm. K čemu slouží původně zjištěná hodnota?",
+      "options": [
+        "K ověření právní formy poskytovatele služby.",
+        "K určení cílové kapacity pro příští období.",
+        "K rozdělení pravomocí při schvalování rozpočtu.",
+        "K vyčíslení změny oproti výchozímu stavu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 22,
+      "topic": "topic2",
+      "q": "Co propojuje strategickou prioritu s organizační strukturou klubu?",
+      "options": [
+        "Určení ceny služby a splatnosti vystavených faktur.",
+        "Určení, kdo záměr schválí a kdo zajistí jeho realizaci.",
+        "Určení výchozího stavu a období, ve kterém se změna měří.",
+        "Určení požadovaného výsledku a cílové hodnoty ukazatele."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 23,
+      "topic": "topic2",
+      "q": "Cílem je otevřít 24 nových míst do června. Která činnost představuje průběžnou kontrolu výsledku?",
+      "options": [
+        "Vypracování nové vize klubu při závěrečném hodnocení sezóny.",
+        "Měsíční porovnání vytvořené kapacity s plánovanými 24 místy.",
+        "Kontrola náležitostí dokladů při závěrečném vyúčtování dotace.",
+        "Měsíční potvrzení, že pověřené osoby přijaly přidělené úkoly."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 24,
+      "topic": "topic2",
+      "q": "Jaký obsah patří do organigramu a jaký do strategie?",
+      "options": [
+        "Organigram: rozdělení úkolů; strategie: podmínky dokončení každého úkolu.",
+        "Organigram: směřování a priority; strategie: role a vazby.",
+        "Organigram: role a vazby; strategie: směřování a priority.",
+        "Organigram: tok peněz; strategie: splatnost jednotlivých faktur."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 25,
+      "topic": "topic2",
+      "q": "Čím se strategická priorita odlišuje od běžného úkolu s blízkým termínem?",
+      "options": [
+        "Počtem pracovníků, kterým bylo zadání úkolu rozesláno.",
+        "Přesností vymezení pracovní doby člověka, který úkol provede.",
+        "Pořadím, v němž úkol přišel do elektronické pošty předsedy.",
+        "Významem zvolené změny pro dlouhodobé cíle a zdroje klubu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 26,
+      "topic": "topic2",
+      "q": "Jakou funkci má ukazatel při řízení strategického cíle?",
+      "options": [
+        "Vymezuje dobu splatnosti závazku.",
+        "Vymezuje základní poslání organizace.",
+        "Zachycuje postup k požadovanému výsledku.",
+        "Určuje oprávnění podepisovat smlouvy."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 27,
+      "topic": "topic3",
+      "q": "Který podklad je rozhodující pro rozlišení závislé práce od samostatné služby?",
+      "options": [
+        "Způsob vystavování dokladů za odvedenou činnost.",
+        "Skutečný způsob výkonu práce a vztah ke klubu.",
+        "Označení smlouvy zvolené při zahájení spolupráce.",
+        "Rozsah pojištění odpovědnosti poskytovatele služby."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 28,
+      "topic": "topic3",
+      "q": "Která kombinace znaků odpovídá závislé práci?",
+      "options": [
+        "Osobní výkon v podřízenosti, jménem a podle pokynů zaměstnavatele.",
+        "Výkon vlastním jménem, s vlastní metodikou a podnikatelským rizikem.",
+        "Dodání výsledku za sjednanou cenu s možností zajistit náhradníka.",
+        "Členská činnost z vlastní vůle bez nároku na odměnu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 29,
+      "topic": "topic3",
+      "q": "Která skupina zahrnuje pracovněprávní vztahy určené pro výkon závislé práce?",
+      "options": [
+        "Nájem, příkazní smlouva a dohoda o dobrovolnické pomoci.",
+        "Pracovní poměr, DPP a DPČ.",
+        "Pracovní poměr, DPP a smlouva o dílo.",
+        "DPP, DPČ a smlouva o samostatných službách."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 30,
+      "topic": "topic3",
+      "q": "Trenér má u klubu dvě DPP na různé činnosti. Jak se u tohoto zaměstnavatele posoudí limit 300 hodin?",
+      "options": [
+        "Každá dohoda má vlastní limit za kalendářní rok.",
+        "Sečtou se hodiny z obou dohod za kalendářní rok.",
+        "Sečtou se hodiny z obou dohod za sportovní sezónu.",
+        "Limit se odvozuje od sjednané výše měsíční odměny."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 31,
+      "topic": "topic3",
+      "q": "Jak se u DPČ vymezuje nejvyšší přípustný rozsah práce?",
+      "options": [
+        "Polovinou stanovené týdenní pracovní doby v každém dni.",
+        "Třemi sty odpracovanými hodinami v kalendářním roce.",
+        "Počtem hodin sjednaným pro jeden sportovní projekt.",
+        "Polovinou stanovené týdenní pracovní doby v průměru."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 32,
+      "topic": "topic3",
+      "q": "Které základní podmínky se sledují pro vznik práva na dovolenou u DPP a DPČ?",
+      "options": [
+        "Trvání vztahu po celou sezónu a zaplacení ročního členského příspěvku.",
+        "Trvání vztahu alespoň dvanáct měsíců a alespoň 300 odpracovaných hodin.",
+        "Trvání vztahu alespoň čtyři týdny a alespoň 40 hodin pro účely dovolené.",
+        "Trvání vztahu alespoň čtyři týdny a alespoň 80 hodin pro účely dovolené."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 33,
+      "topic": "topic3",
+      "q": "Za kterou z uvedených okolností náleží dohodáři zákonný příplatek?",
+      "options": [
+        "Za práci v sobotu nebo v neděli.",
+        "Za práci pro nově založený sportovní oddíl.",
+        "Za práci v odpoledních hodinách běžného pracovního dne.",
+        "Za práci na jiném než obvyklém pracovišti."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 34,
+      "topic": "topic3",
+      "q": "Které uspořádání nejlépe odpovídá samostatné podnikatelské službě?",
+      "options": [
+        "Trenér plní osobně denní pokyny klubu za pravidelnou měsíční odměnu.",
+        "Specialista dodává sjednaný výsledek vlastní metodou a na vlastní riziko.",
+        "Asistent střídá trenéra ve směnách stanovených klubem a pod jeho vedením.",
+        "Rodič pomáhá na turnaji z vlastní vůle bez odměny."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 35,
+      "topic": "topic3",
+      "q": "Na co se váže odborné oprávnění OSVČ při poskytování tělovýchovných a sportovních služeb?",
+      "options": [
+        "Na počet hodin odpracovaných u jednoho zaměstnavatele.",
+        "Na souhrnný počet klientů v předchozí sportovní sezóně.",
+        "Na právní formu klubu, kterému poskytuje své služby.",
+        "Na konkrétní oblast poskytované sportovní činnosti."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 36,
+      "topic": "topic3",
+      "q": "Co označuje švarcsystém?",
+      "options": [
+        "Poskytování jedné služby několika různým klubům.",
+        "Souběh pracovního poměru a samostatného podnikání.",
+        "Založení nového sportovního oddílu ve stávajícím spolku.",
+        "Zastření závislé práce spoluprací s OSVČ."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 37,
+      "topic": "topic3",
+      "q": "Hráč dostává pevnou měsíční částku „na benzín“ bez dokladů o cestách. Jak se tato platba posuzuje?",
+      "options": [
+        "Může jít o příjem; náhradu výdajů je třeba podložit skutečnými náklady.",
+        "Jde o členský příspěvek, který se eviduje proti pohledávce za hráčem.",
+        "Jde o dar klubu hráči evidovaný podle názvu zvoleného ve výplatním seznamu.",
+        "Jde o náhradu cestovních výdajů určenou měsíčním paušálem klubu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 38,
+      "topic": "topic3",
+      "q": "Který znak je slučitelný s neodměňovanou dobrovolnickou pomocí rodiče na turnaji?",
+      "options": [
+        "Proplacení doložených výdajů spojených s pomocí.",
+        "Vyplácení pevné částky vydávané za nedoložené cesty.",
+        "Podíl na výsledku hospodaření sjednaný za poskytovanou službu.",
+        "Sjednání pravidelné odměny za povinné služby."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 39,
+      "topic": "topic3",
+      "q": "Která kombinace odpovídá dohodě o dobrovolnické pomoci na akci?",
+      "options": [
+        "Druh práce, hodinová mzda, úvazek a výplatní termín.",
+        "Úkol, kontaktní osoba, náhrady výdajů a bezpečnost.",
+        "Doba nájmu, předání sportoviště, nájemné a úhrada energií.",
+        "Cena služby, obchodní marže, fakturace a zisk dodavatele."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 40,
+      "topic": "topic3",
+      "q": "Trenér má vykonávat závislou práci 25 hodin týdně při stanovené době 40 hodin, a to po celý rok. Který vztah odpovídá rozsahu?",
+      "options": [
+        "Pracovní poměr se zkráceným úvazkem.",
+        "Příkazní smlouva se samostatným podnikatelem.",
+        "DPP uzavřená na celou sportovní sezónu.",
+        "DPČ s pevnou týdenní pracovní dobou."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 41,
+      "topic": "topic3",
+      "q": "Která kombinace je typická pro smlouvu se samostatným poskytovatelem služby?",
+      "options": [
+        "Výsledek služby, cena, splatnost a odpovědnost za škodu.",
+        "Doba nájmu, předání haly, nájemné a úhrada energií.",
+        "Druh zaměstnání, pracovní úvazek, mzda a rozvržení směn.",
+        "Členská práva, výše příspěvků, hlasování a vnitřní orgány."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 42,
+      "topic": "topic3",
+      "q": "Co označuje rozhodný příjem u pracovních dohod?",
+      "options": [
+        "Hranici odměny významnou pro účast na příslušném pojištění.",
+        "Částku, od níž se roční hodinový limit převádí na týdenní úvazek.",
+        "Částku ročního členského příspěvku v klubovém rozpočtu.",
+        "Nejvyšší měsíční odměnu přípustnou pro daný druh dohody."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 43,
+      "topic": "topic3",
+      "q": "Který předpis tvoří základní rámec pracovního poměru, DPP a DPČ?",
+      "options": [
+        "Zákon o dobrovolnické službě.",
+        "Občanský zákoník.",
+        "Zákoník práce.",
+        "Zákon o obcích."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 44,
+      "topic": "topic3",
+      "q": "Jakou formu mají mít DPP a DPČ?",
+      "options": [
+        "Dohodu potvrzenou výplatou.",
+        "Ústní dohodu.",
+        "Písemnou dohodu.",
+        "Členskou přihlášku."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 45,
+      "topic": "topic3",
+      "q": "Brigádník bude na turnaji odměňovaně pracovat 16 hodin podle pokynů pořadatele. Která forma se hodí pro tento malý rozsah závislé práce?",
+      "options": [
+        "Smlouva o poskytování služeb.",
+        "Dohoda o provedení práce.",
+        "Dohoda o dobrovolnické pomoci.",
+        "Darovací smlouva k podpoře účelu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 46,
+      "topic": "topic3",
+      "q": "DPČ a DPP mají odlišné limity rozsahu. Která dvojice je správně přiřazuje?",
+      "options": [
+        "DPP: roční hodiny; DPČ: průměrná část týdenní pracovní doby.",
+        "DPP: průměrná část týdenní doby; DPČ: roční hodiny.",
+        "DPP: výše fakturované ceny; DPČ: podíl na výsledku služby.",
+        "DPP: počet odpracovaných dnů; DPČ: počet vedených tréninků."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 47,
+      "topic": "topic3",
+      "q": "Která okolnost je věcným znakem samostatného podnikání poskytovatele služby?",
+      "options": [
+        "Je zapsán jako člen ve vnitřní evidenci sportovního spolku.",
+        "Ve smlouvě se označuje přiděleným identifikačním číslem.",
+        "Nese podnikatelské riziko a určuje vlastní pracovní postup.",
+        "Vystavuje pravidelné faktury za osobní práci podle pokynů klubu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 48,
+      "topic": "topic3",
+      "q": "Do které skupiny živností patří poskytování tělovýchovných a sportovních služeb vyžadujících odbornou způsobilost?",
+      "options": [
+        "Mezi řemeslné živnosti.",
+        "Mezi koncesované živnosti.",
+        "Mezi živnosti volné.",
+        "Mezi vázané živnosti."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 49,
+      "topic": "topic3",
+      "q": "Na které dobrovolníky se vztahuje zvláštní režim zákona o dobrovolnické službě?",
+      "options": [
+        "Na členy výboru vykonávající běžné spolkové úkoly.",
+        "Na rodiče pomáhající z vlastní vůle svému klubu.",
+        "Na dobrovolníky vysílané akreditovanou organizací.",
+        "Na nájemce prostor poskytovaných pro klubovou činnost."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 50,
+      "topic": "topic3",
+      "q": "Který dokument slouží pracovníkovi k uplatnění daňových slev u jednoho plátce v daném měsíci?",
+      "options": [
+        "Daňové přiznání.",
+        "Přihláška k pojištění.",
+        "Prohlášení poplatníka.",
+        "Členská přihláška do spolku."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 51,
+      "topic": "topic3",
+      "q": "Který údaj má klub evidovat pro kontrolu ročního rozsahu DPP?",
+      "options": [
+        "Skutečně odpracovanou dobu u tohoto zaměstnavatele.",
+        "Počet kalendářních měsíců od uzavření dohody.",
+        "Součet náhrad doložených cestovních výdajů pracovníka.",
+        "Výši čisté odměny po uplatnění daňových slev."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 52,
+      "topic": "topic3",
+      "q": "Jak se liší vypořádání daní a pojistného OSVČ od mzdové agendy zaměstnance?",
+      "options": [
+        "U OSVČ faktura nahrazuje vypořádání odvodů; zaměstnanci se srážejí ze mzdy.",
+        "U obou forem řeší odvody klub při vyplacení sjednané částky pracovníkovi.",
+        "OSVČ řeší své odvody sama; mzdovou agendu zaměstnance zajišťuje zaměstnavatel.",
+        "U obou forem řeší daň i pojistné pracovník po přijetí celé sjednané částky."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 53,
+      "topic": "topic3",
+      "q": "Jaká obecná výpovědní doba se uplatní u DPP či DPČ, není-li sjednán jiný způsob zrušení vztahu?",
+      "options": [
+        "15 dnů.",
+        "2 měsíce.",
+        "3 měsíce.",
+        "30 dnů."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 54,
+      "topic": "topic3",
+      "q": "Při vedení dětí využívá klub lektora se samostatnou praxí. Kterou oblast má smlouva řešit vedle ceny a rozsahu služby?",
+      "options": [
+        "Členská hlasovací práva a volbu lektora do výboru.",
+        "Odpovědnost a nakládání s osobními údaji účastníků.",
+        "Dobu nájmu sportoviště a podmínky vrácení klíčů pronajímateli.",
+        "Pracovní úvazek a zařazení lektora do zaměstnaneckých směn."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 55,
+      "topic": "topic4",
+      "q": "Co označuje diverzifikace investičního majetku?",
+      "options": [
+        "Rozložení prostředků mezi různé investice a oblasti.",
+        "Rozdělení nákupu stejného aktiva do více termínů.",
+        "Přesun majetku do aktuálně nejvýnosnějšího sektoru.",
+        "Převod peněz ze spořicího účtu na běžný účet."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 56,
+      "topic": "topic4",
+      "q": "Úspory nesou kladný úrok, který je nižší než inflace. Jak se bez dalších vlivů změní zůstatek a kupní síla?",
+      "options": [
+        "Zůstatek klesne, kupní síla zůstane stejná.",
+        "Zůstatek vzroste, kupní síla klesne.",
+        "Zůstatek i kupní síla vzrostou.",
+        "Zůstatek klesne, kupní síla vzroste."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 57,
+      "topic": "topic4",
+      "q": "Který znak odlišuje sponzoring od daru bez reklamní služby?",
+      "options": [
+        "Sjednané protiplnění poskytovateli podpory.",
+        "Předání peněz na účet sportovní organizace.",
+        "Zařazení podpory do předem určeného rozpočtu klubu.",
+        "Určení účelu, na který se podpora použije."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 58,
+      "topic": "topic4",
+      "q": "Která trojice při posouzení dotační výzvy přímo ověřuje způsobilost žadatele a věcnou způsobilost projektu?",
+      "options": [
+        "Přípustný žadatel, podporovaný účel a uznatelné výdaje.",
+        "Termín doručení, způsob podání a podpis žádosti.",
+        "Termín vyúčtování, způsob publicity a archivace dokladů.",
+        "Rozsah reklamy, termín příspěvků a výše odměny partnera."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 59,
+      "topic": "topic4",
+      "q": "Co je nutné ověřit při úhradě jednoho projektového výdaje z více zdrojů?",
+      "options": [
+        "Rovnoměrné rozdělení dokladů mezi jednotlivé poskytovatele.",
+        "Pravidla souběhu a rozdělení krytí daného výdaje.",
+        "Shodu částek na každé kopii stejného účetního dokladu.",
+        "Způsob schválení členských příspěvků pro příští sezónu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 60,
+      "topic": "topic4",
+      "q": "Jak se liší úvěr od kapitálového vstupu investora za podíl ve společnosti?",
+      "options": [
+        "Úvěr zakládá splácení dluhu, podíl majetková a rozhodovací práva.",
+        "Úvěr zakládá vlastnický podíl, vstup investora pohledávku na splátky.",
+        "Úvěr se vrací podle výsledku firmy, podíl ve sjednaných splátkách.",
+        "Úvěr tvoří vlastní kapitál společnosti, podíl její splatný dluh."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 61,
+      "topic": "topic4",
+      "q": "Rozpočet akce je za celé období vyrovnaný, ale dotace přijde až po splatnosti faktur. Jaký problém to vytváří?",
+      "options": [
+        "Nesoulad mezi nominačním kritériem a sportovním výsledkem.",
+        "Záporný konečný rozdíl mezi příjmy a výdaji.",
+        "Nedostatečnou věcnou způsobilost projektu.",
+        "Nedostatek likvidity v průběhu projektu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 62,
+      "topic": "topic4",
+      "q": "Příjem je 28 000 Kč, nezbytné výdaje 19 000 Kč, volný čas 4 000 Kč a odkládání na roční platby 2 000 Kč. Kolik měsíčně zbývá?",
+      "options": [
+        "3 000 Kč.",
+        "9 000 Kč.",
+        "5 000 Kč.",
+        "19 000 Kč."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 63,
+      "topic": "topic4",
+      "q": "Jak se liší pohotovostní rezerva od odkládání peněz na roční pojistku?",
+      "options": [
+        "Rezerva je rozpočtový příjem; pojistka tvoří rozpočtový výdaj.",
+        "Rezerva kryje neočekávanou potřebu, pojistka je plánovaný výdaj.",
+        "Rezerva kryje roční platby, pojistka představuje mimořádný výdaj.",
+        "Rezerva je určena na růst výnosu, pojistka na běžnou spotřebu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 64,
+      "topic": "topic4",
+      "q": "Cílová rezerva je 57 000 Kč, naspořeno 12 000 Kč a měsíční vklad 3 000 Kč. Za kolik měsíců se cíl doplní bez výběrů a úroků?",
+      "options": [
+        "Za 15 měsíců.",
+        "Za 19 měsíců.",
+        "Za 4 měsíce.",
+        "Za 45 měsíců."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 65,
+      "topic": "topic4",
+      "q": "Půjčka A má 12 splátek po 2 800 Kč, půjčka B 24 splátek po 1 550 Kč. Obě poskytují 30 000 Kč bez dalších poplatků. Které srovnání je správné?",
+      "options": [
+        "A má nižší měsíční splátku a delší dobu splácení.",
+        "B má nižší splátku i nižší celkovou platbu.",
+        "A má vyšší splátku i vyšší celkovou platbu.",
+        "B má nižší splátku, ale vyšší celkovou platbu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 66,
+      "topic": "topic4",
+      "q": "Co vyjadřuje RPSN u spotřebitelského úvěru?",
+      "options": [
+        "Ročně vyjádřené náklady úvěru včetně příslušných poplatků.",
+        "Roční úrokovou sazbu stanovenou z nesplacené jistiny.",
+        "Roční výnos prostředků uložených na spořicím účtu.",
+        "Podíl měsíční splátky na původní vypůjčené částce."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 67,
+      "topic": "topic4",
+      "q": "Jaký význam má výluka v pojistné smlouvě trenéra?",
+      "options": [
+        "Určuje část škody, kterou pojištěný při události hradí sám.",
+        "Vymezuje osobu příjemce pojistného placeného za krytí.",
+        "Vymezuje situaci nebo činnost, na kterou se krytí nevztahuje.",
+        "Určuje horní hranici pojistného plnění za krytou událost."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 68,
+      "topic": "topic4",
+      "q": "Která kombinace vlastností odpovídá účelu pohotovostní rezervy?",
+      "options": [
+        "Rychlá dostupnost a omezené riziko ztráty hodnoty.",
+        "Dlouhá vázanost a vyšší očekávaný výnos z investice.",
+        "Pravidelný nákup a výrazné kolísání tržní hodnoty.",
+        "Pevně sjednané splátky a povinnost splatit jistinu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 69,
+      "topic": "topic5",
+      "q": "Která činnost patří do řízení lidí po jejich výběru a zaučení?",
+      "options": [
+        "Rozhovory s uchazeči a jejich porovnání podle kritérií.",
+        "Zveřejnění nabídky a sběr přihlášek uchazečů.",
+        "Průběžné hodnocení, rozvoj a příprava zastupitelnosti.",
+        "Rozpis utkání, výběr rozhodčích a přidělení hracích ploch."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 70,
+      "topic": "topic5",
+      "q": "Trenér vede dvě hodinové lekce týdně. Který údaj vystihuje jeho celkovou časovou náročnost této práce?",
+      "options": [
+        "Délka lekcí vynásobená počtem přihlášených účastníků.",
+        "Součet lekcí a související přípravy, komunikace a evidence.",
+        "Délka lekcí zvýšená o počet hodin provozu celé haly.",
+        "Počet hodin obsazení haly jinými oddíly ve stejné sezóně."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 71,
+      "topic": "topic5",
+      "q": "Která položka popisu role vymezuje pravomoc koordinátora?",
+      "options": [
+        "Odpovídá vedoucímu oddílu za včasné předávání změn.",
+        "Předává potvrzené údaje o účasti administrátorovi dotace.",
+        "Má do čtvrtka zveřejnit potvrzený rozpis jednotlivých lekcí.",
+        "Může sjednat schváleného zástupce v dohodnutém rozpočtu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 72,
+      "topic": "topic5",
+      "q": "Která metoda výběru přímo ověří schopnost vysvětlit pohybový úkol začátečníkům?",
+      "options": [
+        "Kontrola počtu účastníků na předchozích akcích klubu.",
+        "Přehled kurzů uvedený v profesním životopisu.",
+        "Rozhovor o sportovních výsledcích.",
+        "Pozorovaná pracovní ukázka instruktáže."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 73,
+      "topic": "topic5",
+      "q": "K čemu slouží společné jádro otázek a předem stanovená kritéria ve strukturovaném rozhovoru?",
+      "options": [
+        "Ke srovnání odpovědí uchazečů na stejném základě.",
+        "K určení časové dostupnosti podle rychlosti odpovědí.",
+        "K odvození odborné kvalifikace z délky rozhovoru.",
+        "K určení pořadí investic do vybavení sportovního areálu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 74,
+      "topic": "topic5",
+      "q": "Uchazeč dobře zvládl krátkou ukázku instruktáže. Jaký závěr z toho lze učinit o jeho způsobilosti pro skutečnou roli?",
+      "options": [
+        "Ukázka slouží k propagaci náboru; způsobilost se odvozuje z osobních sympatií.",
+        "Ukázka doložila odborné oprávnění; zbývá zjistit časovou dostupnost.",
+        "Ukázka doložila časovou dostupnost; zbývá určit požadovanou odměnu.",
+        "Ukázka doložila část dovedností; potřebná oprávnění se ověřují zvlášť."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 75,
+      "topic": "topic5",
+      "q": "Který postup patří do zaučení nového asistenta?",
+      "options": [
+        "Společné otázky uchazečům a srovnání odpovědí podle kritérií.",
+        "Pozorování lekce, práce pod vedením a rozbor zvládnutých úkolů.",
+        "Stanovení výše členských příspěvků pro novou sezónu.",
+        "Zveřejnění nabídky role a sběr přihlášek od zájemců o práci."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 76,
+      "topic": "topic5",
+      "q": "Na čem má být založen přechod asistenta k samostatné práci?",
+      "options": [
+        "Na výši pravidelného členského příspěvku pracovníka.",
+        "Na převzetí odpovědnosti písemným prohlášením asistenta.",
+        "Na uplynutí předem určené doby od přijetí do klubu.",
+        "Na ověřeném zvládnutí činnosti a požadavcích role."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 77,
+      "topic": "topic5",
+      "q": "Který obsah tvoří věcnou zpětnou vazbu k pracovnímu jednání?",
+      "options": [
+        "Rekapitulace pochval, výše odměny a délka dosavadního působení.",
+        "Počet účastníků kurzu, celková tržba a uhrazené náklady.",
+        "Celkový dojem z pracovníka, jeho povaha a srovnání s ostatními.",
+        "Konkrétní situace, dopad, očekávání a dohoda o dalším postupu."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 78,
+      "topic": "topic5",
+      "q": "Koordinátor opakovaně nedodal rozpis. Které zjištění ukazuje spíše na přetížení než na nejasné zadání?",
+      "options": [
+        "Má čas i zadání, ale neovládá postup vytvoření rozpisu.",
+        "Rozpis vznikl včas, ale výdaje na pronájem haly převýšily rozpočet.",
+        "Rozumí výstupu, ale součet úkolů převyšuje jeho dostupný čas.",
+        "Má čas i znalosti, ale neví, jaký výstup a termín vedoucí očekává."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 79,
+      "topic": "topic5",
+      "q": "Pracovník rozumí zadání a chce je splnit, ale potřebný postup neumí. Jaký krok odpovídá této příčině?",
+      "options": [
+        "Přepočet ceny pronájmu sportoviště.",
+        "Změna rozsahu práce podle dostupného času.",
+        "Upřesnění požadovaného výsledku a termínu.",
+        "Ukázka postupu a nácvik chybějící dovednosti."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 80,
+      "topic": "topic5",
+      "q": "Kvalifikovaný zástup trenéra chybí a nelze zajistit bezpečné vedení lekce. Jaké rozhodnutí odpovídá tomuto omezení?",
+      "options": [
+        "Upravit nebo zrušit plánovanou činnost.",
+        "Nahradit trenéra zkušeným rodičem podle jeho volného času.",
+        "Zachovat program po písemném potvrzení účasti rodiči.",
+        "Nahradit chybějící vedení sjednáním vyššího pojistného limitu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 81,
+      "topic": "topic6",
+      "q": "Která kombinace znaků charakterizuje sportovní akci jako projekt?",
+      "options": [
+        "Pravidelné opakování, trvalé role a průběžné poskytování služby.",
+        "Výše úrokové sazby, délka splácení a sjednané zajištění.",
+        "Členská evidence, dlouhodobý provoz a stálý rozpis tréninků.",
+        "Vymezený výstup, omezené trvání a přidělené zdroje."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 82,
+      "topic": "topic6",
+      "q": "Co vyjadřuje rozsah sportovní akce jako projektu?",
+      "options": [
+        "Rozdíl mezi celkovými příjmy a celkovými výdaji akce.",
+        "Rozdělení rozhodovacích pravomocí a odpovědnosti mezi osoby.",
+        "Pořadí a termíny, ve kterých mají být úkoly provedeny.",
+        "Obsah a hranice toho, co má akce zahrnovat."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 83,
+      "topic": "topic6",
+      "q": "Jaký je rozdíl mezi rozpadem práce a harmonogramem?",
+      "options": [
+        "Rozpad určuje termíny, harmonogram rozdělení finančních výdajů.",
+        "Rozpad určuje odpovědné osoby, harmonogram jejich pravomoci.",
+        "Rozpad určuje obsah práce, harmonogram její pořadí a termíny.",
+        "Rozpad určuje příjmy projektu, harmonogram způsobilost výdajů."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 84,
+      "topic": "topic6",
+      "q": "Který stav dokládá dokončení úkolu „zajistit halu“ pro konkrétní turnaj?",
+      "options": [
+        "Potvrzený termín, cena, rozsah přístupu a způsob předání.",
+        "Připravená rezervace vložená do interního kalendáře pořadatelů.",
+        "Odeslaná poptávka obsahující termín, cenu a požadovaný přístup.",
+        "Výběr sportovní haly schválený interní poradou pořadatelů."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 85,
+      "topic": "topic6",
+      "q": "Jaká úloha patří v RACI roli A (Accountable)?",
+      "options": [
+        "Osobně provést přidělený pracovní úkol.",
+        "Dodat odborný vstup před rozhodnutím.",
+        "Převzít výsledek a rozhodnout při rozporu.",
+        "Dostat výsledek včas pro navazující činnost."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 86,
+      "topic": "topic6",
+      "q": "Konečný rozpis se dokončí po potvrzení týmů a dostupného hracího času. Jaký vztah mezi úkoly to ukazuje?",
+      "options": [
+        "Převzetí odpovědnosti za výdaje v rozpočtové kontrole.",
+        "Závislost navazujícího úkolu na vstupních výstupech.",
+        "Rozdělení úkolů podle výše jejich finančních nákladů.",
+        "Souběžné provádění úkolů bez vzájemné návaznosti."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 87,
+      "topic": "topic6",
+      "q": "Co označuje kritická cesta projektu?",
+      "options": [
+        "Nejvyšší schválený rozpočtový limit jednotlivého oddílu organizace.",
+        "Nejnákladnější soubor úkolů určující potřebný finanční rozpočet.",
+        "Nejdelší časově navazující sled úkolů určující dobu dokončení.",
+        "Nejpočetnější souběžná skupina úkolů určující personální kapacitu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 88,
+      "topic": "topic6",
+      "q": "Úkol má dva dny celkové časové rezervy a ostatní podmínky se nemění. Co způsobí jeho zpoždění o jeden den?",
+      "options": [
+        "Společný termín se zkrátí o den, rezerva úkolu zůstane dva dny.",
+        "Společný termín se posune o den, rezerva úkolu zůstane dva dny.",
+        "Společný termín zůstane, rezerva kritické cesty se zvýší o den.",
+        "Společný termín zůstane, rezerva úkolu se sníží na jeden den."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 89,
+      "topic": "topic6",
+      "q": "Co je obsahem projektového milníku „připraveno k otevření přihlášek“?",
+      "options": [
+        "Pravidelný termín porady pořadatelů zanesený do kalendáře.",
+        "Součet výdajů na pronájem prostoru a zajištění rozhodčích.",
+        "Odhad délky práce potřebné k odeslání prvních pozvánek týmům.",
+        "Ověřitelný stav s potvrzeným prostorem, formátem a podmínkami."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 90,
+      "topic": "topic6",
+      "q": "Pevné výdaje jsou 18 000 Kč, výdaje podle účasti 7 200 Kč a plánovací rezerva 2 800 Kč. Jaký je součet včetně rezervy?",
+      "options": [
+        "25 200 Kč.",
+        "28 000 Kč.",
+        "18 000 Kč.",
+        "20 800 Kč."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 91,
+      "topic": "topic6",
+      "q": "Tentýž pořadatel má ve stejném čase registraci i obsluhu výsledků na jiném místě. Jaký nedostatek personálního plánu to ukazuje?",
+      "options": [
+        "Nesoulad mezi účelem projektu a podmínkami dotační výzvy.",
+        "Časový střet obsazených rolí.",
+        "Chybějící definici cíle akce.",
+        "Nedostatek finanční rezervy."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 92,
+      "topic": "topic6",
+      "q": "Jakou funkci má orientační rizikové skóre pravděpodobnost krát dopad?",
+      "options": [
+        "Stanoví peněžní částku nutnou k úplnému odstranění rizika.",
+        "Vypočítá potřebný počet rozhodčích pro sportovní část akce.",
+        "Pomáhá stanovit pořadí pozornosti věnované rizikům.",
+        "Určí přípustnost rizika podle dosaženého pořadí v tabulce."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 93,
+      "topic": "topic6",
+      "q": "Která dvojice přiřazuje prevenci a náhradní postup při výpadku časomíry?",
+      "options": [
+        "Prevence: ruční měření při výpadku; náhrada: zkouška před akcí.",
+        "Prevence: zápis výsledku po utkání; náhrada: porada po turnaji.",
+        "Prevence: zkouška zařízení; náhrada: připravené ruční měření.",
+        "Prevence: odhad pojistného plnění; náhrada: úhrada pojistného."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 94,
+      "topic": "topic6",
+      "q": "Co má rozhodnout o obnovení programu přerušeného kvůli provozní překážce?",
+      "options": [
+        "Vyčerpání časové rezervy vymezené v harmonogramu.",
+        "Potvrzení plánované výše startovného v rozpočtu akce.",
+        "Souhlas většiny kapitánů s dodržením původního rozpisu.",
+        "Ověření podmínek a rozhodnutí oprávněné osoby."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 95,
+      "topic": "topic7",
+      "q": "Jak se liší nařízení a směrnice Evropské unie?",
+      "options": [
+        "Oba předpisy mají povahu dvoustranných mezinárodních smluv.",
+        "Oba předpisy vyžadují převzetí do českého zákona jako podmínku použitelnosti.",
+        "Nařízení je přímo použitelné, směrnice zpravidla vyžaduje vnitrostátní provedení.",
+        "Směrnice je přímo použitelná, nařízení zpravidla vyžaduje vnitrostátní provedení."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 96,
+      "topic": "topic7",
+      "q": "Kdo rozhoduje o správním odvolání a kdo o správní žalobě proti rozhodnutí?",
+      "options": [
+        "O obou prostředcích úřad prvního stupně.",
+        "O odvolání soud, o žalobě správní orgán.",
+        "O odvolání správní orgán, o žalobě soud.",
+        "O obou prostředcích dotčený orgán hájící veřejný zájem."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 97,
+      "topic": "topic7",
+      "q": "Město sjednává s klubem nájem tělocvičny. V jaké právní pozici při uzavření nájemní smlouvy vystupuje?",
+      "options": [
+        "Jako odvolací orgán přezkoumávající činnost správce.",
+        "Jako správní orgán rozhodující o žádosti klubu.",
+        "Jako smluvní strana v právně rovném vztahu.",
+        "Jako zákonodárce stanovující obecná práva a povinnosti klubu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 98,
+      "topic": "topic7",
+      "q": "Klub má smluvní souhlas vlastníka se stavební úpravou haly. Jaký vztah má souhlas k případnému veřejnoprávnímu povolení?",
+      "options": [
+        "Řeší oprávnění vůči vlastníkovi i přípustnost úpravy podle stavebních předpisů.",
+        "Řeší oprávnění vůči vlastníkovi, povolení se posuzuje samostatně.",
+        "Nahrazuje povolení, jestliže vlastník zná účel a technický rozsah úpravy.",
+        "Stanoví podmínky nájmu a nahrazuje stanoviska dotčených orgánů."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 99,
+      "topic": "topic7",
+      "q": "Který znak odlišuje správní rozhodnutí od právního předpisu?",
+      "options": [
+        "Rozhodnutí řeší konkrétní věc, předpis obecný okruh situací.",
+        "Rozhodnutí upravuje vnitřní poměry spolku, předpis vzájemné závazky stran.",
+        "Rozhodnutí vzniká dohodou stran, předpis jednostranným úkonem žadatele.",
+        "Rozhodnutí upravuje obecný okruh situací, předpis konkrétní věc."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 100,
+      "topic": "topic7",
+      "q": "Která otázka patří do procesního práva?",
+      "options": [
+        "Jaké požární parametry musí sportovní stavba splnit?",
+        "Jak se doručuje rozhodnutí a podává odvolání?",
+        "Zda daný druh stavebního záměru vyžaduje povolení?",
+        "Jaké nájemné má klub platit vlastníkovi za tělocvičnu?"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 101,
+      "topic": "topic7",
+      "q": "Zvláštní zákon upravuje část správního postupu odlišně. Jaký vztah má tato úprava k obecnému správnímu řádu?",
+      "options": [
+        "Zvláštní pravidlo se použije pro danou otázku, obecná úprava ji doplňuje.",
+        "Obecný správní řád se použije přednostně i pro odlišně upravenou otázku.",
+        "Přednost se určí porovnáním data přijetí obou předpisů pro celé řízení.",
+        "Správní řád upravuje smluvní vztah, zvláštní zákon vnitřní poměry úřadu."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 102,
+      "topic": "topic7",
+      "q": "Jaký je vztah podzákonného právního předpisu k zákonu?",
+      "options": [
+        "Může rozšířit zákonnou pravomoc, pokud byl vydán později.",
+        "Má právní povahu vnitřního organizačního pokynu svého vydavatele.",
+        "Musí respektovat zákonné meze a rozsah svěřené pravomoci.",
+        "Má přednost v otázkách, které oproti zákonu upravuje podrobněji."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 103,
+      "topic": "topic7",
+      "q": "Novela je podepsána. Které údaje určují její použitelnost na již probíhající řízení?",
+      "options": [
+        "Vyhlášení, účinnost relevantní části a přechodná ustanovení.",
+        "Datum předložení návrhu, počet hlasů poslanců a podpis prezidenta.",
+        "Datum podpisu, datum tiskové zprávy a termín projednání návrhu.",
+        "Datum uzavření nájemní smlouvy a souhlas vlastníka s úpravou haly."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 104,
+      "topic": "topic7",
+      "q": "Která činnost patří do samostatné působnosti obce?",
+      "options": [
+        "Vydání stanoviska příslušného orgánu ochrany veřejného zdraví.",
+        "Rozhodnutí stavebního úřadu o povolení záměru.",
+        "Vyřízení svěřené živnostenské agendy obecním úřadem.",
+        "Schválení investice obce do vlastního sportoviště."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 105,
+      "topic": "topic7",
+      "q": "Jak se liší rozhodnutí příslušného orgánu obce od podpisu starosty při smluvním jednání?",
+      "options": [
+        "Orgán připraví doporučení, starosta podpisem přijme konečné rozhodnutí.",
+        "Usnesení orgánu je stavebním povolením, podpis starosty zakládá místní příslušnost.",
+        "Orgán schválí jednání, starosta obec zastupuje navenek.",
+        "Starosta schválí jednání, zastupitelstvo obec zastupuje navenek."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 106,
+      "topic": "topic7",
+      "q": "Co určuje věcná a co místní příslušnost správního orgánu?",
+      "options": [
+        "Věcná druh opravného prostředku, místní datum doručení rozhodnutí.",
+        "Věcná konkrétní sídlo úřadu, místní druh orgánu pro příslušnou agendu.",
+        "Věcná druh orgánu pro agendu, místní konkrétní úřad pro místo či osobu.",
+        "Věcná odvolací lhůtu, místní pořadí vyřizování přijatých žádostí."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 107,
+      "topic": "topic7",
+      "q": "Jaké postavení zpravidla získá osoba tím, že podá podnět k prověření porušení povinnosti?",
+      "options": [
+        "Je žadatelem a doručením podnětu zahajuje řízení na žádost.",
+        "Je dalším účastníkem řízení, protože úřadu dodal informaci o porušení povinnosti.",
+        "Je zmocněncem ostatních dotčených osob a jedná za ně před úřadem.",
+        "Je podatelem podnětu; účastenství se posuzuje podle zákona zvlášť."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 108,
+      "topic": "topic7",
+      "q": "Které oprávnění patří účastníkovi správního řízení v mezích procesních pravidel?",
+      "options": [
+        "Schvalovat právní předpis upravující podmínky dané činnosti.",
+        "Požadovat, aby úřad převzal jím navržený výrok rozhodnutí.",
+        "Vydávat závazné stanovisko jako dotčený orgán.",
+        "Navrhovat důkazy a vyjadřovat se k podkladům."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 109,
+      "topic": "topic7",
+      "q": "Ve které části povolení se vymezuje povolený rozsah akce a závazné podmínky?",
+      "options": [
+        "V poučení.",
+        "V odůvodnění.",
+        "Ve výroku.",
+        "V podpisové doložce."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 110,
+      "topic": "topic7",
+      "q": "Rozhodnutí bylo vydáno, ale ještě neoznámeno účastníkům. Co lze uzavřít o jeho právní moci?",
+      "options": [
+        "Vydání ještě neprokazuje, že rozhodnutí nabylo právní moci.",
+        "Právní moc vznikla přidělením spisové značky úřadem.",
+        "Právní moc vznikla podpisem oprávněné úřední osoby.",
+        "Právní moc vznikla datem uvedeným v záhlaví."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 111,
+      "topic": "topic7",
+      "q": "U kterého orgánu se zpravidla podává odvolání proti správnímu rozhodnutí?",
+      "options": [
+        "Přímo u orgánu, který má rozhodovat o odvolání.",
+        "U dotčeného orgánu, který vydal podkladové stanovisko.",
+        "U orgánu, který napadené rozhodnutí vydal.",
+        "U správního soudu příslušného k následnému přezkumu."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 112,
+      "topic": "topic7",
+      "q": "Klub podal úplnou žádost o městskou dotaci. Jaký vztah má podání žádosti k přidělení peněz?",
+      "options": [
+        "Přidělení závisí na příslušném režimu a rozhodnutí poskytovatele.",
+        "Žádost se projedná stejným postupem jako žádost o stavební povolení.",
+        "Úplnost žádosti zakládá právo na vyplacení požadované částky.",
+        "Doručení žádosti nahrazuje smlouvu o poskytnutí prostředků."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 113,
+      "topic": "topic7",
+      "q": "Co je novela právního předpisu?",
+      "options": [
+        "Soudní výklad konkrétního ustanovení platného zákona.",
+        "Nezávazný návrh nového textu připravený ministerstvem.",
+        "Předpis měnící ustanovení již existujícího předpisu.",
+        "Úplné znění původního předpisu zahrnující dříve přijaté změny."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 114,
+      "topic": "topic7",
+      "q": "Kdo vydává obecně závaznou vyhlášku obce v samostatné působnosti?",
+      "options": [
+        "Stavební úřad.",
+        "Zastupitelstvo obce.",
+        "Rada obce.",
+        "Starosta obce."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 115,
+      "topic": "topic7",
+      "q": "Která dvojice správně přiřazuje působnost místním právním předpisům?",
+      "options": [
+        "Obecně závazná vyhláška: rozhodování soudu; nařízení obce: smluvní jednání.",
+        "Obecně závazná vyhláška: přenesená; nařízení obce: samostatná.",
+        "Obecně závazná vyhláška i nařízení obce: smluvní autonomie vlastníka.",
+        "Obecně závazná vyhláška: samostatná; nařízení obce: přenesená."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 116,
+      "topic": "topic7",
+      "q": "Který úkon je podmínkou platnosti zákona?",
+      "options": [
+        "Podpis přijatého textu prezidentem republiky.",
+        "Doručení jeho textu osobám, které se jím mají řídit.",
+        "Vyhlášení ve Sbírce zákonů a mezinárodních smluv.",
+        "Zveřejnění schváleného návrhu na webu ministerstva."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 117,
+      "topic": "topic7",
+      "q": "K čemu slouží přechodná ustanovení při změně právní úpravy?",
+      "options": [
+        "Určují roční limity čerpání výdajů z obecního rozpočtu.",
+        "Určují podmínky zastupování člena spolku na členské schůzi.",
+        "Určují trvalé rozdělení zákonodárné, výkonné a soudní moci.",
+        "Určují režim dříve vzniklých situací a rozběhnutých řízení."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 118,
+      "topic": "topic7",
+      "q": "Která dvojice správně spojuje státní orgán s jeho rolí v dělbě moci?",
+      "options": [
+        "Parlament: územní samospráva; vláda: soudní moc.",
+        "Parlament: výkonná moc; vláda: zákonodárná moc.",
+        "Parlament: zákonodárná moc; vláda: výkonná moc.",
+        "Parlament: soudní moc; vláda: územní samospráva."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 119,
+      "topic": "topic7",
+      "q": "Obecní úřad vykonává státem svěřenou správní agendu. V jaké působnosti jedná?",
+      "options": [
+        "V postavení soukromého vlastníka.",
+        "V samostatné působnosti.",
+        "V přenesené působnosti.",
+        "V postavení žadatele o správní povolení."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 120,
+      "topic": "topic7",
+      "q": "Co z hlediska přípravy tribuny řeší územní plán?",
+      "options": [
+        "Pravomoc statutárního orgánu objednat stavební práce.",
+        "Povolení konkrétní tribuny včetně podmínek provedení.",
+        "Souhlas vlastníka s nakládáním s jeho pozemkem.",
+        "Přípustné využití a podmínky v daném území."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 121,
+      "topic": "topic7",
+      "q": "Která událost typicky zahajuje správní řízení na žádost?",
+      "options": [
+        "Odeslání informačního dotazu správnímu orgánu.",
+        "Doručení žádosti věcně a místně příslušnému orgánu.",
+        "Uzavření nájemní smlouvy žadatele s vlastníkem sportoviště.",
+        "Doručení stanoviska dotčeného orgánu pořadateli."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 122,
+      "topic": "topic7",
+      "q": "Jakou úlohu má dotčený orgán ve správním řízení?",
+      "options": [
+        "Chrání určený veřejný zájem zákonem stanoveným úkonem.",
+        "Rozhoduje o žádosti místo věcně příslušného správního orgánu.",
+        "Uplatňuje svá vlastnická práva jako další účastník řízení.",
+        "Jedná za žadatele na základě předložené plné moci."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 123,
+      "topic": "topic7",
+      "q": "Co označuje vykonatelnost správního rozhodnutí?",
+      "options": [
+        "Stav, kdy lze rozhodnutí vykonat podle příslušných podmínek.",
+        "Stav, kdy rozhodnutí poprvé převzal kterýkoli účastník.",
+        "Stav, kdy má žadatel souhlas vlastníka s využitím pozemku.",
+        "Stav, kdy úřad dokončil text a opatřil jej podpisem."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 124,
+      "topic": "topic7",
+      "q": "Jaká je obecná lhůta pro správní odvolání, nestanoví-li zvláštní zákon jinak?",
+      "options": [
+        "30 dnů od podání původní žádosti.",
+        "30 dnů od zveřejnění právního předpisu pro danou agendu.",
+        "15 dnů od oznámení rozhodnutí.",
+        "15 dnů od vydání rozhodnutí."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 125,
+      "topic": "topic7",
+      "q": "Která podmínka se zpravidla vyžaduje před správní žalobou proti rozhodnutí?",
+      "options": [
+        "Uzavření veřejnoprávní smlouvy o přidělení obecní dotace.",
+        "Souhlas správního orgánu s přezkumem jeho rozhodnutí.",
+        "Předložení nové žádosti o stejnou věc úřadu prvního stupně.",
+        "Vyčerpání přípustných řádných opravných prostředků."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 126,
+      "topic": "topic7",
+      "q": "Jakou formou se poskytuje obecní dotace v režimu § 10a zákona o rozpočtových pravidlech územních rozpočtů?",
+      "options": [
+        "Darovací smlouvou.",
+        "Obecní vyhláškou.",
+        "Veřejnoprávní smlouvou.",
+        "Správním rozhodnutím."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 127,
+      "topic": "topic8",
+      "q": "Pravidla dávají splnění limitu přednost a připouštějí posouzení výjimky. Jaký účinek má splnění limitu?",
+      "options": [
+        "Zařazuje sportovce do skupiny žadatelů o nominační výjimku.",
+        "Zakládá konečnou nominaci po ověření výsledkové listiny.",
+        "Zakládá výchozí přednost poměřovanou s upravenou výjimkou.",
+        "Mění členství sportovce v klubu na smlouvu o poskytování služeb."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 128,
+      "topic": "topic8",
+      "q": "Sportovec doložil podmínky umožňující posoudit nominační výjimku. Co z toho plyne?",
+      "options": [
+        "Podklady se považují za pravomocné správní rozhodnutí o nominaci.",
+        "Pravomoc rozhodnout přechází na navrhovatele výjimky.",
+        "Výjimka je udělena dnem doložení posledního podkladu.",
+        "Oprávněný orgán má možnost výjimku věcně posoudit."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 129,
+      "topic": "topic8",
+      "q": "Které tři roviny zahrnuje férovost nominačního rozhodnutí?",
+      "options": [
+        "Postup, počet závodů a výše startovného.",
+        "Výsledek, postup a zacházení se sportovci.",
+        "Výsledek, rozpočet a sportovní popularita.",
+        "Příjmy, výdaje a konečný hospodářský výsledek."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 130,
+      "topic": "topic8",
+      "q": "Trenér má hlasovat o nominaci vlastního dítěte. Jak se rozliší střet zájmů od prokázaného zvýhodnění?",
+      "options": [
+        "Příbuzenství převádí rozhodovací pravomoc na dotčeného sportovce.",
+        "Střet vzniká po zvýhodnění; osobní vazba je jeho následkem.",
+        "Osobní vazba se posuzuje jako důkaz pozměnění výsledků.",
+        "Střet vzniká osobní vazbou; zvýhodnění se musí doložit."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 131,
+      "topic": "topic8",
+      "q": "Dítě člena komise může soutěžit v dané kategorii až příští sezónu. Jaký druh střetu se má předem řešit?",
+      "options": [
+        "Skutečný střet.",
+        "Rozpočtová odchylka.",
+        "Potenciální střet.",
+        "Zdánlivý střet."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 132,
+      "topic": "topic8",
+      "q": "Veřejnost pokládá dva jmenovce za příbuzné, ale ověřená vazba neexistuje. O jaký typ střetu jde?",
+      "options": [
+        "Skutečný střet.",
+        "Zdánlivý střet.",
+        "Potenciální střet.",
+        "Procesní nečinnost."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 133,
+      "topic": "topic8",
+      "q": "Osobní trenér je ve střetu zájmů při nominaci svěřence. Jak lze využít jeho odborný vstup a oddělit jej od rozhodování?",
+      "options": [
+        "Převzít podklady a nechat jej vést poradu s tím, že se závěrečného hlasování zdrží.",
+        "Převzít ověřitelné podklady a rozhodnout bez jeho účasti na poradě o pořadí.",
+        "Považovat jeho podklad za závazné stanovisko dotčeného správního orgánu.",
+        "Pověřit jej výběrem rozhodných podkladů a komisi předložit jeho konečný návrh."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 134,
+      "topic": "topic8",
+      "q": "Komise přisoudí čerstvému výkonu větší váhu než dřívějším výsledkům, ačkoli tomu neodpovídají původní kritéria. Jaké zkreslení to vystihuje?",
+      "options": [
+        "Střet zájmů z rodinné vazby.",
+        "Zpětné ospravedlnění rozhodnutí.",
+        "Efekt posledního výsledku.",
+        "Potvrzovací zkreslení."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 135,
+      "topic": "topic8",
+      "q": "Člen komise si oblíbí kandidáta a vyhledává důvody podporující jeho nominaci. Jaké zkreslení to vystihuje?",
+      "options": [
+        "Efekt posledního výsledku.",
+        "Zpětné ospravedlnění rozhodnutí.",
+        "Nedostatek místní příslušnosti úřadu.",
+        "Potvrzovací zkreslení při hodnocení."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 136,
+      "topic": "topic8",
+      "q": "Který postup omezuje zpětné ospravedlňování nominace?",
+      "options": [
+        "Převést hlasování o nominaci do režimu veřejnoprávní smlouvy.",
+        "Vybrat kandidáta a potom sestavit kritéria odpovídající jeho výkonům.",
+        "Uzavřít hlasování a následně shromáždit důvody podporující vítěze.",
+        "Zapsat podklady a jejich hodnoticí priority před výběrem jména."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 137,
+      "topic": "topic8",
+      "q": "Která informace v odůvodnění umožní posoudit odbornou úvahu nominační komise?",
+      "options": [
+        "Kdo nominaci zveřejnil a kolik reakcí získala na klubovém profilu.",
+        "Které podklady rozhodly a proč jim komise přisoudila danou váhu.",
+        "Kdy byla objednána doprava nominovaného družstva na závody.",
+        "Kdo z členů komise oznámil vazbu a kdy opustil jednání."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 138,
+      "topic": "topic8",
+      "q": "Sportovec namítne nesprávný oficiální čas použitý při nominaci. Jaký postup odpovídá námitce chyby v podkladech?",
+      "options": [
+        "Přehodnotit váhy kritérií při zachování původně uvedeného času.",
+        "Potvrdit nominaci podle pořadí v již zveřejněném oznámení.",
+        "Uplatnit na pořadatele pojistný nárok z odpovědnosti za škodu.",
+        "Ověřit výsledek a posoudit vliv opravy na rozhodnutí."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 139,
+      "topic": "topic9",
+      "q": "Který údaj vedle počtu sledujících pomáhá posoudit vhodnost sportovce pro místní reklamní kampaň?",
+      "options": [
+        "Datum posledního zvýšení počtu jeho sledujících.",
+        "Územní a zájmová skladba jeho publika.",
+        "Výše splatných členských příspěvků v klubovém účetnictví.",
+        "Počet veřejných příspěvků zveřejněných v minulém roce."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 140,
+      "topic": "topic9",
+      "q": "Co v dohodě sportovce s partnerem vymezuje exkluzivita?",
+      "options": [
+        "Způsob úhrady škody při zranění účastníka kurzu.",
+        "Oprávnění partnera využívat vytvořený obsah ve vlastní reklamě.",
+        "Postup schvalování příspěvků před jejich zveřejněním.",
+        "Omezení dalších spoluprací v určeném rozsahu a období."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 141,
+      "topic": "topic9",
+      "q": "Sportovec dostane nabídku od konkurenta klubového partnera. Který podklad rozhoduje o možné kolizi závazků?",
+      "options": [
+        "Rozdíl mezi výší nabídek obou partnerů.",
+        "Konkrétní rozsah dosavadních klubových a osobních dohod.",
+        "Výše pojistné částky sjednané pro úraz sportovce při soutěži.",
+        "Skutečnost, že nový příspěvek má vyjít na osobním profilu."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 142,
+      "topic": "topic9",
+      "q": "Na registrační odkaz přišlo 60 kliknutí a vzniklo 12 registrací. Jaký je poměr dokončených registrací ke kliknutím?",
+      "options": [
+        "50 %.",
+        "12 %.",
+        "5 %.",
+        "20 %."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 143,
+      "topic": "topic9",
+      "q": "Který ukazatel dokládá skutečné naplnění workshopu lidmi?",
+      "options": [
+        "Počet kliknutí na registrační odkaz.",
+        "Počet odpovědí na anketu o preferovaném termínu akce.",
+        "Počet přítomných účastníků.",
+        "Počet dokončených registrací."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 144,
+      "topic": "topic9",
+      "q": "Na akci přišlo deset lidí, sedm uvedlo odkaz kampaně a u tří zdroj neznáme. Jaký závěr odpovídá zjištěným datům?",
+      "options": [
+        "Kampaň přivedla deset účastníků, protože proběhla před akcí.",
+        "Sedm účastníků uvedlo kampaň, u tří zůstává původ neurčený.",
+        "Kampaň měla sedm kliknutí a tři nedokončené registrace.",
+        "Kampaň měla deset registrací a sedm skutečně přítomných lidí."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 145,
+      "topic": "topic9",
+      "q": "Která trojice ve vyhodnocení kampaně rozlišuje výstup, naměřený údaj a interpretaci?",
+      "options": [
+        "Počet registrací, počet kliknutí, počet dosažených účtů.",
+        "Zveřejněné video, 60 kliknutí, odhad přínosu pro registrace.",
+        "Cena pronájmu, výše startovného, celkové výdaje na akci.",
+        "Zveřejněné video, čas vydání videa, počet vydaných příspěvků."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 146,
+      "topic": "topic9",
+      "q": "Partner chce vytvořené video použít v další vlastní reklamě. Kterou oblast dohody je třeba vymezit?",
+      "options": [
+        "Rozsah a termín původního zveřejnění na profilu sportovce.",
+        "Rozsah a dobu oprávnění k dalšímu užití obsahu.",
+        "Rozsah a způsob výpočtu pojistného plnění za úraz sportovce.",
+        "Rozsah a dobu zákazu spolupráce s konkurenčními značkami."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 147,
+      "topic": "topic9",
+      "q": "Která situace vyžaduje rozpoznatelnost obchodního účelu, i když sportovec neobdrží peníze?",
+      "options": [
+        "Reklamní příspěvek výměnou za výrobek nebo službu.",
+        "Soukromé sdělení zkušenosti bez dohodnutého protiplnění.",
+        "Zápis výsledků závodu do interního tréninkového deníku.",
+        "Nezávislé hodnocení výrobku zakoupeného z vlastních prostředků."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 148,
+      "topic": "topic9",
+      "q": "Sportovec zveřejní reklamu na osobním profilu v klubovém dresu. Jaký vztah to může mít k pověsti klubu?",
+      "options": [
+        "Klubový dres potvrzuje rozsah pojistného krytí reklamní spolupráce.",
+        "Osobní profil vymezuje reklamu jako oddělenou od klubové pověsti.",
+        "Publikum může reklamu spojit s klubem prostřednictvím sportovce.",
+        "Klubový dres potvrzuje souhlas klubu s novou reklamní spoluprací."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 149,
+      "topic": "topic9",
+      "q": "Partner požaduje tvrzení o zaručeném účinku výrobku, pro které sportovec nemá podklady. Co je třeba před zveřejněním udělat?",
+      "options": [
+        "Sjednat převzetí odpovědnosti partnerem místo ověření obsahu.",
+        "Potvrdit tvrzení vlastní dobrou zkušeností s výrobkem.",
+        "Převést sjednanou odměnu do evidence náhrad cestovních výdajů.",
+        "Získat podklady a posoudit přípustnost použití tvrzení."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 150,
+      "topic": "topic9",
+      "q": "Nedoložené reklamní tvrzení už bylo zveřejněno. Které kroky řeší jeho nápravu vůči publiku?",
+      "options": [
+        "Zjistit rozsah, zastavit šíření a srozumitelně opravit tvrzení.",
+        "Převést příjem z reklamy do oddělené rozpočtové rezervy klubu.",
+        "Smazat příspěvek a chybu vypořádat v interním reportu partnerovi.",
+        "Doplnit poděkování partnerovi a ponechat původní tvrzení v textu."
+      ],
+      "correct": [
+        0
+      ]
+    }
+  ]
+}

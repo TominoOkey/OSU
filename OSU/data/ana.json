@@ -1,0 +1,3215 @@
+{
+  "id": "ANA",
+  "title": "Anatomie",
+  "icon": "🦴",
+  "originalTitle": "Anatomie 2020/2021",
+  "topics": {
+    "general": "Obecná anatomie, roviny a směry",
+    "bones": "Tkáně, kosti a klouby",
+    "muscles": "Svaly a pohyby",
+    "respiratory": "Dýchací systém",
+    "digestive": "Trávicí systém",
+    "circulatory": "Oběhový systém a krev",
+    "nervous": "Nervový systém a smysly"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "general",
+      "q": "Základní anatomická poloha těla je",
+      "options": [
+        "Vzpřímený stoj spatný s horními končetinami zvednutými vzhůru a obrácenými dlaněmi vpřed",
+        "Vzpřímený stoj spojný s horními končetinami svěšenými podél boků a obrácenými dlaněmi vpřed",
+        "Vzpřímený stoj spatný s horními končetinami zvednutými vzhůru a obrácenými dlaněmi vzad",
+        "Vzpřímený stoj spojný s horními končetinami svěšenými podél boků a obrácenými dlaněmi vzad"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "topic": "general",
+      "q": "Pohyb směrem od těla tj. např. upažení označujeme jako",
+      "options": [
+        "Addukce",
+        "Flexe",
+        "Abdukce",
+        "Extenze"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "general",
+      "q": "Rovina dělící tělo na pravou a levou část je označována jako",
+      "options": [
+        "Plana sagittalia",
+        "Planum fontale",
+        "Planum transversale",
+        "Planum longitudinale"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "general",
+      "q": "Ohnutí se v anatomii označuje jako",
+      "options": [
+        "Addukce",
+        "Flexe",
+        "Abdukce",
+        "Extenze"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "topic": "general",
+      "q": "Směr „dlaňový“ se v anatomii označuje jako",
+      "options": [
+        "Plantaris",
+        "Palmaris",
+        "Proximalis",
+        "Distalis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "topic": "general",
+      "q": "Blíže k trupu (na končetině) označujeme jako?",
+      "options": [
+        "Proximalis",
+        "Distalis",
+        "Profundus",
+        "Dorsalis"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "general",
+      "q": "Šíje se latinsky označuje jako",
+      "options": [
+        "Nucha",
+        "Lumbus",
+        "Dorsum",
+        "Genu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 8,
+      "topic": "general",
+      "q": "Hluboký se v latině označuje jako",
+      "options": [
+        "Externus",
+        "Proximalis",
+        "Superficialis",
+        "Profundus"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 9,
+      "topic": "respiratory",
+      "q": "Anatomická respirační jednotka je",
+      "options": [
+        "Alveolus",
+        "Alveolární ductus",
+        "Terminální bronchiolus",
+        "Plicní acinus"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "topic": "bones",
+      "q": "Elastická chrupavka",
+      "options": [
+        "Pokrývá velmi namáhané kloubní povrchy",
+        "Je ve stěně průdušek, tvoří chrupavky hrtanu a ušního boltce",
+        "Tvoří obal meziobratlových plotének",
+        "Pokrývá většinu kloubních ploch"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "bones",
+      "q": "Hyalinní (sklovitá chrupavka)",
+      "options": [
+        "Tvoří většinu chrupavek ve stáří",
+        "Tvoří chrupavčitou kostru ušního boltce",
+        "Obsahuje malé množství vody",
+        "Pokrývá většinu kloubních ploch"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 12,
+      "topic": "bones",
+      "q": "Hutná (kompaktní tkáň)",
+      "options": [
+        "U člověka tvoří necelých 75% celkové kostní hmoty",
+        "Nemá téměř cévní zásobení",
+        "Tvoří vnitřní část kostí",
+        "Tvoří povrchovou vrstvu (kortikalis) dlouhých, krátkých a plochých kostí"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 13,
+      "topic": "bones",
+      "q": "Hojení a regenerace chrupavek",
+      "options": [
+        "Lépe regenerují chrupavky v dospělosti",
+        "Hojení je velmi pomalé",
+        "Hojení je velmi rychlé",
+        "Nezávisí na cévním zásobení"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 14,
+      "topic": "muscles",
+      "q": "Kosterní sval obsahuje typy vláken",
+      "options": [
+        "Bílá rychlá IIa blížící se vláknům červeným",
+        "Červená pomalá (typ I.)",
+        "Bílá rychlá, rychle unavitelná (typ IIb)",
+        "Všechna tvrzení platí"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "muscles",
+      "q": "Při izotonické /koncentrické/ svalové kontrakci",
+      "options": [
+        "Se sval prodlužuje",
+        "Mění se napětí uvnitř svalu",
+        "Se sval zkracuje",
+        "Zůstává stejná délka svalu"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 16,
+      "topic": "muscles",
+      "q": "Z hlediska funkce jsou agonisté",
+      "options": [
+        "Jsou svaly zúčastněné na provedení určitého typu pohybu",
+        "Svaly působící protichůdně",
+        "Svaly působící a iniciující pohyb v jednom směru",
+        "Svaly působící a končící pohyb ve více směrech"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 17,
+      "topic": "muscles",
+      "q": "Z hlediska funkce jsou antagonisté",
+      "options": [
+        "Jsou svaly zúčastněné na provedení určitého typu pohybu",
+        "Svaly působící protichůdně",
+        "Svaly působící a iniciující pohyb v jednom směru",
+        "Svaly působící a končící pohyb ve více směrech"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 18,
+      "topic": "muscles",
+      "q": "Z hlediska funkce jsou synergisté",
+      "options": [
+        "Jsou svaly zúčastněné na provedení určitého typu pohybu",
+        "Svaly působící a končící pohyb ve více směrech",
+        "Svaly působící protichůdně",
+        "Svaly působící a iniciující pohyb v jednom směru"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 19,
+      "topic": "bones",
+      "q": "Řídké kolagenní vazivo",
+      "options": [
+        "Je ve stavbě pohybového systému zastoupeno méně než tuhé",
+        "Tvoří strukturu šlach",
+        "Má vysokou mechanickou odolnost",
+        "Tvoří důležitou opěrnou část kosterního svalu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 20,
+      "topic": "general",
+      "q": "Dolní se latinsky řekne?",
+      "options": [
+        "Superior",
+        "Inferior",
+        "Distalis",
+        "Proximalis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 21,
+      "topic": "general",
+      "q": "Opak směru dlaňového je na ruce směr:",
+      "options": [
+        "Plantaris",
+        "Dorsalis",
+        "Palmaris",
+        "Proximalis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 22,
+      "topic": "general",
+      "q": "Rovina dělící tělo na přední a zadní část je označována jako:",
+      "options": [
+        "Plana sagittalia",
+        "Planum frontale",
+        "Planum transversale",
+        "Planum longitudinale"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 23,
+      "topic": "bones",
+      "q": "Tuhé kolagenní vazivo",
+      "options": [
+        "Hraje důležitou funkci v povrchových vrstvách kůže",
+        "Má z hlediska biomechaniky malou pevnost a pružnost",
+        "Je hlavní komponentou orgánových obalů (stroma)",
+        "Je hlavní komponentou ve stavbě šlach a svalů"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 24,
+      "topic": "general",
+      "q": "Směr na dolní končetině, odpovídající směru lateralis, bližší k malíčku, se podle kostí dolní končetiny označuje jako:",
+      "options": [
+        "Radialis",
+        "Tibialis",
+        "Fibularis",
+        "Ulnaris"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 25,
+      "topic": "muscles",
+      "q": "Vyberte správné tvrzení: kosterní svalovina",
+      "options": [
+        "Má vlastní automacii, tedy je sám schopen vzruchové aktivity",
+        "Je svou činností závislý na podnětech přicházejících z mozkových nervových vláken",
+        "Je řízen autonomním nervovým systémem",
+        "Není svou činností závislý na podnětech přicházejících z motorických nervových vláken"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 26,
+      "topic": "bones",
+      "q": "Střední část dlouhé kosti se označuje",
+      "options": [
+        "Apofýza",
+        "Metafýza",
+        "Diafýza",
+        "Epifýza"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 27,
+      "topic": "bones",
+      "q": "Koncová část dlouhé kosti se označuje",
+      "options": [
+        "Apofýza",
+        "Epifýza",
+        "Diafýza",
+        "Metafýza"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 28,
+      "topic": "bones",
+      "q": "Šlachy",
+      "options": [
+        "Jsou tvořeny pararelními vlákny řídkého vaziva",
+        "Tlumí kinetickou energii svalů",
+        "Zprostředkovávají pružný přenos svalové síly na skelet",
+        "Pevnost šlachy se věkem nemění"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 29,
+      "topic": "general",
+      "q": "Bedra se v latině označují jako",
+      "options": [
+        "Dorsum",
+        "Nucha",
+        "Lumbus",
+        "Dorsalis"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 30,
+      "topic": "general",
+      "q": "Vzdálenější (na končetině) označujeme jako?",
+      "options": [
+        "Distalis",
+        "Profundus",
+        "Proximalis",
+        "Dorsalis"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 31,
+      "topic": "bones",
+      "q": "Vyberte správné tvrzení:",
+      "options": [
+        "Mez pevnosti šlachy závisí na věku",
+        "Všechna tvrzení platí",
+        "Šlachy zprostředkovávají pružný přenos svalové síly na skelet",
+        "Pružnost šlach postupně klesá"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 32,
+      "topic": "bones",
+      "q": "Osteoblasty",
+      "options": [
+        "Jsou buňka imunitního systému, které redukuje kostní hmotu",
+        "Jsou buňky, které se specializují na syntézu kostní hmoty tzv. kostní matrix",
+        "Mají krátký poločas života okolo 120 dní",
+        "S věkem se jejich aktivita zvyšuje"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 33,
+      "topic": "bones",
+      "q": "Osteoklasty",
+      "options": [
+        "Jsou pravé buňky kostní tkáně tvořící její strukturu",
+        "Jsou buňky, které se specializují na syntézu kostní hmoty tzv. kostní matrix",
+        "Jsou přítomny tam, kde dochází k přestavbě kosti provázenou resorpci kostní hmoty",
+        "Produkují velké množství bílkovin, zvláště kolagenní vlákna"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 34,
+      "topic": "general",
+      "q": "Boční (dále od středové osy procházející tělem) se v latině nazývá:",
+      "options": [
+        "Cranialis",
+        "Lateralis",
+        "Caudalis",
+        "Medialis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 35,
+      "topic": "general",
+      "q": "Natažení se v anatomii označuje jako:",
+      "options": [
+        "Abdukce",
+        "Addukce",
+        "Extenze",
+        "Flexe"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 36,
+      "topic": "general",
+      "q": "Jak se v latině označují hýždě",
+      "options": [
+        "Lumbus",
+        "Clunes",
+        "Crus",
+        "Cubitus"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 37,
+      "topic": "muscles",
+      "q": "Bílkovinou nezbytnou pro svalovou kontrakci je",
+      "options": [
+        "myosin",
+        "fibrinogen",
+        "kolagen 1 typu",
+        "karmomodulin"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 38,
+      "topic": "general",
+      "q": "Záda se v latině označují jako",
+      "options": [
+        "Nucha",
+        "Dorsalis",
+        "Dorsum",
+        "Lumbus"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 39,
+      "topic": "bones",
+      "q": "Trámčitá (spongiózní, trabekulární, houbovtá) kost",
+      "options": [
+        "U člověka tvoří necelých 25% celkové kostní hmoty",
+        "Tvoří povrchovou vrstvu (kortikalis) kosti",
+        "Nachází se zvláště ve středních částech dlouhých kostí",
+        "Má trámčitou stavbu s množstvím dutin vyplněných kostní dření"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 40,
+      "topic": "muscles",
+      "q": "Při izometrické svalové kontrakci",
+      "options": [
+        "Zůstává stejná délka svalu",
+        "Se sval zkracuje",
+        "Nemění se napětí uvnitř svalu",
+        "Se sval prodlužuje"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 41,
+      "topic": "bones",
+      "q": "Fibrózní (vazivová) chrupavka",
+      "options": [
+        "Tvoří důležitou opěrnou část kosterního svalu",
+        "Pokrývá velmi namáhavé kloubní povrchy, např. art. mandibularis",
+        "Obsahuje velmi malé množství vody",
+        "Tvoří chrupavky v dýchacím systému"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 42,
+      "topic": "general",
+      "q": "Pohyb směrem nahoru, např. při zavření úst se nazývá?",
+      "options": [
+        "Abdukce",
+        "Elevace",
+        "Addukce",
+        "Deprese"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 43,
+      "topic": "muscles",
+      "q": "Při izotonické /excentrické/ svalové kontrakci",
+      "options": [
+        "Se sval prodlužuje",
+        "Mění se napětí uvnitř svalu",
+        "Se sval zkracuje",
+        "Zůstává stejná délka svalu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 44,
+      "topic": "general",
+      "q": "Levý se v latině označuje jako:",
+      "options": [
+        "Lateralis",
+        "Medialis",
+        "Sinister",
+        "Dexter"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 45,
+      "topic": "general",
+      "q": "Pravý se v latině označuje jako:",
+      "options": [
+        "Lateralis",
+        "Medialis",
+        "Sinister",
+        "Dexter"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 46,
+      "topic": "general",
+      "q": "Lýtko se v latině označuje jako",
+      "options": [
+        "Sura",
+        "Crus",
+        "Cubitus",
+        "Genu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 47,
+      "topic": "general",
+      "q": "Pohyb směrem dozadu, např. ramenem označujeme jako",
+      "options": [
+        "Addukce",
+        "Retrakce",
+        "Abdukce",
+        "Protrakce"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 48,
+      "topic": "general",
+      "q": "Třísla se v latině označují jako",
+      "options": [
+        "Genu",
+        "Inguen",
+        "Sura",
+        "Abdomen"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 49,
+      "topic": "general",
+      "q": "Hlava se v latině označuje jako",
+      "options": [
+        "Capot",
+        "Caput",
+        "Collum",
+        "Collumn"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 50,
+      "topic": "general",
+      "q": "Rovina dělící tělo na horní a dolní část je označována jako:",
+      "options": [
+        "plana sagittalia",
+        "planum frontale",
+        "planum transversale",
+        "planum longitudinale"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 51,
+      "topic": "general",
+      "q": "Směr k lebce se označuje jako:",
+      "options": [
+        "Distalis",
+        "Cranialis",
+        "Caudalis",
+        "Inferior"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 52,
+      "topic": "general",
+      "q": "NESPRÁVNÉ označení pro směr vepředu, vpředu je?",
+      "options": [
+        "Ventralis",
+        "Proximalis",
+        "Anterior"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 53,
+      "topic": "muscles",
+      "q": "Hlavní funkcí svalů nacházejících se na ventrální straně paže je flexe. Vyberte jednu z nabízených možností:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 54,
+      "topic": "digestive",
+      "q": "Glandula parotis (příušní slinná žláza) je uložena",
+      "options": [
+        "Před ušním boltcem",
+        "Pod obloukem dolní čelisti",
+        "Nad obloukem dolní čelisti",
+        "Za ušním boltcem"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 55,
+      "topic": "muscles",
+      "q": "Hlavní funkcí svalů nacházejících se na ventrální straně paže je extenze. Vyberte jednu z nabízených možností:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 56,
+      "topic": "respiratory",
+      "q": "Pleurální tekutina",
+      "options": [
+        "Umožňuje kluzkost obou pleurálních listů při dýchání",
+        "Všechny odpovědi jsou správné",
+        "Zaručuje podtlak a tím udržuje plíce rozpjaté",
+        "Objem v malém množství cca 15 ml"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 57,
+      "topic": "respiratory",
+      "q": "Pleurální tekutina",
+      "options": [
+        "Zaručuje přetlak a tím udržuje plíce rozpjaté",
+        "Snižuje tření a chrání plíce",
+        "Je tekutina s vysokým podílem bílkovin a lipidů, které umožňují vazké vlastnosti",
+        "V objemu cca 500 ml je vytvářena osmotickým tlakem z pleurálního kapilárního řečiště"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 58,
+      "topic": "respiratory",
+      "q": "Dolní dýchací cesty zahrnuje",
+      "options": [
+        "Hrtan, bronchy, bronchioly a respirační bronchioly",
+        "Hltan, hrtan, jícen, trachea",
+        "Trachea, bronchy, bronchioly, respirační bronchioly",
+        "Hrtan, jícen, bronchy a bronchioly"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 59,
+      "topic": "digestive",
+      "q": "Jícen přechází do",
+      "options": [
+        "Klenby žaludku",
+        "Těla žaludku",
+        "Pyloru žaludku",
+        "Kardie žaludku"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 60,
+      "topic": "digestive",
+      "q": "Jícen",
+      "options": [
+        "V hrudní části je chráněn vazivem a chrupavkou",
+        "Je tvořen v horní části příčně pruhovanou svalovinou, střední je smíšená a dolní je tvořena hladkou svalovinou",
+        "Je tvořen v horní části hladkou svalovinou a dolní část je tvořena příčně pruhovanou svalovinou",
+        "Je tvořen hladkou svalovinou"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 61,
+      "topic": "bones",
+      "q": "Počty vertebrae lumbales. Vyberte jednu z možností:",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 62,
+      "topic": "muscles",
+      "q": "Flexi v loketním kloubu provádí:",
+      "options": [
+        "m. biceps brachii, m. anconeus",
+        "m. biceps brachii, m. brachialis",
+        "m. triceps brachii, m. anconeus"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 63,
+      "topic": "circulatory",
+      "q": "Kostní krvetvorná dřeň",
+      "options": [
+        "je jedním z největších orgánů těla",
+        "má až 3x větší hmotnost než játra",
+        "tvoří se v ní z 50% červené a z 50% bílé krvinky"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 64,
+      "topic": "nervous",
+      "q": "Funkce limbického systému jsou:",
+      "options": [
+        "řízení srdeční činnosti, čichové funkce",
+        "regulace tělesné teploty, emoční reakce",
+        "tvorba pocitů, vytváření paměťových stop"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 65,
+      "topic": "nervous",
+      "q": "Součástí limbického systému NENÍ",
+      "options": [
+        "Epithalamus",
+        "Hypocampus",
+        "Gyrus cinguli",
+        "Amygdala"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 66,
+      "topic": "circulatory",
+      "q": "V době kdy probíhá diastola",
+      "options": [
+        "je krev vypuzována do tepen",
+        "je srdce ochablé a plní se krví",
+        "probíhá smrštění srdečních síní"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 67,
+      "topic": "circulatory",
+      "q": "Zmnožení erytrocytů nad fyziologickou mez nastává",
+      "options": [
+        "při vyšším atmosférickém tlaku",
+        "jako kompenzace při snížení počtu bílých krvinek",
+        "při dlouhodobém pobytu ve vyšších nadmořských výškách"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 68,
+      "topic": "circulatory",
+      "q": "Primární rytmické elektrické impulzy vedoucí ke smrštění myokardu vznikají",
+      "options": [
+        "Purkyňových vláken",
+        "Levém raménku (LTW)",
+        "Pravém raménku (PTW)",
+        "Sinoatriálním uzlíku (SA)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 69,
+      "topic": "digestive",
+      "q": "Lleocekální svěrač (Ileocekální svěrač)",
+      "options": [
+        "Všechny odpovědi jsou správné",
+        "Zavírá jej distenze caeka",
+        "Je normálně zavřený",
+        "Otevírá jej distenze konce ilea"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 70,
+      "topic": "digestive",
+      "q": "Nejsilnější vrstvou stěny trávicí trubice je",
+      "options": [
+        "Svalovina",
+        "Podslizniční vazivo",
+        "Sliznice",
+        "Peritoneum"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 71,
+      "topic": "bones",
+      "q": "Vazy (ligamenta) jsou tvořeny typem vaziva:",
+      "options": [
+        "Řidké kolagenní (fibulární) vazivo",
+        "Elastické vazivo",
+        "Tuhé kolagenní (fibriální) vazivo"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 72,
+      "topic": "muscles",
+      "q": "Označte správný úpon musculus biceps brachii.",
+      "options": [
+        "Tuberositas radii",
+        "Tuberositas ulnae",
+        "Tuberositas humeri"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 73,
+      "topic": "circulatory",
+      "q": "Povodí a. femoralis má následné větve",
+      "options": [
+        "a. tibialis anterior",
+        "a. poplitea",
+        "a. tibialis posterior",
+        "Žádná z odpovědí není správná"
+      ],
+      "correct": [
+        1
+      ],
+      "note": "V PDF je zvýrazněno B (a. poplitea); možnosti A a C jsou zeleným písmem s poznámkou „pokud myslí i další větve“."
+    },
+    {
+      "id": 74,
+      "topic": "circulatory",
+      "q": "Povodí a. subclavia má následné větve",
+      "options": [
+        "a. axilaris",
+        "a. brachialis",
+        "a. ulnaris",
+        "všechny odpovědi jsou správné"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 75,
+      "topic": "digestive",
+      "q": "Žaludek má tyto části",
+      "options": [
+        "Pylorus",
+        "Corpus",
+        "Všechny odpovědi jsou správné",
+        "Fundus"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 76,
+      "topic": "digestive",
+      "q": "Mezi části žaludku nepatří",
+      "options": [
+        "Suterus",
+        "Fundus",
+        "Corpus",
+        "Pylorus"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 77,
+      "topic": "general",
+      "q": "Paže se v latině označuje jako",
+      "options": [
+        "Brachium",
+        "Crus",
+        "Cubitus",
+        "Antebrachium"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 78,
+      "topic": "muscles",
+      "q": "Bránice",
+      "options": [
+        "Je inervována z n. phrenicus",
+        "Je inervována sympatikem (součást autonomního nervového systému)",
+        "Je inervována parasympatikem (součást autonomního nervového systému)",
+        "Má samostatný generátor rytmu umístěný v míšních segmentech C1-C3"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 79,
+      "topic": "respiratory",
+      "q": "Plíce",
+      "options": [
+        "Jsou nepárový orgán",
+        "Jsou párový orgán",
+        "Mají schopnost vlastní spontánní automacie bez vlivu CNS",
+        "Žádná z odpovědí není správná"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 80,
+      "topic": "respiratory",
+      "q": "Mezi útvary plic nepatří",
+      "options": [
+        "Plicní úpony (radikanlumu pulmonis)",
+        "Vrchol (apex pulmonis)",
+        "Bazi (basis pulmonis)"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 81,
+      "topic": "circulatory",
+      "q": "Levou komoru a aortu odděluje",
+      "options": [
+        "Kapsovitá chlopeň",
+        "Dvojcípá chlopeň",
+        "Poloměsíčitá chlopeň",
+        "Trojcípá chlopeň"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 82,
+      "topic": "respiratory",
+      "q": "Plicní tkáň je tvořena",
+      "options": [
+        "Průduškovým stromem",
+        "Všechny odpovědi jsou správné",
+        "Vmezeřeným vazivem",
+        "Cévami a nervy a mízními uzlinami"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 83,
+      "topic": "respiratory",
+      "q": "Při klidovém dýchání",
+      "options": [
+        "Všechny odpovědi jsou správné",
+        "Se uskutečňuje výdech pasivně",
+        "Je tlak v plicích při výdechu větší než atmosférický",
+        "Jsou hlavními expiračními svaly mm. intercostales interni"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 84,
+      "topic": "digestive",
+      "q": "Žluč se tvoří",
+      "options": [
+        "V buňkách pankreatu",
+        "V buňkách žlučníku",
+        "V buňkách žlučových cest",
+        "V jaterních buňkách"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 85,
+      "topic": "digestive",
+      "q": "Žlučové cesty",
+      "options": [
+        "Odvádějí žluč do duodena a žlučníku",
+        "Odvádějí žluč z jater přes pankreas do ilea",
+        "Odvádějí žluč do přes játra do duodena",
+        "Odvádějí žluč do jejuna"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 86,
+      "topic": "digestive",
+      "q": "Vesica biliaris (fellea) – Žlučník",
+      "options": [
+        "Představuje rezervoár pro skladování a koncentraci žluče vytvořené v játrech",
+        "Je orgánem pro tvorbu žluči",
+        "Má endokrinní aktivitu",
+        "Je vnitřním rezervoárem jater pro tvořenou žluč"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 87,
+      "topic": "digestive",
+      "q": "Vesica biliaris (fellea) – Žlučník",
+      "options": [
+        "Je asi 10 cm dlouhý slepý vak",
+        "Je vnitřním rezervoárem jater pro tvořenou žluč",
+        "Je orgánem pro tvorbu žluči",
+        "Je asi 1 cm dlouhý otevřený vak"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 88,
+      "topic": "circulatory",
+      "q": "Odtok žilní krve z horní končetiny se uskutečňuje pomocí",
+      "options": [
+        "Veria radialis",
+        "Všechny odpovědi jsou správné",
+        "Vena brachiales",
+        "Hlubokého systému horní končetiny"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 89,
+      "topic": "circulatory",
+      "q": "Odtok žilní krve z horní končetiny se uskutečňuje pomocí",
+      "options": [
+        "Povrchového systému horní končetiny",
+        "Vena cephalica",
+        "Všechny odpovědi jsou správé",
+        "v. basilica"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 90,
+      "topic": "digestive",
+      "q": "Prořezávání trvalého chrupu",
+      "options": [
+        "Začíná v šesti letech a nejčastěji končí kolem třicátého roku s počtem 28 zubů",
+        "Začíná v šesti letech a nejčastěji končí kolem třicátého roku s počtem 32 zubů",
+        "Začíná v šesti letech a končí se začátkem puberty okolo 13 roku věku",
+        "Začíná v šesti letech a je ukončeno s koncem puberty okolo 18 roku věku"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 91,
+      "topic": "muscles",
+      "q": "Jedním z hlavních pohybů musculus deltoideus je addukce. Vyberte jednu z nabízených možností:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 92,
+      "topic": "respiratory",
+      "q": "Funkce respiračního epitelu v dýchacích cestách je",
+      "options": [
+        "Ochlazováním vzduchu na tělesnou teplotu",
+        "Tvořit bariéru alveokapilárního rozhraní",
+        "Vytváření nesmáčivého povrchu uvnitř lumenu dýchacích cest",
+        "Přidáváním vodní páry"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 93,
+      "topic": "circulatory",
+      "q": "a. subclavia je zdrojem pro větve",
+      "options": [
+        "a. dorsalis pedis",
+        "a. poplitea",
+        "a. brachialis",
+        "a. basilaris"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 94,
+      "topic": "digestive",
+      "q": "První část tenkého střeva je",
+      "options": [
+        "Jejunum",
+        "Transversum",
+        "Ileum",
+        "Duodenum"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 95,
+      "topic": "digestive",
+      "q": "Ileocekální svěrač je normálně zavřený",
+      "options": [
+        "z důvodu zamezení pronikání bakterií",
+        "z důvodu volného prostupu bakterii kolonizující jednotlivé části střeva",
+        "z důvodu stažené části slepého střeva čekající na tráveninu z distálního ilea"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 96,
+      "topic": "circulatory",
+      "q": "Přítok krve k mozku je zajištěn pomocí",
+      "options": [
+        "Dvou párových větví a. basilaris",
+        "Párových větví aa. cephalice",
+        "Párovými větvemi aa. vertebrales",
+        "Párových větví Wilisova tepenného okruhu"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 97,
+      "topic": "muscles",
+      "q": "Označte správný úpon musculus brachialis.",
+      "options": [
+        "Tuberositas radi",
+        "Tuberositas ulnae",
+        "Tuberositas humeri"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 98,
+      "topic": "digestive",
+      "q": "V koncové části žaludku směrem k duodenu je",
+      "options": [
+        "Svěrač pyloru",
+        "Žádná z odpovědí není správná",
+        "Svěrač suteru"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 99,
+      "topic": "respiratory",
+      "q": "Konduktivní (rozvodná) část plic",
+      "options": [
+        "Je vymezena tracheou, bronchy a terminálními bronchy",
+        "Je tvořena hrtanem a tracheou",
+        "Je vymezena tracheou a bronchy do úrovně dělení 11 větve bronchů",
+        "Zahrnuje bronchioly a alveoly"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 100,
+      "topic": "digestive",
+      "q": "Svalovina žaludku",
+      "options": [
+        "Má vlastní generátor aktivity nezávislý na CNS",
+        "Je uložena ve třech vrstvách",
+        "Všechny odpovědi jsou správné",
+        "Svým napětím udržuje tvar žaludku"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 101,
+      "topic": "respiratory",
+      "q": "Trachea",
+      "options": [
+        "Končí dělením na pravý a levý bronchus",
+        "Všechny odpovědi jsou správné",
+        "Má délku 12-13 cm",
+        "Má krční a hrudní úsek"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 102,
+      "topic": "respiratory",
+      "q": "Trachea",
+      "options": [
+        "Vnitřní povrch je tvořen endotelem",
+        "Má stěnu tvořenou převážně vazivem a hladkým svalstvem",
+        "Podstatnou částí její struktury jsou prstence hyalinní chrupavky",
+        "Je elastická a při poškození může kolabovat"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 103,
+      "topic": "respiratory",
+      "q": "Trachea",
+      "options": [
+        "Má krční a břišní úsek",
+        "Navazuje na hltan",
+        "Je cca 25 cm dlouhá trubice",
+        "Končí dělením na pravý a levý bronchus"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 104,
+      "topic": "muscles",
+      "type": "open",
+      "q": "Na jaký útvar (konkrétně, nikoliv obecně na jakou kost) se upíná sval m. triceps brachii?",
+      "options": [],
+      "correct": [],
+      "answer": "olecranon"
+    },
+    {
+      "id": 105,
+      "topic": "circulatory",
+      "q": "Mezi žíly odvádějící krev z dolní končetiny nepatří",
+      "options": [
+        "Vena saphena magna",
+        "Vena femoralis",
+        "Vena saphena parva",
+        "Vena brachialis"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 106,
+      "topic": "circulatory",
+      "type": "multi",
+      "q": "Mezi žíly odvádějící krev z dolní končetiny nepatří",
+      "options": [
+        "Vena saphena parva",
+        "Vena brachialis",
+        "Vena media cubiti",
+        "Vena cephalica"
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "note": "V PDF jsou zeleně vyznačeny možnosti B, C i D."
+    },
+    {
+      "id": 107,
+      "topic": "circulatory",
+      "q": "Mezi žíly odvádějící krev z dolní končetiny patří",
+      "options": [
+        "Vena saphena parva",
+        "Vena brachialis",
+        "Vena media cubiti",
+        "Vena cephalica"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 108,
+      "topic": "circulatory",
+      "q": "Mezi žíly povrchového systému horní končetiny nepatří",
+      "options": [
+        "Vena basilica",
+        "Vena cephalica",
+        "Vena media cubiti",
+        "Vena brachialis"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 109,
+      "topic": "circulatory",
+      "type": "multi",
+      "q": "Arteria mesentérica inferior zásobuje krví",
+      "options": [
+        "Sestupný tračník",
+        "Sigmoideum",
+        "Všechny odpovědi jsou správné",
+        "Vzestupný tračník"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "note": "V PDF jsou zeleně vyznačeny možnosti A i B."
+    },
+    {
+      "id": 110,
+      "topic": "circulatory",
+      "q": "Vena portae",
+      "options": [
+        "Odvádí krev od jater směrem k pravé části srdce",
+        "Je hlavním kmenem žilní krve v dutině hrudní",
+        "Sbírá krev z párových orgánů břišní dutiny",
+        "Vzniká za slinivkou spojením v. mesenterica sup. a v. splenica"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 111,
+      "topic": "digestive",
+      "q": "Vývodné cesty slinivky ústí",
+      "options": [
+        "Střední části duodena na Vaterske papile"
+      ],
+      "correct": [
+        0
+      ],
+      "note": "V PDF je uvedena pouze jedna možnost (a)."
+    },
+    {
+      "id": 112,
+      "topic": "circulatory",
+      "q": "Žilní splavy mozku jsou",
+      "options": [
+        "Žádná z odpovědí není správná",
+        "Typickými žilami",
+        "Obsahují velký počet chlopní",
+        "Mohou kolabovat při poškození"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 113,
+      "topic": "circulatory",
+      "q": "Žilní splavy mozku",
+      "options": [
+        "Nejsou typickými žilami",
+        "Všechny odpovědi jsou správné",
+        "Nemají chlopně",
+        "Nejsou schopny kolabovat při poškození"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 114,
+      "topic": "respiratory",
+      "q": "Jako útvary plic rozlišujeme",
+      "options": [
+        "Plicní hilus (hilum pulmonis)",
+        "Bazi (basis pulmonis)",
+        "Vrchol (apex pulmonis)",
+        "Všechny odpovědi jsou správné"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 115,
+      "topic": "respiratory",
+      "q": "Největší paranazální dutinou je",
+      "options": [
+        "Vedlejší nosní dutina",
+        "Nosní dutina",
+        "Dutina v horní čelisti",
+        "Dutina v klínové kosti"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 116,
+      "topic": "digestive",
+      "q": "Na dvanáctníkové papile ústí",
+      "options": [
+        "Pouze vývod slinivky břišní",
+        "Pouze žlučovod",
+        "Pouze vývod slinivky",
+        "Společný vývod žlučových cest a slinivky"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 117,
+      "topic": "digestive",
+      "q": "Vyberte správnou odpověď",
+      "options": [
+        "Kyčelník (ileum) navazuje na lačník (jejunum) a bez zřetelné hranice pokračuje jako dvanáctník (duodenum)",
+        "Dvanáctník (duodenum) navazuje na lačník (jejunum) a bez zřetelné hranice pokračuje jako kyčelník (ileum)",
+        "Kyčelník (ileum) navazuje na dvanáctník (duodenum) a bez zřetelné hranice pokračuje jako lačník (jejunum)",
+        "Lačník (jejunum) navazuje na dvanáctník (duodenum) a bez zřetelné hranice pokračuje jako kyčelník (ileum)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 118,
+      "topic": "respiratory",
+      "q": "Stěna plicních alveolů je tvořena",
+      "options": [
+        "Pneumocyty I typu",
+        "Pneumocyty II. typu",
+        "Všechny odpovědi jsou správné",
+        "Alveolárními makrofágy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 119,
+      "topic": "respiratory",
+      "q": "Stěna plicních alveolů je tvořena",
+      "options": [
+        "Endotelem",
+        "Řidkým vazivem",
+        "Pneumocyty I typu",
+        "Respiračním epitelem"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 120,
+      "topic": "circulatory",
+      "q": "Dráždění parasympatických nervových vláken",
+      "options": [
+        "Rozšiřuje věnčité tepny",
+        "Vyvolává zrychlení srdeční frekvence",
+        "Vyvolává zpomalení srdeční frekvence",
+        "Neovlivní srdeční frekvenci"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 121,
+      "topic": "bones",
+      "q": "Mezibuněčná hmota obsahuje",
+      "options": [
+        "Amfifilní složku",
+        "Žádná odpověď není správná",
+        "Dezmiformní složku",
+        "Amorfní složku"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 122,
+      "topic": "circulatory",
+      "q": "Carotis externa",
+      "options": [
+        "Je větví brachiálního plexu",
+        "Běží dorzolaterálně na krku bez větvení",
+        "Běží ventromediálně na krku kde vydává větve pro obličej a krk"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 123,
+      "topic": "respiratory",
+      "q": "Pravá plíce má",
+      "options": [
+        "dva laloky",
+        "tři segmenty",
+        "dva segmenty",
+        "tři laloky"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 124,
+      "topic": "respiratory",
+      "q": "Pleura",
+      "options": [
+        "Je hladká blána vystýlající hrudní dutinu",
+        "Je hladká blána vystýlající perikardiální prostor srdce",
+        "Je blána okružující orgány malé pánve",
+        "Je blána okružující orgány břicha"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 125,
+      "topic": "circulatory",
+      "q": "Ve velkém a malém oběhu",
+      "options": [
+        "Jsou zapojeny je tepny a žíly",
+        "Je distribuce objemu krve v poměru 1:2",
+        "Jsou spoje žil, které je funkčně propojují",
+        "Jsou zapojeny všechny typy cév"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 126,
+      "topic": "circulatory",
+      "q": "Vnitřní vrstva cév se jmenuje",
+      "options": [
+        "Tunica intima",
+        "Tunica adventicia",
+        "Tunica mezodermia",
+        "Tunica media"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 127,
+      "topic": "circulatory",
+      "q": "Malý a velký oběh je",
+      "options": [
+        "Zapojen pararelně",
+        "Žádná z odpovědí není správná",
+        "Zapojen sériově",
+        "Od sebe oddělený"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 128,
+      "topic": "circulatory",
+      "q": "Mezi pravou síní a pravou komorou je",
+      "options": [
+        "Kapsovitá chlopeň",
+        "Trojcípá chlopeň",
+        "Poloměsíčitá chlopeň",
+        "Dvojcípá chlopeň"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 129,
+      "topic": "respiratory",
+      "q": "Hltan se uplatňuje",
+      "options": [
+        "Při polykání",
+        "Dýchání",
+        "Dýchání a mluvení",
+        "Při polykání, dýchání a mluvení"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 130,
+      "topic": "digestive",
+      "q": "Úplný trvalý chrup tvoří",
+      "options": [
+        "28 zubů",
+        "32 zubů",
+        "30 zubů",
+        "36 zubů"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 131,
+      "topic": "digestive",
+      "q": "Úplný dětský chrup tvoří",
+      "options": [
+        "26 zubů",
+        "20 zubů",
+        "22 zubů",
+        "24 zubů"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 132,
+      "topic": "circulatory",
+      "q": "Krev v srdce je směřována",
+      "options": [
+        "Z levé komory do levé síně a pak pravou komorou do pravé síně",
+        "Z pravé síně do pravé komory a pak levou síní do levé komory",
+        "Z pravé komory do pravé síně a pak levou komorou do levé síně",
+        "Z levé síně do levé komory a pak pravou síní do pravé komory"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 133,
+      "topic": "digestive",
+      "q": "Svaly ovládající konečník jsou",
+      "options": [
+        "mm. sphincter sigmoideii internus at externus, m. puborectalis",
+        "mm. sphincter ani internus at externus, m. puborectalis",
+        "m. sphincter rectus, m. puborectalis",
+        "m. sphincter sigmoideus, m. sphincter rectalis, m. puborectalis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 134,
+      "topic": "muscles",
+      "q": "Který ze svalů patří do dorsální skupiny svalů horní končetiny?",
+      "options": [
+        "Musculus biceps brachii",
+        "Musculus triceps brachii",
+        "Musculus coracobrachialis",
+        "Musculus brachialis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 135,
+      "topic": "respiratory",
+      "q": "Inspirace (nádechu) se neúčastní",
+      "options": [
+        "mm. Scaleni",
+        "diaphragma",
+        "mm. intercostales interni",
+        "m. latissimus dorsi"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 136,
+      "topic": "muscles",
+      "q": "Jaká je hlavní funkce mediální skupiny svalů stehna?",
+      "options": [
+        "Abdukce stehna",
+        "Addukce stehna"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 137,
+      "topic": "muscles",
+      "q": "Dorsální skupina svalů bérce dělá zejména pohyb.",
+      "options": [
+        "Extenze nohy a prstů",
+        "Everze nohy",
+        "Flexe nohy a prstů",
+        "Inverze nohy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 138,
+      "topic": "muscles",
+      "q": "Laterální skupina svalů bérce dělá zejména pohyb.",
+      "options": [
+        "Everze nohy",
+        "Flexe nohy a prstů",
+        "Extenze nohy a prstů",
+        "Inverze nohy"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 139,
+      "topic": "muscles",
+      "q": "Dorsální skupina svalů pletence dolní končetiny dělá zejména pohyb.",
+      "options": [
+        "Extenze stehna",
+        "Flexe stehna",
+        "Abdukce stehna",
+        "Addukce stehna"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 140,
+      "topic": "muscles",
+      "q": "Funkcí musculus sartorius je:",
+      "options": [
+        "Flexe a rotace stehna i bérce",
+        "Extenze a rotace stehna i bérce",
+        "Extenze a rotace stehna",
+        "flexe a rotace stehna"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 141,
+      "topic": "muscles",
+      "q": "Ventrální skupina svalů bérce dělá zejména pohyb.",
+      "options": [
+        "Extenze nohy a prstů",
+        "Everze nohy",
+        "Flexe nohy a prstů",
+        "Inverze nohy"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 142,
+      "topic": "muscles",
+      "q": "Dorsální skupina svalů bérce dělá zejména pohyb.",
+      "options": [
+        "Extenze nohy a prstů",
+        "Everze nohy",
+        "Flexe nohy a prstů",
+        "Inverze nohy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 143,
+      "topic": "bones",
+      "type": "open",
+      "q": "S jakou kostí je kost pánevní vzadu spojena? Napiš přesný latinský název.",
+      "options": [],
+      "correct": [],
+      "answer": "os sacrum"
+    },
+    {
+      "id": 144,
+      "topic": "bones",
+      "q": "Condyli jsou kosti u kosti holenní uloženy (na rozdíl od kosti stehenní):",
+      "options": [
+        "Proximálně",
+        "Distálně"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 145,
+      "topic": "bones",
+      "q": "Condyli jsou kosti u kosti stehenní uloženy (na rozdíl od kosti holenní):",
+      "options": [
+        "Proximálně",
+        "Distálně"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 146,
+      "topic": "muscles",
+      "type": "open",
+      "q": "Čím je kryta skupina svalů ve středu chodidla? Uveďte přesný latinský název.",
+      "options": [],
+      "correct": [],
+      "answer": "aponeurosis plantaris"
+    },
+    {
+      "id": 147,
+      "topic": "muscles",
+      "q": "Označte pohyb/pohyby, který je/které jsou společný/společné pro plantární skupinu svalů nohy. Nápověda: rozdělení na svaly palce, malíku a svaly středního prostoru, uvědomte si názvy svalů z těchto skupin",
+      "options": [
+        "Extenze prstů včetně palce a malíku",
+        "Flexe prstů včetně palce a malíku",
+        "Abdukce prstů včetně palce a malíku",
+        "Pronace bérce"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 148,
+      "topic": "muscles",
+      "q": "Z jaké společné struktury začínají svaly dorzální skupiny svalů předloktí?",
+      "options": [
+        "Condylus lateralis humeri",
+        "Epicondylus medialis humeri",
+        "Condylus medialis humeri",
+        "Epicondylus lateralis humeri"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 149,
+      "topic": "bones",
+      "type": "open",
+      "q": "Na jaký útvar se upíná Achilova šlacha? Uveďte přesný 2 – slovný latinský název.",
+      "options": [],
+      "correct": [],
+      "answer": "tuber calcanei"
+    },
+    {
+      "id": 150,
+      "topic": "muscles",
+      "q": "Z jaké společné struktury začínají ventrální svaly předloktí?",
+      "options": [
+        "Condylus lateralis humeri",
+        "Epicondylus medialis humeri",
+        "Condylus medialis humeri",
+        "Epicondylus lateralis humeri"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 151,
+      "topic": "muscles",
+      "q": "Hlavní funkcí svalů nacházejících se na ventrální straně paže je flexe. Vyberte jednu z nabízených možností:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 152,
+      "topic": "bones",
+      "type": "open",
+      "q": "Na jakou kost se upínají svaly rotátorové manžety ramenního kloubu? Uveďte přesný latinský název",
+      "options": [],
+      "correct": [],
+      "answer": "humerus"
+    },
+    {
+      "id": 153,
+      "topic": "muscles",
+      "q": "Musculus deltoideus dělá zejména pohyb:",
+      "options": [
+        "Flexe v lokti",
+        "Abdukce v rameni",
+        "Addukce v rameni"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 154,
+      "topic": "muscles",
+      "q": "Ventrální skupina svalů pletence dolní končetiny dělá zejména pohyb.",
+      "options": [
+        "Addukce stehna",
+        "Abdukce stehna",
+        "Extenze stehna",
+        "Flexe stehna"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 155,
+      "topic": "muscles",
+      "q": "Musculus trapezius se NEPODÍLÍ na pohybu:",
+      "options": [
+        "Vnější rotace paže",
+        "Vnitřní rotace paže",
+        "Addukce paže"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 156,
+      "topic": "muscles",
+      "q": "Jaká je společná funkce svalů musculus gluteus maximus, medius, minimus a dalších svalů ze skupiny svalů pletence dolní končetiny.",
+      "options": [
+        "Flexe",
+        "Extenze"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 157,
+      "topic": "muscles",
+      "type": "open",
+      "q": "Napište přesný latinský název přímé hlavy svalu musculus quadriceps femoris.",
+      "options": [],
+      "correct": [],
+      "answer": "musculus rectus femoris"
+    },
+    {
+      "id": 158,
+      "topic": "bones",
+      "type": "open",
+      "q": "Napište přesný název kosti pánevní:",
+      "options": [],
+      "correct": [],
+      "answer": "os coxae"
+    },
+    {
+      "id": 159,
+      "topic": "muscles",
+      "q": "Ventrální skupina svalů předloktí dělá zejména pohyb/pohyby:",
+      "options": [
+        "Extenze zápěstí a prstů",
+        "Pronace předloktí",
+        "Supinace předloktí",
+        "Flexe zápěstí a prstů"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 160,
+      "topic": "muscles",
+      "q": "Jedním z hlavních pohybů musculus deltoideus je abdukce. Vyberte jednu z nabízených možností:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 161,
+      "topic": "muscles",
+      "q": "Hřbetní skupina svalů nohy dělá zejména pohyb. Nápověda: uvědomte si názvy jednotlivých svalů",
+      "options": [
+        "Abdukce prstů včetně palce",
+        "Addukce prstů včetně palce",
+        "Flexe prstů včetně palce",
+        "Extenze prstů včetně palce"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 162,
+      "topic": "muscles",
+      "q": "Na jaký útvar se upíná musculus iliopsoas?",
+      "options": [
+        "Patella",
+        "Trochater minor femoris",
+        "Trochater major femoris"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 163,
+      "topic": "muscles",
+      "type": "open",
+      "q": "Napište přesný název svalů, jež vyplňují meziprstní prostory a nacházejí se na hřbetní straně. Funkcí těchto svalů je např. roztahování svalů.",
+      "options": [],
+      "correct": [],
+      "answer": "musculi interossei dorsales"
+    },
+    {
+      "id": 164,
+      "topic": "bones",
+      "type": "open",
+      "q": "Napište přesný latinský název velkého otvoru, který se nachází v dolní části pánevní kosti:",
+      "options": [],
+      "correct": [],
+      "answer": "foramen obturatum"
+    },
+    {
+      "id": 165,
+      "topic": "muscles",
+      "type": "multi",
+      "q": "Který/které ze svalů NEPATŘÍ do dorsální skupiny svalů horní končetiny?",
+      "options": [
+        "Musculus brachialis",
+        "Musculus biceps brachii",
+        "Musculus triceps brachii",
+        "Musculus coracobrachialis"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": 166,
+      "topic": "nervous",
+      "q": "N. Radialis",
+      "options": [
+        "Inervuje svaly přední skupiny svalů paže a kůže vnější strany předloktí",
+        "Žádné z tvrzení není správné",
+        "Bývá často poškozen při zlomeninách humeru",
+        "Inervuje m. deltoideus a kůži ramene"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 167,
+      "topic": "nervous",
+      "q": "Míšní nervy nikdy neobsahují vlákna",
+      "options": [
+        "Sympatická",
+        "Motoricka",
+        "Mikroklige (co to sakra je :-D )",
+        "Parasympaticka"
+      ],
+      "correct": [
+        2
+      ],
+      "note": "V PDF je oranžově označena možnost C (Mikroklige) jako neexistující/nesmyslný termín v zadání."
+    },
+    {
+      "id": 168,
+      "topic": "digestive",
+      "q": "Přímo ve svalovině trávicí trubice je uložena",
+      "options": [
+        "žádná z odpovědi není správná",
+        "autonomni nervová (auerbachova pleteň)",
+        "soustava převodního systému tvořeného modifikovanými buňkami hladké svaloviny",
+        "soustava převodního systému tvořeného modifikovanymi enterocyty"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 169,
+      "topic": "nervous",
+      "q": "Svalová vřeténka",
+      "options": [
+        "Patří mezi proprioreceptivní receptory",
+        "Se nachází ve hladkém svalstvu",
+        "Skládají z extrafuzálních svalových vláken",
+        "Přinášejí informaci o polohocitu"
+      ],
+      "correct": [
+        2
+      ],
+      "note": "V PDF je žlutě zvýrazněna možnost C (anatomicky jsou vřeténka proprioreceptory z intrafuzálních vláken)."
+    },
+    {
+      "id": 170,
+      "topic": "nervous",
+      "q": "Wernickeovo senzorické centrum",
+      "options": [
+        "Umožňuje zpracování zkrakové informace",
+        "Podílí se na tvorbě slov",
+        "Je propojeno s Brocovým motorickým centrem",
+        "Je propojeno s mozečkem pro koordinaci svalů spojených s řečí"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 171,
+      "topic": "nervous",
+      "q": "Brocovo motorické centrum řeči",
+      "options": [
+        "Je propojeno s Wernickeovým senzorickým centrem",
+        "Žádné z tvrzení není pravda",
+        "Hraje klíčovou úlohu v propojení zrakové informace a mluveného slova",
+        "Zajišťuje koordinaci a syntézu mluveného slova"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 172,
+      "topic": "nervous",
+      "q": "Vestibulocerebellum – vestibulární mozeček",
+      "options": [
+        "Podílí se na udržování a řízení stoje (opěrná motorika)",
+        "Podílí se na udržování rovnováhy společně s rovnovážným ústrojím",
+        "Podílí se na koordinaci hladkého svalstva trupu",
+        "Podílí se na kontrole volní motoriky a koordinace jemných pohybů společně s koncovým mozkem"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 173,
+      "topic": "nervous",
+      "q": "Jacobsenovo ústrojí",
+      "options": [
+        "Umožňuje člověku analyzovat feromony",
+        "Je zakrnělé ústrojí na ventrální části nosní přepážky",
+        "Je zakrnělé ústrojí na zadní části nosohltanu",
+        "Je skrze Regio olfactoria spojeno s čichovým nervem"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 174,
+      "topic": "nervous",
+      "q": "Centrální chemoreceptory",
+      "options": [
+        "Reagují na hormony periferních tkáni",
+        "Všechna tvrzení platí",
+        "Vyhodnocují hladinu glukózy",
+        "Se podílejí na regulaci hladu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 175,
+      "topic": "nervous",
+      "q": "Eustachova trubice spojuje dutiny",
+      "options": [
+        "Středouší a zvukovodu",
+        "Středního a vnitřního ucha",
+        "Středouší a hrtanu",
+        "Středouší a nosohltanu"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 176,
+      "topic": "nervous",
+      "q": "Eustachova trubice",
+      "options": [
+        "Ústí do vnějšího ucha",
+        "Ústí do vnitřního ucha",
+        "Ústí do septa vnitřního ucha",
+        "Ústí do středního ucha"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 177,
+      "topic": "nervous",
+      "q": "Zadní míšní kořen",
+      "options": [
+        "Obsahuje pouze dostředivá senzitivní vlákna",
+        "Obsahuje dostředivá senzitivní i motorická vlákna",
+        "Obsahuje pouze odstředivá senzitivní vlákna",
+        "Obsahuje pouze dostředivá motorická vlákna"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 178,
+      "topic": "nervous",
+      "q": "Ramus posterior – zadní větev",
+      "options": [
+        "Mají na rozdíl od přední větve jen senzorickou složku",
+        "Senzitivně inervují kůži v oblasti šíje, zad a hýždí",
+        "Jsou dlouhé a tlusté větve míšního nervu",
+        "Nedělí se podle původního uspořádání do segmentů"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 179,
+      "topic": "nervous",
+      "q": "Ramus posterior – zadní větev",
+      "options": [
+        "Mají na rozdíl od přední větve jen motorickou složku",
+        "Jsou krátké a tenké větve míšního nervu",
+        "Motoricky inervují povrchové zádové svaly první a druhé vrstvy",
+        "Nedělí se podle původního uspořádání do segmentů"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 180,
+      "topic": "nervous",
+      "q": "Nervus X. - vagus",
+      "options": [
+        "Jako jediný hlavový nerv vystupuje z míšních krčních segmentů",
+        "Jako jediný hlavový nerv prochází krkem a hrudníkem až do břišní dutiny",
+        "Žádné z tvrzení není pravda",
+        "Jako jediný hlavový nerv prochází krkem až do hrudníku"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 181,
+      "topic": "nervous",
+      "q": "Nervus X. - vagus",
+      "options": [
+        "Inervuje svaly krku účastnící se polykání",
+        "Inervuje orgány krku a hrudníku",
+        "Inervuje struktury obličeje a krku",
+        "Inervuje orgány krku, hrudníku a břicha"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 182,
+      "topic": "nervous",
+      "q": "Nervus X. - vagus",
+      "options": [
+        "Obsahuje motorická vlákna",
+        "Obsahuje motorická, senzitivní a senzorická vlákna",
+        "Všechna tvrzení platí",
+        "Obsahuje motorická a senzitivní vlákna"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 183,
+      "topic": "nervous",
+      "q": "Kopinaté tělísko",
+      "options": [
+        "Žádné tvrzení není pravda",
+        "Reaguje na vibrace a tah",
+        "Je vázáno na pochvu kožního chlupu",
+        "Je součástí interorceptorů trávícího traktu"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 184,
+      "topic": "nervous",
+      "q": "Vater – Pacciniho tělísko",
+      "options": [
+        "je stimulováno ohnutím chlupu kůže",
+        "reaguje na vibrace a to zejména s vyššími frekvencemi",
+        "zejména citlivé na tah",
+        "patří mezi nociceptory"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 185,
+      "topic": "nervous",
+      "q": "Paleocortex",
+      "options": [
+        "všechna tvrzení platí",
+        "tvoří čichový mozek",
+        "je fylogenetický nejstarší část mozkové kůry",
+        "má 3 vrstvy neuronů"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 186,
+      "topic": "nervous",
+      "q": "Area postrema",
+      "options": [
+        "podílí se na systému regulace žízně",
+        "reaguje na látky v krvi",
+        "inervace je zprostředkovaná přes N. vagus",
+        "se podílí na regulaci hladu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 187,
+      "topic": "nervous",
+      "q": "Součástí mozkové kmene NENÍ",
+      "options": [
+        "medulla oblongata (prodloužena mícha)",
+        "pont (most)",
+        "mesencephalon (střední mozek)",
+        "diencephalon (mezimozek)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 188,
+      "topic": "nervous",
+      "q": "V retikulární formaci středního mozku",
+      "options": [
+        "jsou uložena jádra centra sytosti a hladu",
+        "se zpracovává pomalá bolest (asi toto)",
+        "jsou chemoreceptory pro pH krve",
+        "jsou uložena centra pro řízení dýchání (ty jsou uloženy v medulla oblongata)"
+      ],
+      "correct": [
+        3
+      ],
+      "note": "V PDF je zeleně zvýrazněno D s červenou opravou „(ty jsou uloženy v medulla oblongata)“; možnost B má zelené písmo „(asi toto)“."
+    },
+    {
+      "id": 189,
+      "topic": "nervous",
+      "q": "Prodloužena mícha",
+      "options": [
+        "spodina prodloužené míchy tvoří stěnu 1 mozkové komory",
+        "je jedinou částí mozkového kmene kde se nenachází retikulární formace",
+        "v retikulární formaci obsahuje centra vitálních kardiorespiračních funkcí",
+        "je centrem motorických jader extrapyramidového systému"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 190,
+      "topic": "nervous",
+      "q": "Prodloužená mícha",
+      "options": [
+        "šedá hmota jádra ARAS – aktivační retikulární ascendentní systém",
+        "je centrum pro vnímání bolesti",
+        "šedá hmota obsahuje jádra hlavových nervů V., IX.-XII.",
+        "je centrem motorických jader extrapyramidového systému"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 191,
+      "topic": "circulatory",
+      "q": "Glomum caroticum",
+      "options": [
+        "odpovědí na podráždění je reflexní snížení srdeční frekvence na základě podráždění kardioexcitačního centra retikulární formace mozkového kmene",
+        "odpovědí na podráždění je reflexní zvýšená dechová frekvence a objem na základě podráždění dýchacích center retikulární formace mozkového kmene",
+        "odpovědí na podráždění je reflexní snížená dechová frekvence a objem na základě podráždění dýchacích center retikulární formace mozkového kmene",
+        "odpovědí na podráždění je reflexní zvýšení srdeční frekvence na základě podráždění kardioexcitačního centra retikulární formace mozkového kmene"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 192,
+      "topic": "nervous",
+      "q": "Receptory pro vnímání polohy hlavy jsou uloženy",
+      "options": [
+        "V blanitém hlemýždi (cochlea)",
+        "V blanitých váčcích (utriculus a sacculus)",
+        "V polokruhovitých kanálcích",
+        "V Cortiho orgánu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 193,
+      "topic": "nervous",
+      "q": "Headova zóna",
+      "options": [
+        "je oblast svalů motoricky inervovaná z jednoho předního kořene míšního segmnetu",
+        "jsou projekcí bolesti svalů v odpovídajícím míšním segmentu v synergii s příslušným senzitivním vláknem povrchu kůže",
+        "žádné z tvrzení není pravdivé",
+        "je kožní oblast inervovaná z jednoho zadního kořene míšního segmentu"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 194,
+      "topic": "nervous",
+      "q": "Mezi útvary čichového ústrojí NEPATŘÍ",
+      "options": [
+        "Glandulae olfactoriae Bowmani",
+        "Area ophtalmica",
+        "Regio olfactoria",
+        "Bazální buňky"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 195,
+      "topic": "nervous",
+      "q": "Merkelův disk",
+      "options": [
+        "Je nocíceptorem",
+        "Reaguje na vibrace",
+        "Je citlivý na teplo a chlad",
+        "Má nejvyšší výskt na bříšcích prstů a dlaní"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 196,
+      "topic": "nervous",
+      "q": "N. ischiadicus",
+      "options": [
+        "Všechna tvrzení platí",
+        "V zákolenní jámě na dvě hlavní větve: společný lýtkový nerv (n. fibularis communis) a holenní nerv (n. tibialis)",
+        "Vystupuje z pánve skrz podhruškový otvor a sestupující mezi svaly zadní skupiny stehna",
+        "Je smíšený nerv svalů distální části dolní končetiny"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 197,
+      "topic": "nervous",
+      "q": "N. axilaris",
+      "options": [
+        "Inervuje m. deltoideus a kůži ramene",
+        "Inervuje natahovače ruky a prstů",
+        "Inervuje natahovače předloktí a kůži zadní strany paže",
+        "Bývá často poškozen při zlomeninách pažní kosti"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 198,
+      "topic": "nervous",
+      "q": "N. ischiadicus",
+      "options": [
+        "Je motorický nerv svalů distální části dolní končetiny",
+        "V zákolenní jámě na dvě hlavní větve: společný lýtkový nerv (n. fibularis communis) a holenní nerv (n. tibialis)",
+        "Svými větvemi senzorické části inervuje kůži zadní strany stehna a lýtka a vnitřního kotníku."
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 199,
+      "topic": "nervous",
+      "q": "N. medianus",
+      "options": [
+        "Inervuje natahovače ruky a prstů",
+        "Bývá často poškozen při zlomeninách humeru",
+        "Inervuje m. deltoideus a kůži ramene",
+        "Probíhá do dlaně skrz zápěstní kanál (canalis carpi, kapilární tunel)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 200,
+      "topic": "nervous",
+      "q": "N. medianus",
+      "options": [
+        "Inervuje svaly přední skupiny předloktí",
+        "Inervuje natahovače ruky a prstů",
+        "Inervuje m. deltoideus a kůži ramene",
+        "Je povrchně hmatný v sulcus nervi mediani humeri"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 201,
+      "topic": "nervous",
+      "q": "N. medianus",
+      "options": [
+        "je povrchově hmatný v sulcus nervi mediani humeri",
+        "inervuje m. deltoideus a kůži ramene",
+        "inervuje přední skupinu svalů paže (m. biceps brachii)",
+        "větší část svalů palce, kůži vnější poloviny dlaně"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 202,
+      "topic": "nervous",
+      "q": "Axony vedou vzruchy",
+      "options": [
+        "dostředivě",
+        "aferentně",
+        "odstředivě",
+        "senzoricky"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 203,
+      "topic": "nervous",
+      "q": "Vodivost výběžku axonů",
+      "options": [
+        "roste se čtvercem vzdálenosti od vlastního těla neuronu",
+        "je nezávislá na síle myelinových pochev a síle axonu",
+        "je závislé na síle myelinových pochev a síle axonu",
+        "čím je axon a myelinová pochva slabší, tím rychleji vede vzruchy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 204,
+      "topic": "nervous",
+      "q": "Čípky jsou receptory",
+      "options": [
+        "barevného vidění",
+        "spektroskopického vidění",
+        "černobílého vidění",
+        "stroboskopického vidění"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 205,
+      "topic": "nervous",
+      "q": "Místo nejostřejšího vidění",
+      "options": [
+        "se nachází temporálně od slepé skvrny",
+        "je výstupem zrakového nervu",
+        "je centrálním místem vstupu cév",
+        "obsahuje nejvyšší kumulaci tyčinek"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 206,
+      "topic": "nervous",
+      "q": "Střední mozek se skládá z",
+      "options": [
+        "žádné z tvrzení není pravda",
+        "tecta, tegmenta a pedunculi cerebri",
+        "tecta a tegmenta",
+        "tegmenta a pedunculi cerebri"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 207,
+      "topic": "nervous",
+      "q": "Mediální (magnocelulární) systém retikulární formace",
+      "options": [
+        "je propojen s limbickým systémem zvláště s hypotalamem",
+        "obsahuje pneumotaktické centrum regulující ukončení nádechu",
+        "zabezpečuje reflexy hlavových nervů",
+        "je uložený v prodloužené míše a mostu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 208,
+      "topic": "nervous",
+      "q": "Astrocyty",
+      "options": [
+        "jsou podpůrnými buňkami v periferním nervovém systému",
+        "svými výběžky tvoří hematoephaliskou bariéru mozku",
+        "svými výběžky prostupují hematoencephaliskou bariérou a otevírají jí pro velké molekuly krve",
+        "jsou malé buňky podpůrující těla neuronů v míše"
+      ],
+      "correct": [
+        0
+      ],
+      "note": "V PDF je zvýrazněna možnost A (pozor: anatomicky astrocyty tvoří hematoencefalickou bariéru v CNS)."
+    },
+    {
+      "id": 209,
+      "topic": "circulatory",
+      "q": "Baroreceptory",
+      "options": [
+        "sledují hladiny iontů v krvi",
+        "sledují hladiny hormonů v krvi",
+        "sledují tlak v cévách",
+        "sledují chemické složení krve"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 210,
+      "topic": "nervous",
+      "q": "Interoreceptory",
+      "options": [
+        "přijímají podněty z receptorů smyslových orgánů",
+        "jsou součástí nervového systému umístěných v orgánech mimo tělní dutiny",
+        "přijímají podnět z tkání a orgánů těla",
+        "mají svou převážnou část jader centralizovaných v Rexedových zónách míchy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 211,
+      "topic": "nervous",
+      "q": "Převod zvuku z bubínku na pákový kostní mechanismus",
+      "options": [
+        "Je pomocí incudu (kovadlinka)",
+        "Je pomocí malleu (kladívko)",
+        "Je pomocí trully (lopatka)",
+        "Je pomocí stapedu (třmínek)"
+      ],
+      "correct": [
+        1
+      ],
+      "note": "K bubínku přiléhá rukojeť kladívka (manubrium mallei), která přenáší kmitání na kovadlinku (incus) a třmínek (stapes). V původním PDF byla chybně označena možnost D."
+    },
+    {
+      "id": 212,
+      "topic": "nervous",
+      "q": "Myotom – area radicularis motoria",
+      "options": [
+        "je oblast svalů motoricky inervována z jednoho předního kořene míšního segmentu",
+        "myotomy z protilehlé části těla se mohou navzájem překrývat na úrovni stejného míšního segmentu",
+        "je senzorickou projekcí svalů pod příušní plochou kůže",
+        "je kožní oblast inervovaná z jednoho zadního kořene míšního segmentu"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 213,
+      "topic": "nervous",
+      "q": "Nervus vestibularis",
+      "options": [
+        "dendrity přijímají informace ze sluchového labyrintu středního ucha",
+        "dendrity přijímají informace z vnitřního ucha",
+        "dendrity přijímají informace z Cortího orgánu",
+        "dendrity přijímají informace z Cochleárního aparátu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 214,
+      "topic": "nervous",
+      "q": "Nervus vestibularis",
+      "options": [
+        "označuje se také jako XII. rovnovážný hlavový nerv",
+        "označuje se také jako IX. hlavový nerv",
+        "spolu s faciálním nervem tvoří VII. hlavový nerv",
+        "spolu s cochleárním nervem tvoří VIII. hlavový nerv"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 215,
+      "topic": "nervous",
+      "q": "Nervus V. – trigeminus",
+      "options": [
+        "motorická složka je obsažena v n. mandibularis a maxilaris, které inervují žvýkací svaly a další svaly",
+        "motorická složka je obsažena pouze v n. mandibularis, který inervuje žvýkací svaly a další svaly",
+        "má jen senzorickou složku bez motorické složky",
+        "motorická složka je obsazena v n. opthalmicus, mandibularis a maxilaris, které inervují žvýkací svaly a další svaly"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 216,
+      "topic": "nervous",
+      "q": "Nervus V. – trigeminus",
+      "options": [
+        "jeho autonomní vlákna vedou ke žlázám a hladkým svalům hlavy a obličeje",
+        "inervuje přídatné orgány oka",
+        "jeho motorická vlákna vedou svalům temporální a okcipitální části hlavy",
+        "inervuje přídatné orgány oka a svalů okolo očnice"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 217,
+      "topic": "nervous",
+      "q": "Po výstupu z páteřního kanálu se míšní nerv",
+      "options": [
+        "Nedělí a vede k příslušným strukturám těla",
+        "Se dělí na dvě větve (přední a zadní)",
+        "Se dělají propojují s větvemi nižších etáží míchy",
+        "Se dělí na tři větve (přední, zadní a vzestupnou)"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 218,
+      "topic": "nervous",
+      "q": "Zadní větve míšních nervů",
+      "options": [
+        "na rozdíl od předních větví nemají segmentové uspořádání",
+        "mají jen dostředivé dráhy",
+        "si ponechávají segmentové uspořádání",
+        "mají jen odstředivé dráhy"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 219,
+      "topic": "nervous",
+      "q": "Součást mozkového kmene jsou",
+      "options": [
+        "Mesencephalon (střední mozek)",
+        "Pons (Most)",
+        "Medulla oblongata (prodloužená mícha)",
+        "Všechna tvrzení platí"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 220,
+      "topic": "nervous",
+      "q": "V míšním nervu jsou bolestivé podněty vedeny",
+      "options": [
+        "Motorickými vlákny",
+        "Dostředivými vlákny",
+        "Axony",
+        "Sympatickými vlákny"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 221,
+      "topic": "nervous",
+      "q": "Receptorové buňky chuťového ústrojí",
+      "options": [
+        "Se nacházejí v kryptách jazyka",
+        "Se nacházejí v celé dutině ústní včetně tvrdého patra",
+        "Se nacházejí v hrazených papilách",
+        "Se nacházejí v pupilárních segmentech jazyka"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 222,
+      "topic": "nervous",
+      "q": "Chuťové pohárky",
+      "options": [
+        "Vnímají jednotlivě specifickou chuť dle anatomické lokalizace",
+        "Jsou schopny vnímat každou z chutí a jejich kombinace",
+        "Na špičce jazyka vnímají chuť sladkou",
+        "Na kořeni jazyka vnímají chuť hořkou"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 223,
+      "topic": "nervous",
+      "q": "Ruffiniho tělísko",
+      "options": [
+        "Zejména citlivé na tah",
+        "Je stimulováno ohnutím chlupu kůže",
+        "Reaguje na tepelné podněty",
+        "Je citlivé na vibrace"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 224,
+      "topic": "muscles",
+      "q": "Hlavní funkcí svalu musculus iliopsoas je extenze:",
+      "options": [
+        "Pravda",
+        "Nepravda"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 225,
+      "topic": "nervous",
+      "q": "Dráhy vedoucí směrem z CNS se nazývá",
+      "options": [
+        "autonomní",
+        "eferentní",
+        "aferentní",
+        "cetroferentní"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 226,
+      "topic": "nervous",
+      "q": "Labyrinthus vestibularis obsahuje",
+      "options": [
+        "Žádné z tvrzení není pravda",
+        "Utriculus a sacculus",
+        "Cortiho orgán",
+        "Tectoriální membránu"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 227,
+      "topic": "nervous",
+      "q": "Labyrinthus cochlearis obsahuje",
+      "options": [
+        "Utriculus (míšek)",
+        "Sacculus (sáček)",
+        "Membrana tectoria",
+        "Otholit – ušní prach"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 228,
+      "topic": "nervous",
+      "q": "Labyrinthus cochlearis obsahuje",
+      "options": [
+        "Utriculus (míšek)",
+        "Sacculus (sáček)",
+        "Zakončení vestibulárního nervu",
+        "Cortiho orgán"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": 229,
+      "topic": "nervous",
+      "q": "Funkcí gyrus cinguli je",
+      "options": [
+        "Emoční reakce a prostorová orientace",
+        "Prostorová paměť a schopnost rozlišovat a rozpoznat objekty",
+        "Centrum emocí a strachu",
+        "Ukládání do dlouhodobé paměti"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": 230,
+      "topic": "nervous",
+      "q": "Funkcí hipokampální formace je",
+      "options": [
+        "Centrum emocí a strachu",
+        "Emoční reakce a prostorová orientace",
+        "Ukládání do dlouhodobé paměti",
+        "Prostorová paměť a schopnost rozlišit a rozpoznat objekty"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": 231,
+      "topic": "circulatory",
+      "q": "Sinus caroticus",
+      "options": [
+        "Inervace je zprostředkována přes n. Vagus (n. X)",
+        "Je brachoreceptor tvořící rozšíření začátku vnitřní krkavice",
+        "V sinu probíhá sledování hladiny hormonů v krvi",
+        "Je umístěn v oblouku aorty"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": 232,
+      "topic": "circulatory",
+      "type": "multi",
+      "q": "Sinus caroticus",
+      "options": [
+        "Je umístěn v oblouku aorty",
+        "Je umístěn v oblasti bifurkace (rozdělení) karotidy na vnitřní a vnější",
+        "Probíhá v něm sledování průběhu tlaku krve",
+        "Inervace je zprostředkována přes n. vagus (n. X)"
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "note": "V PDF jsou zeleně vyznačeny možnosti B i C."
+    },
+    {
+      "id": 233,
+      "topic": "circulatory",
+      "q": "Sinus caroticus",
+      "options": [
+        "V sinu probíhá sledování chemického složení krve",
+        "Inervace je zprostředkována přes n. vagus (n. X)",
+        "Je umístěn v oblouku aorty",
+        "V sinu probíhá sledování hladiny hormonů v krvi",
+        "Žádné z tvrzení není pravda"
+      ],
+      "correct": [
+        4
+      ],
+      "note": "V PDF bylo chybně zvýrazněno B s opravnou poznámkou, že je inervován přes n. glossopharyngeus (n. IX) a sleduje krevní tlak v bifurkaci karotidy. Přidal jsem odpoveď E aby se dalo správně odpovědět."
+    }
+  ]
+}

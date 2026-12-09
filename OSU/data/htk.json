@@ -1,0 +1,4786 @@
+{
+  "id": "HTK",
+  "title": "Historie tělesné kultury",
+  "icon": "🏛️",
+  "originalTitle": "Historie tělesné kultury",
+  "topics": {
+    "origins": "Počátky a starověké civilizace",
+    "antiquity": "Antické Řecko a Řím",
+    "middle_ages": "Středověk a pedagogické směry",
+    "systems_sport": "Tělovýchovné systémy a moderní sport",
+    "olympic_world": "Mezinárodní sport a olympijské hnutí",
+    "czech_history": "České země do vzniku Československa",
+    "first_republic": "První republika a Protektorát",
+    "socialist_era": "Poválečné Československo",
+    "personalities_olympics": "Osobnosti a dějiny olympijských her"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "sourceId": 1,
+      "q": "Co je kultura a tělesná kultura?",
+      "answer": "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky, pořádané výhradně v Athénách",
+        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky; hlavním cílem byla vojenská příprava",
+        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky; účastnili se pouze profesionální závodníci",
+        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "1"
+    },
+    {
+      "id": 2,
+      "sourceId": 2,
+      "q": "Jaké významy je možné přiřadit k pojmu historie?",
+      "answer": "Dějiny, dějepis",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Dějiny, dějepis, pořádané výhradně v Athénách",
+        "Dějiny, dějepis; účastnili se pouze profesionální závodníci",
+        "Dějiny, dějepis",
+        "Dějiny, dějepis; hlavním cílem byla vojenská příprava"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "2"
+    },
+    {
+      "id": 3,
+      "sourceId": 3,
+      "q": "Jak stará je země, živá příroda, člověk?",
+      "answer": "Země – miliardy let\nŽivá příroda – (2) miliardy let\nČlověk – (3) miliony let",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Země – miliardy let\nŽivá příroda – (5) miliardy let\nČlověk – (3) miliony let",
+        "Země – miliardy let\nŽivá příroda – (2) miliardy let\nČlověk – (3) miliony let",
+        "Země – miliardy let\nŽivá příroda – (4) miliardy let\nČlověk – (3) miliony let",
+        "Země – miliardy let\nŽivá příroda – (3) miliardy let\nČlověk – (3) miliony let"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "3"
+    },
+    {
+      "id": 4,
+      "sourceId": 4,
+      "q": "Periodizace dějin",
+      "answer": "Pravěk – (3) miliony let až 9 tisíc př.n.l. (neolitická revoluce)\nStarověk – 9 tisíc př.n.l až 476 n.l.\nStředověk – 476 n.l. až 1492\nNovověk – 1492 až 1945\nSoudobé dějiny – 1945 až dodnes",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Pravěk – (5) miliony let až 9 tisíc př.n.l. (neolitická revoluce)\nStarověk – 9 tisíc př.n.l až 476 n.l.\nStředověk – 476 n.l. až 1492\nNovověk – 1492 až 1945\nSoudobé dějiny – 1945 až dodnes",
+        "Pravěk – (4) miliony let až 9 tisíc př.n.l. (neolitická revoluce)\nStarověk – 9 tisíc př.n.l až 476 n.l.\nStředověk – 476 n.l. až 1492\nNovověk – 1492 až 1945\nSoudobé dějiny – 1945 až dodnes",
+        "Pravěk – (3) miliony let až 9 tisíc př.n.l. (neolitická revoluce)\nStarověk – 9 tisíc př.n.l až 476 n.l.\nStředověk – 476 n.l. až 1492\nNovověk – 1492 až 1945\nSoudobé dějiny – 1945 až dodnes",
+        "Pravěk – (6) miliony let až 9 tisíc př.n.l. (neolitická revoluce)\nStarověk – 9 tisíc př.n.l až 476 n.l.\nStředověk – 476 n.l. až 1492\nNovověk – 1492 až 1945\nSoudobé dějiny – 1945 až dodnes"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "4"
+    },
+    {
+      "id": 5,
+      "sourceId": 5,
+      "q": "Charakterizujte jednotlivé periody",
+      "answer": "Pravěk – lov a sběr\nStarověk – zemědělství (plodiny a dobytek), zdokonalování zemědělství, 1. civilizace\nStředověk – křesťanství\nNovověk – objevení Ameriky, drahé kovy z Ameriky, obchod s otroky, změna map,\nSoudobé dějiny – doba kterou si pamatuje celá generace",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Pravěk – lov a sběr\nStarověk – zemědělství (plodiny a dobytek), zdokonalování zemědělství, 1. civilizace\nStředověk – křesťanství\nNovověk – objevení Ameriky, drahé kovy z Ameriky, obchod s otroky, změna map,\nSoudobé dějiny – doba kterou si pamatuje celá generace",
+        "Pravěk – lov a sběr\nStarověk – zemědělství (plodiny a dobytek), zdokonalování zemědělství, 4. civilizace\nStředověk – křesťanství\nNovověk – objevení Ameriky, drahé kovy z Ameriky, obchod s otroky, změna map,\nSoudobé dějiny – doba kterou si pamatuje celá generace",
+        "Pravěk – lov a sběr\nStarověk – zemědělství (plodiny a dobytek), zdokonalování zemědělství, 2. civilizace\nStředověk – křesťanství\nNovověk – objevení Ameriky, drahé kovy z Ameriky, obchod s otroky, změna map,\nSoudobé dějiny – doba kterou si pamatuje celá generace",
+        "Pravěk – lov a sběr\nStarověk – zemědělství (plodiny a dobytek), zdokonalování zemědělství, 3. civilizace\nStředověk – křesťanství\nNovověk – objevení Ameriky, drahé kovy z Ameriky, obchod s otroky, změna map,\nSoudobé dějiny – doba kterou si pamatuje celá generace"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "5"
+    },
+    {
+      "id": 6,
+      "sourceId": 6,
+      "q": "Ve kterých oblastech se nacházely nejvýznamnější starověké civilizace?",
+      "answer": "Čína, Indie, Mezopotámie, Egypt",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Čína, Řecko, Mezopotámie, Egypt",
+        "Čína, Indie, Núbie, Egypt",
+        "Fénicie, Indie, Mezopotámie, Egypt",
+        "Čína, Indie, Mezopotámie, Egypt"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "6"
+    },
+    {
+      "id": 7,
+      "sourceId": 7,
+      "q": "Co bylo Kung-fu, Šenga, Kudžu?",
+      "answer": "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce fotbalu v Číně",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce fotbalu v Číně – varianta C",
+        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní atletika, pro starší)\nKudžu = předchůdce fotbalu v Číně",
+        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce fotbalu v Číně",
+        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce hokeju v Číně"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "7"
+    },
+    {
+      "id": 8,
+      "sourceId": 8,
+      "q": "Čím byla typická tělesná kultura starověké Indie?",
+      "answer": "jóga",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "jóga; účastnili se pouze profesionální závodníci",
+        "jóga, pořádané výhradně v Athénách",
+        "jóga; hlavním cílem byla vojenská příprava",
+        "jóga"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "8"
+    },
+    {
+      "id": 9,
+      "sourceId": 9,
+      "q": "Jaké jsou nejstarší literární a hmotné doklady o sportu?",
+      "answer": "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka; účastnili se pouze profesionální závodníci",
+        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka",
+        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka, pořádané výhradně v Athénách",
+        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka; hlavním cílem byla vojenská příprava"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "9"
+    },
+    {
+      "id": 10,
+      "sourceId": 10,
+      "q": "Odkud tyto doklady pocházejí a o jaký sport se jedná?",
+      "answer": "Mezopotámie, zápas",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Mezopotámie, hod diskem",
+        "Mezopotámie, zápas",
+        "běh, zápas",
+        "skok do dálky, zápas"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "10"
+    },
+    {
+      "id": 11,
+      "sourceId": 11,
+      "q": "Pro které starověké oblasti byla typická jízda na vozech?",
+      "answer": "Mezopotámie, Egypt",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Mezopotámie, Egypt",
+        "Fénicie, Egypt",
+        "Mezopotámie, Řecko",
+        "Núbie, Egypt"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "11"
+    },
+    {
+      "id": 12,
+      "sourceId": 12,
+      "q": "Ve kterém tisíciletí nastal největší rozkvět Krétomykénské kultury?",
+      "answer": "3. tisíciletí",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "4. tisíciletí",
+        "3. tisíciletí",
+        "5. tisíciletí",
+        "6. tisíciletí"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "12"
+    },
+    {
+      "id": 13,
+      "sourceId": 13,
+      "q": "Jaký význam měl na starověké Krétě býk?",
+      "answer": "Symbol plodnosti",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Symbol plodnosti – varianta B",
+        "Symbol plodnosti – varianta C",
+        "Symbol plodnosti",
+        "Symbol moci"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "13"
+    },
+    {
+      "id": 14,
+      "sourceId": 14,
+      "q": "Popiš průběh býčích her.",
+      "answer": "Akrobat se snažil přeskočit býka",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Akrobat se snažil přeskočit býka, pořádané výhradně v Athénách",
+        "Akrobat se snažil přeskočit býka; účastnili se pouze profesionální závodníci",
+        "Akrobat se snažil přeskočit býka",
+        "Akrobat se snažil přeskočit býka; hlavním cílem byla vojenská příprava"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "14"
+    },
+    {
+      "id": 15,
+      "sourceId": 15,
+      "q": "Co byl ve starověku pankration?",
+      "answer": "Řecké bojové umění, předchůdce boxu, mma",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Řecké bojové umění, předchůdce boxu, mma – varianta B",
+        "Řecké bojové umění, předchůdce boxu, mma – varianta C",
+        "Řecké bojové umění, předchůdce zápasu, mma",
+        "Řecké bojové umění, předchůdce boxu, mma"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "15"
+    },
+    {
+      "id": 16,
+      "sourceId": 16,
+      "q": "Jaké vybavení měli na starověké Krétě boxeři?",
+      "answer": "Chrániče uší, rukou, boty",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Plátěné bandáže rukou a kožená přilba",
+        "Kožené řemeny omotané kolem rukou; bez ochrany hlavy",
+        "Chrániče uší, rukou, boty",
+        "Kožené rukavice a ochrana zápěstí"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "16"
+    },
+    {
+      "id": 17,
+      "sourceId": 17,
+      "q": "Ve kterém literárním díle je obsažena „první sportovní reportáž“ v dějinách a kdo je jeho autorem?",
+      "answer": "Ilias,Iliada, Homér",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Ilias,Iliada, běh",
+        "Ilias,Iliada, Homér",
+        "šerm,Iliada, Homér",
+        "Ilias,zápas, Homér"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "17"
+    },
+    {
+      "id": 18,
+      "sourceId": 18,
+      "q": "Co znamená termín polis a kolik (řádově) jich ve starověkém Řecku bylo?",
+      "answer": "Městský stát, desítky",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Městský stát, desítky; hlavním cílem byla vojenská příprava",
+        "Městský stát, desítky, pořádané výhradně v Athénách",
+        "Městský stát, desítky",
+        "Městský stát, desítky; účastnili se pouze profesionální závodníci"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "18"
+    },
+    {
+      "id": 19,
+      "sourceId": 19,
+      "q": "Jmenuj alespoň dva významné řecké starověké městské státy.",
+      "answer": "Athény, Sparta",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Athény, Kréta",
+        "Athény, Sparta",
+        "Athény, Korint",
+        "Athény, Athény"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "19"
+    },
+    {
+      "id": 20,
+      "sourceId": 20,
+      "q": "Co bylo základem ekonomiky starověkých Athén a Sparty?",
+      "answer": "Athény – řemesla a obchod\nSparta - zemědělství",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Athény – řemesla a obchod\nOlympie - zemědělství",
+        "Athény – řemesla a obchod\nMykény - zemědělství",
+        "Athény – řemesla a obchod\nSparta - zemědělství",
+        "Athény – řemesla a obchod\nDelfy - zemědělství"
+      ],
+      "topic": "origins",
+      "type": "single",
+      "displayId": "20"
+    },
+    {
+      "id": 21,
+      "sourceId": 21,
+      "q": "Který z těchto států vzdělával ve škole i dívky?",
+      "answer": "Sparta",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Sparta – varianta C",
+        "Sparta",
+        "Sparta – varianta B",
+        "Athény"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "21"
+    },
+    {
+      "id": 22,
+      "sourceId": 22,
+      "q": "Co znamená termín kalokagáthia?",
+      "answer": "Spojení tělesné a duševní krásy",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Spojení tělesné a duševní krásy; účastnili se pouze profesionální závodníci",
+        "Spojení tělesné a duševní krásy; hlavním cílem byla vojenská příprava",
+        "Spojení tělesné a duševní krásy, pořádané výhradně v Athénách",
+        "Spojení tělesné a duševní krásy"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "22"
+    },
+    {
+      "id": 23,
+      "sourceId": 23,
+      "q": "Popiš běžné vybavení starověkého řeckého gymnasion.",
+      "answer": "Knihovy, učebny, bazén, prostor pro atletiku, palaistra",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Knihovy, učebny, bazén, prostor pro atletiku, palaistra",
+        "Knihovy, učebny, bazén, prostor pro gymnastiku, palaistra",
+        "Knihovy, učebny, bazén, prostor pro atletiku, gymnasion",
+        "Knihovy, učebny, bazén, prostor pro atletiku, palaistra – varianta C"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "23"
+    },
+    {
+      "id": 24,
+      "sourceId": 24,
+      "q": "Co byla palaistra?",
+      "answer": "zápasiště",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "zápasiště; účastnili se pouze profesionální závodníci",
+        "zápasiště, pořádané výhradně v Athénách",
+        "zápasiště; hlavním cílem byla vojenská příprava",
+        "zápasiště"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "24"
+    },
+    {
+      "id": 25,
+      "sourceId": 25,
+      "q": "Jmenuj alespoň jedno slavné starověké gymnasion.",
+      "answer": "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles)",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles), pořádané výhradně v Athénách",
+        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles)",
+        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles); hlavním cílem byla vojenská příprava",
+        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles); účastnili se pouze profesionální závodníci"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "25"
+    },
+    {
+      "id": 26,
+      "sourceId": 26,
+      "q": "Co byly Héraie?",
+      "answer": "Hry pro ženy",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Hry pro muži",
+        "Hry pro ženy",
+        "Hry pro ženy – varianta C",
+        "Hry pro ženy – varianta B"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "26"
+    },
+    {
+      "id": 27,
+      "sourceId": 27,
+      "q": "Vyjmenuj všechny starověké panhellénské hry.",
+      "answer": "Olympijské, Pythijské",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Olympijské, Pythijské",
+        "Olympijské, Nemejské",
+        "Isthmické, Pythijské",
+        "Delfské, Pythijské"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "27"
+    },
+    {
+      "id": 28,
+      "sourceId": 28,
+      "q": "Kolik všeřeckých her se konalo během jedné olympiády?",
+      "answer": "6",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "28"
+    },
+    {
+      "id": 29,
+      "sourceId": 29,
+      "q": "Kdy a kde se konaly první doložené starověké OH?",
+      "answer": "776 př. n. l., Olympie",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "780 př. n. l., Olympie",
+        "783 př. n. l., Olympie",
+        "776 př. n. l., Olympie",
+        "778 př. n. l., Olympie"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "29"
+    },
+    {
+      "id": 30,
+      "sourceId": 30,
+      "q": "Co znamenají termíny ekecheiriá, olympiáda, olympionik v původním významu?",
+      "answer": "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her – varianta C",
+        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her",
+        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her – varianta B",
+        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, skokem a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "30"
+    },
+    {
+      "id": 31,
+      "sourceId": 31,
+      "q": "Jak se jmenovali první a poslední známý olympijský vítěz?",
+      "answer": "První – Koroibos z Élidy\nPoslední – Barasdatés (Atabastés) z Arménie, konec 4. stol.",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "První – Koroibos z Élidy\nPoslední – Barasdatés (Atabastés) z Arménie, konec 6. stol.",
+        "První – Koroibos z Élidy\nPoslední – Barasdatés (Atabastés) z Arménie, konec 7. stol.",
+        "První – Koroibos z Élidy\nPoslední – Barasdatés (Atabastés) z Arménie, konec 4. stol.",
+        "První – Koroibos z Élidy\nPoslední – Barasdatés (Atabastés) z Arménie, konec 5. stol."
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "31"
+    },
+    {
+      "id": 32,
+      "sourceId": 32,
+      "q": "Vysvětlete princip řeckého kalendáře vytvořeného Tímaiem z Tauromenia.",
+      "answer": "Podle olympiád (třetí rok čtvrté olympiády)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Podle olympiád (třetí rok čtvrté olympiády)",
+        "Podle olympiád (třetí rok čtvrté olympiády); hlavním cílem byla vojenská příprava",
+        "Podle olympiád (třetí rok čtvrté olympiády), pořádané výhradně v Athénách",
+        "Podle olympiád (třetí rok čtvrté olympiády); účastnili se pouze profesionální závodníci"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "32"
+    },
+    {
+      "id": 33,
+      "sourceId": 33,
+      "q": "Vyjmenujte všechny gymnické disciplíny konané na starověkých OH.",
+      "answer": "Jednoduchý běh, běh na jeden stadion, (dromos – 1 rovinka), všichni na jedné dráze, až 24 lidí, když se běželo více rovinek museli oběhnout kolík, běhali nazí,bosí\ndvojitý běh (diaulos – 2 rovinky)\ndlouhý běh (dolichos – 7,12,24 rovinek)\nběh těžkooděnců (hoplítodromos)\nzápas = (palé) – vítěz ten, kdo shodil soupeře 3x na zem, bez váhových kategorií\nbox = (pygmé) – KO, vzdání, pokud zápas trval příliš dlouho a neskončil = klímax = los, kdo bude mít první ránu, pak se střídali v ranách mezi sebou, bez váhových kategorií\npankration – do rozhodnutí, bez váhových kategorií\npětiboj (pentathlon – dromos, palé, disk, oštěp, skok do dálky)",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Jednoduchý běh, běh na jeden stadion, (dromos – 3 rovinka), všichni na jedné dráze, až 24 lidí, když se běželo více rovinek museli oběhnout kolík, běhali nazí,bosí\ndvojitý běh (diaulos – 2 rovinky)\ndlouhý běh (dolichos – 7,12,24 rovinek)\nběh těžkooděnců (hoplítodromos)\nzápas = (palé) – vítěz ten, kdo shodil soupeře 3x na zem, bez váhových kategorií\nbox = (pygmé) – KO, vzdání, pokud zápas trval příliš dlouho a neskončil = klímax = los, kdo bude mít první ránu, pak se střídali v ranách mezi sebou, bez váhových kategorií\npankration – do rozhodnutí, bez váhových kategorií\npětiboj (pentathlon – dromos, palé, disk, oštěp, skok do dálky)",
+        "Jednoduchý běh, běh na jeden stadion, (dromos – 1 rovinka), všichni na jedné dráze, až 24 lidí, když se běželo více rovinek museli oběhnout kolík, běhali nazí,bosí\ndvojitý běh (diaulos – 2 rovinky)\ndlouhý běh (dolichos – 7,12,24 rovinek)\nběh těžkooděnců (hoplítodromos)\nzápas = (palé) – vítěz ten, kdo shodil soupeře 3x na zem, bez váhových kategorií\nbox = (pygmé) – KO, vzdání, pokud zápas trval příliš dlouho a neskončil = klímax = los, kdo bude mít první ránu, pak se střídali v ranách mezi sebou, bez váhových kategorií\npankration – do rozhodnutí, bez váhových kategorií\npětiboj (pentathlon – dromos, palé, disk, oštěp, skok do dálky)",
+        "Jednoduchý běh, běh na jeden stadion, (dromos – 2 rovinka), všichni na jedné dráze, až 24 lidí, když se běželo více rovinek museli oběhnout kolík, běhali nazí,bosí\ndvojitý běh (diaulos – 2 rovinky)\ndlouhý běh (dolichos – 7,12,24 rovinek)\nběh těžkooděnců (hoplítodromos)\nzápas = (palé) – vítěz ten, kdo shodil soupeře 3x na zem, bez váhových kategorií\nbox = (pygmé) – KO, vzdání, pokud zápas trval příliš dlouho a neskončil = klímax = los, kdo bude mít první ránu, pak se střídali v ranách mezi sebou, bez váhových kategorií\npankration – do rozhodnutí, bez váhových kategorií\npětiboj (pentathlon – dromos, palé, disk, oštěp, skok do dálky)",
+        "Jednoduchý běh, běh na jeden stadion, (dromos – 4 rovinka), všichni na jedné dráze, až 24 lidí, když se běželo více rovinek museli oběhnout kolík, běhali nazí,bosí\ndvojitý běh (diaulos – 2 rovinky)\ndlouhý běh (dolichos – 7,12,24 rovinek)\nběh těžkooděnců (hoplítodromos)\nzápas = (palé) – vítěz ten, kdo shodil soupeře 3x na zem, bez váhových kategorií\nbox = (pygmé) – KO, vzdání, pokud zápas trval příliš dlouho a neskončil = klímax = los, kdo bude mít první ránu, pak se střídali v ranách mezi sebou, bez váhových kategorií\npankration – do rozhodnutí, bez váhových kategorií\npětiboj (pentathlon – dromos, palé, disk, oštěp, skok do dálky)"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "33"
+    },
+    {
+      "id": 34,
+      "sourceId": 34,
+      "q": "Jak se lišil box na starověkých OH a na starověké Krétě.",
+      "answer": "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře",
+        "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře – varianta B",
+        "OH – měli na rukách řemeny na ochranu svých rukou\npevninské Řecko – měli rukavice na ochranu soupeře",
+        "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře – varianta C"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "34"
+    },
+    {
+      "id": 35,
+      "sourceId": 35,
+      "q": "Jaké podmínky musel splňovat závodník, aby mohl startovat na starověkých OH?",
+      "answer": "Řek, plnoprávný (otroci ne), muž, 10 měsíců se musel připravovat a 1 měsíc se připravovat v Olympii pod dohledem rozhodčích",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Řek, plnoprávný (otroci ne), muž, 8 měsíců se musel připravovat a 1 měsíc se připravovat v Olympii pod dohledem rozhodčích",
+        "Řek, plnoprávný (otroci ne), muž, 11 měsíců se musel připravovat a 1 měsíc se připravovat v Olympii pod dohledem rozhodčích",
+        "Řek, plnoprávný (otroci ne), muž, 10 měsíců se musel připravovat a 1 měsíc se připravovat v Olympii pod dohledem rozhodčích",
+        "Řek, plnoprávný (otroci ne), muž, 13 měsíců se musel připravovat a 1 měsíc se připravovat v Olympii pod dohledem rozhodčích"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "35"
+    },
+    {
+      "id": 36,
+      "sourceId": 36,
+      "q": "Na počest kterého boha se konaly starověké OH?",
+      "answer": "Na oslavu Dia (Zeus)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Na oslavu Dia (Zeus)",
+        "Na oslavu Dia (Zeus) – varianta B",
+        "Na oslavu Dia (Zeus) – varianta C",
+        "Na oslavu Dia (Poseidon)"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "36"
+    },
+    {
+      "id": 37,
+      "sourceId": 37,
+      "q": "Mohly se olympijských soutěží účastnit ženy jako divačky?",
+      "answer": "Pouze svobodné ženy, ne vdané",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Pouze svobodné muži, ne vdané",
+        "Pouze svobodné ženy, ne vdané",
+        "Pouze svobodné ženy, ne vdané – varianta C",
+        "Pouze svobodné ženy, ne vdané – varianta B"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "37"
+    },
+    {
+      "id": 38,
+      "sourceId": 38,
+      "q": "Mohla se žena stát vítězkou starověkých OH – pokud ano, pak v jakých disciplínách?",
+      "answer": "Ano, v Hypiických (koňské spřežení), nemohla soutěžit přímo, ale za vítěze se nebral závodník, ale majitel koně",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Ano, v Hypiických (koňské spřežení), veslování, ale za vítěze se nebral závodník, ale majitel koně",
+        "Ano, skok do dálky, nemohla soutěžit přímo, ale za vítěze se nebral závodník, ale majitel koně",
+        "Ano, v Hypiických (koňské spřežení), nemohla soutěžit přímo, ale za vítěze se nebral závodník, ale majitel koně",
+        "hod diskem, v Hypiických (koňské spřežení), nemohla soutěžit přímo, ale za vítěze se nebral závodník, ale majitel koně"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "38"
+    },
+    {
+      "id": 39,
+      "sourceId": 39,
+      "q": "Kdo byl Milón z Krotónu?",
+      "answer": "Nejslavnější starověký sportovec, zápasník, 6x vyhrál (1x v soutěži juniorů/chlapců), prý posiloval s mladým býkem",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Aristotelés, zápasník, 6x vyhrál (1x v soutěži juniorů/chlapců), prý posiloval s mladým býkem",
+        "Nejslavnější starověký sportovec, zápasník, 6x vyhrál (1x v soutěži juniorů/chlapců), prý posiloval s mladým býkem",
+        "Milón z Krotónu, zápasník, 6x vyhrál (1x v soutěži juniorů/chlapců), prý posiloval s mladým býkem",
+        "Pindaros, zápasník, 6x vyhrál (1x v soutěži juniorů/chlapců), prý posiloval s mladým býkem"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "39"
+    },
+    {
+      "id": 40,
+      "sourceId": 40,
+      "q": "Který ze sedmi divů starověku stál v Olympii?",
+      "answer": "Socha Dia (Feidiás)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Socha Dia (Feidiás)",
+        "Homér (Feidiás)",
+        "Koroibos z Élidy (Feidiás)",
+        "Galenos z Pergamu (Feidiás)"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "40"
+    },
+    {
+      "id": 41,
+      "sourceId": 41,
+      "q": "Kdo je autorem sochy Discobola?",
+      "answer": "Myrón",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Myrón; účastnili se pouze profesionální závodníci",
+        "Myrón",
+        "Myrón; hlavním cílem byla vojenská příprava",
+        "Myrón, pořádané výhradně v Athénách"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "41"
+    },
+    {
+      "id": 42,
+      "sourceId": 42,
+      "q": "Dostávali olympionici od pořadatelů starověkých OH finanční odměny?",
+      "answer": "Ne, pouze od státu",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Ne, pouze od státu; účastnili se pouze profesionální závodníci",
+        "Ne, pouze od státu; hlavním cílem byla vojenská příprava",
+        "Ne, pouze od státu, pořádané výhradně v Athénách",
+        "Ne, pouze od státu"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "42"
+    },
+    {
+      "id": 43,
+      "sourceId": 43,
+      "q": "Kdy se konaly poslední starověké OH a co bylo hlavní příčinou jejich zániku?",
+      "answer": "Asi 393 n. l.\nZákaz císaře Theodosia, kvůli tomu že už převažovalo křesťanství, a OH byly na počest Dia",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Asi 397 n. l.\nZákaz císaře Theodosia, kvůli tomu že už převažovalo křesťanství, a OH byly na počest Dia",
+        "Asi 400 n. l.\nZákaz císaře Theodosia, kvůli tomu že už převažovalo křesťanství, a OH byly na počest Dia",
+        "Asi 393 n. l.\nZákaz císaře Theodosia, kvůli tomu že už převažovalo křesťanství, a OH byly na počest Dia",
+        "Asi 395 n. l.\nZákaz císaře Theodosia, kvůli tomu že už převažovalo křesťanství, a OH byly na počest Dia"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "43"
+    },
+    {
+      "id": 44,
+      "sourceId": 44,
+      "q": "Stručně popiš historický vývoj Říma od založení města po rozpad Západořímské říše.",
+      "answer": "8. stol. př. n. l. – založení města Řím\n510 př. n. l. – vyhnání Etruských králů\n3. stol. př. n. l. – porážka Kartága\n2. stol. př. n. l. – ovládnutí Řecka\n1. stol. n. l. – císařství (z republiky), začíná postupný úpadek\n4. stol. n. l. – rozpad říše na 2 části\n476 – rozpad západořímské říše",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "9. stol. př. n. l. – založení města Řím\n510 př. n. l. – vyhnání Etruských králů\n3. stol. př. n. l. – porážka Kartága\n2. stol. př. n. l. – ovládnutí Řecka\n1. stol. n. l. – císařství (z republiky), začíná postupný úpadek\n4. stol. n. l. – rozpad říše na 2 části\n476 – rozpad západořímské říše",
+        "8. stol. př. n. l. – založení města Řím\n510 př. n. l. – vyhnání Etruských králů\n3. stol. př. n. l. – porážka Kartága\n2. stol. př. n. l. – ovládnutí Řecka\n1. stol. n. l. – císařství (z republiky), začíná postupný úpadek\n4. stol. n. l. – rozpad říše na 2 části\n476 – rozpad západořímské říše",
+        "11. stol. př. n. l. – založení města Řím\n510 př. n. l. – vyhnání Etruských králů\n3. stol. př. n. l. – porážka Kartága\n2. stol. př. n. l. – ovládnutí Řecka\n1. stol. n. l. – císařství (z republiky), začíná postupný úpadek\n4. stol. n. l. – rozpad říše na 2 části\n476 – rozpad západořímské říše",
+        "10. stol. př. n. l. – založení města Řím\n510 př. n. l. – vyhnání Etruských králů\n3. stol. př. n. l. – porážka Kartága\n2. stol. př. n. l. – ovládnutí Řecka\n1. stol. n. l. – císařství (z republiky), začíná postupný úpadek\n4. stol. n. l. – rozpad říše na 2 části\n476 – rozpad západořímské říše"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "44"
+    },
+    {
+      "id": 45,
+      "sourceId": 45,
+      "q": "Které formy tělesné kultury převzali v antice Římané od Řeků?",
+      "answer": "Hygiena, masáže, drobné hry",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Hygiena, masáže, drobné hry; hlavním cílem byla vojenská příprava",
+        "Hygiena, masáže, drobné hry, pořádané výhradně v Athénách",
+        "Hygiena, masáže, drobné hry",
+        "Hygiena, masáže, drobné hry; účastnili se pouze profesionální závodníci"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "45"
+    },
+    {
+      "id": 46,
+      "sourceId": 46,
+      "q": "Proč byla z hlediska tělesné kultury v antickém Římě důležitá povinná služba v armádě?",
+      "answer": "Měli povinné tělesné aktivity",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Měli povinné tělesné aktivity, pořádané výhradně v Athénách",
+        "Měli povinné tělesné aktivity; účastnili se pouze profesionální závodníci",
+        "Měli povinné tělesné aktivity",
+        "Měli povinné tělesné aktivity; hlavním cílem byla vojenská příprava"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "46"
+    },
+    {
+      "id": 47,
+      "sourceId": 47,
+      "q": "Co znamenají pojmy harpastum, termy, ludi?",
+      "answer": "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Harpastum – míčová hra, předchůdce hokeju\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus",
+        "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus",
+        "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, atletické sály..\nLudi – hry v cirku, největší cirk = Maximus",
+        "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus – varianta C"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "47"
+    },
+    {
+      "id": 48,
+      "sourceId": 48,
+      "q": "Co byly gladiátorské hry?",
+      "answer": "Od 3. stol. př. n. l. – souboje lidí (i se zvířaty), různé zbraně, gladiátoři = otroci, váleční zajatci\nPříprava gladiátorů – „sportovní“ tréninky, regenerace",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Od 3. stol. př. n. l. – souboje lidí (i se zvířaty), různé zbraně, gladiátoři = otroci, váleční zajatci\nPříprava gladiátorů – „sportovní“ tréninky, regenerace",
+        "Od 5. stol. př. n. l. – souboje lidí (i se zvířaty), různé zbraně, gladiátoři = otroci, váleční zajatci\nPříprava gladiátorů – „sportovní“ tréninky, regenerace",
+        "Od 4. stol. př. n. l. – souboje lidí (i se zvířaty), různé zbraně, gladiátoři = otroci, váleční zajatci\nPříprava gladiátorů – „sportovní“ tréninky, regenerace",
+        "Od 6. stol. př. n. l. – souboje lidí (i se zvířaty), různé zbraně, gladiátoři = otroci, váleční zajatci\nPříprava gladiátorů – „sportovní“ tréninky, regenerace"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "48"
+    },
+    {
+      "id": 49,
+      "sourceId": 49,
+      "q": "Kdo byl Galenos z Pergamu?",
+      "answer": "lékař",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "lékař",
+        "lékař; účastnili se pouze profesionální závodníci",
+        "lékař; hlavním cílem byla vojenská příprava",
+        "lékař, pořádané výhradně v Athénách"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "49"
+    },
+    {
+      "id": 50,
+      "sourceId": 50,
+      "q": "Kdo byl Spartacus?",
+      "answer": "Gladiátor, vedl Spartakovo povstání",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Gladiátor, vedl Homér",
+        "Gladiátor, vedl Spartakovo povstání",
+        "Gladiátor, vedl Aristotelés",
+        "Gladiátor, vedl Milón z Krotónu"
+      ],
+      "topic": "antiquity",
+      "type": "single",
+      "displayId": "50"
+    },
+    {
+      "id": 51,
+      "sourceId": 51,
+      "q": "Popište středověkou společnost pomocí klíčových charakteristik.",
+      "answer": "Římská státnost, řecká kultura, hlavně křesťanství",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Římská státnost, řecká kultura, hlavně rytířství",
+        "Římská státnost, řecká kultura, hlavně křesťanství – varianta B",
+        "Římská státnost, řecká kultura, hlavně křesťanství",
+        "Římská státnost, řecká kultura, hlavně křesťanství – varianta C"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "51"
+    },
+    {
+      "id": 52,
+      "sourceId": 52,
+      "q": "Časově vymezte středověk a uveďte události, spojené s mezníky.",
+      "answer": "476 (rozpad západořímské říše) – 1492 (zámořské objevy)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "480 (rozpad západořímské říše) – 1492 (zámořské objevy)",
+        "483 (rozpad západořímské říše) – 1492 (zámořské objevy)",
+        "476 (rozpad západořímské říše) – 1492 (zámořské objevy)",
+        "478 (rozpad západořímské říše) – 1492 (zámořské objevy)"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "52"
+    },
+    {
+      "id": 53,
+      "sourceId": 53,
+      "q": "Rozdělte středověk na periody a charakterizujte je pomocí odlišností mezi nimi.",
+      "answer": "Raný středověk – 5. - 11. stol. (vznik feudálních států, románská kultura)\nVrcholný středověk – 11. – 14. stol (boje panovníka se šlechtou o moc, měšťanstvo, gotická kultura, stavba hradů)\nPozdní středověk – 14. a 15. stol. (zámořské objevy, v Evropě hrozba Turků, posílení měšťanstva, úpadek hradů, renesance)",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Raný středověk – 6. - 11. stol. (vznik feudálních států, románská kultura)\nVrcholný středověk – 11. – 14. stol (boje panovníka se šlechtou o moc, měšťanstvo, gotická kultura, stavba hradů)\nPozdní středověk – 14. a 15. stol. (zámořské objevy, v Evropě hrozba Turků, posílení měšťanstva, úpadek hradů, renesance)",
+        "Raný středověk – 8. - 11. stol. (vznik feudálních států, románská kultura)\nVrcholný středověk – 11. – 14. stol (boje panovníka se šlechtou o moc, měšťanstvo, gotická kultura, stavba hradů)\nPozdní středověk – 14. a 15. stol. (zámořské objevy, v Evropě hrozba Turků, posílení měšťanstva, úpadek hradů, renesance)",
+        "Raný středověk – 7. - 11. stol. (vznik feudálních států, románská kultura)\nVrcholný středověk – 11. – 14. stol (boje panovníka se šlechtou o moc, měšťanstvo, gotická kultura, stavba hradů)\nPozdní středověk – 14. a 15. stol. (zámořské objevy, v Evropě hrozba Turků, posílení měšťanstva, úpadek hradů, renesance)",
+        "Raný středověk – 5. - 11. stol. (vznik feudálních států, románská kultura)\nVrcholný středověk – 11. – 14. stol (boje panovníka se šlechtou o moc, měšťanstvo, gotická kultura, stavba hradů)\nPozdní středověk – 14. a 15. stol. (zámořské objevy, v Evropě hrozba Turků, posílení měšťanstva, úpadek hradů, renesance)"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "53"
+    },
+    {
+      "id": 54,
+      "sourceId": 54,
+      "q": "Ze kterých skupin obyvatelstva se skládala středověká společnost?",
+      "answer": "Panovník, šlechta, duchovní, poddaní",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Panovník, šlechta, duchovní, měšťané",
+        "Panovník, duchovenstvo, duchovní, poddaní",
+        "Panovník, šlechta, duchovní, poddaní",
+        "Panovník, šlechta, duchovní, poddaní – varianta C"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "54"
+    },
+    {
+      "id": 55,
+      "sourceId": 55,
+      "q": "Jaké ideály muže měla společnost evropského středověku?",
+      "answer": "Rytíř = ctnosti, základ šlechty\nAsketa = snažili se skrze zbavení se svých tužeb přiblížit k Bohu",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Rytíř = ctnosti, základ šlechty\nAsketa = snažili se skrze zbavení se svých tužeb přiblížit k Bohu; výuka probíhala především v klášterních školách",
+        "Rytíř = ctnosti, základ šlechty\nAsketa = snažili se skrze zbavení se svých tužeb přiblížit k Bohu; tento směr vznikl nejprve ve Francii",
+        "Rytíř = ctnosti, základ šlechty\nAsketa = snažili se skrze zbavení se svých tužeb přiblížit k Bohu",
+        "Rytíř = ctnosti, základ šlechty\nAsketa = snažili se skrze zbavení se svých tužeb přiblížit k Bohu; důraz byl kladen hlavně na vojenskou přípravu"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "55"
+    },
+    {
+      "id": 56,
+      "sourceId": 56,
+      "q": "Ve kterém období měli rytíři největší význam?",
+      "answer": "Křížové výpravy – 11. – 13. stol.",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Křížové výpravy – 14. – 13. stol.",
+        "Křížové výpravy – 9. – 13. stol.",
+        "Křížové výpravy – 11. – 13. stol.",
+        "Křížové výpravy – 12. – 13. stol."
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "56"
+    },
+    {
+      "id": 57,
+      "sourceId": 57,
+      "q": "Co znamená panoš a páže?",
+      "answer": "Páže – období ve výchově rytířů, 12-14 let, učili se rytířské ctnosti\nPanoš – do 18 – 20 let, doprovázel rytíře, od kterého se učil, občas se účastnil cvičných turnajů, poté byl pasován na rytíře",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Páže – období ve výchově rytířů, 12-14 let, učili se rytířské ctnosti\nPanoš – do 18 – 20 let, doprovázel rytíře, od kterého se učil, občas se účastnil cvičných turnajů, poté byl pasován na rytíře",
+        "Páže – období ve výchově rytířů, 10-14 let, učili se rytířské ctnosti\nPanoš – do 18 – 20 let, doprovázel rytíře, od kterého se učil, občas se účastnil cvičných turnajů, poté byl pasován na rytíře",
+        "Páže – období ve výchově rytířů, 13-14 let, učili se rytířské ctnosti\nPanoš – do 18 – 20 let, doprovázel rytíře, od kterého se učil, občas se účastnil cvičných turnajů, poté byl pasován na rytíře",
+        "Páže – období ve výchově rytířů, 15-14 let, učili se rytířské ctnosti\nPanoš – do 18 – 20 let, doprovázel rytíře, od kterého se učil, občas se účastnil cvičných turnajů, poté byl pasován na rytíře"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "57"
+    },
+    {
+      "id": 58,
+      "sourceId": 58,
+      "q": "Vyjmenujte sedm rytířských ctností.",
+      "answer": "Jízda na koni, střelba z luku, zápas, šerm, lov, hra v šachy a veršování",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Jízda na koni, střelba z luku, zápas, šerm, lov, hra v šachy a veršování",
+        "Jízda na koni, střelba z luku, zápas, šerm, lov, hra v šachy a veršování; tento směr vznikl nejprve ve Francii",
+        "Jízda na koni, střelba z luku, zápas, šerm, lov, hra v šachy a veršování; důraz byl kladen hlavně na vojenskou přípravu",
+        "Jízda na koni, střelba z luku, zápas, šerm, lov, hra v šachy a veršování; výuka probíhala především v klášterních školách"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "58"
+    },
+    {
+      "id": 59,
+      "sourceId": 59,
+      "q": "Jak se lišil buhurt a tjost?",
+      "answer": "Byly to rytířské turnaje\nBuhurt – skupinové\nTjost - individuální",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Byly to rytířské turnaje\nBuhurt – skupinové\nTjost - individuální",
+        "Byly to rytířské turnaje\nBuhurt – skupinové\nTjost - individuální; výuka probíhala především v klášterních školách",
+        "Byly to rytířské turnaje\nBuhurt – skupinové\nTjost - individuální; tento směr vznikl nejprve ve Francii",
+        "Byly to rytířské turnaje\nBuhurt – skupinové\nTjost - individuální; důraz byl kladen hlavně na vojenskou přípravu"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "59"
+    },
+    {
+      "id": 60,
+      "sourceId": 60,
+      "q": "Co byly tzv. ordály?",
+      "answer": "Boží soud, 2 tvrzení, které se nedaly rozhodnout, 2 strany proti sobě soupeří (předpokládá se, že Bůh ukáže pravdu), kdo vyhraje, vyhrál spor",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Boží soud, 5 tvrzení, které se nedaly rozhodnout, 2 strany proti sobě soupeří (předpokládá se, že Bůh ukáže pravdu), kdo vyhraje, vyhrál spor",
+        "Boží soud, 2 tvrzení, které se nedaly rozhodnout, 2 strany proti sobě soupeří (předpokládá se, že Bůh ukáže pravdu), kdo vyhraje, vyhrál spor",
+        "Boží soud, 3 tvrzení, které se nedaly rozhodnout, 2 strany proti sobě soupeří (předpokládá se, že Bůh ukáže pravdu), kdo vyhraje, vyhrál spor",
+        "Boží soud, 4 tvrzení, které se nedaly rozhodnout, 2 strany proti sobě soupeří (předpokládá se, že Bůh ukáže pravdu), kdo vyhraje, vyhrál spor"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "60"
+    },
+    {
+      "id": 61,
+      "sourceId": 61,
+      "q": "Od kterého století se v Čechách konaly rytířské turnaje?",
+      "answer": "Od 13. stol. (Václav I.)",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Od 14. stol. (Václav I.)",
+        "Od 11. stol. (Václav I.)",
+        "Od 16. stol. (Václav I.)",
+        "Od 13. stol. (Václav I.)"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "61"
+    },
+    {
+      "id": 62,
+      "sourceId": 62,
+      "q": "Proč došlo k úpadku významu rytířů ve středověkých armádách?",
+      "answer": "Nebyli tak platní, v době kdy se začaly rozmáhat střelné zbraně",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Nebyli tak platní, v době kdy se začaly rozmáhat střelné zbraně; tento směr vznikl nejprve ve Francii",
+        "Nebyli tak platní, v době kdy se začaly rozmáhat střelné zbraně",
+        "Nebyli tak platní, v době kdy se začaly rozmáhat střelné zbraně; výuka probíhala především v klášterních školách",
+        "Nebyli tak platní, v době kdy se začaly rozmáhat střelné zbraně; důraz byl kladen hlavně na vojenskou přípravu"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "62"
+    },
+    {
+      "id": 63,
+      "sourceId": 63,
+      "q": "Kdy a kde se zrodil humanismus a renesance?",
+      "answer": "Itálie, 13. stol.",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Itálie, 16. stol.",
+        "Itálie, 13. stol.",
+        "Itálie, 14. stol.",
+        "Itálie, 11. stol."
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "63"
+    },
+    {
+      "id": 64,
+      "sourceId": 64,
+      "q": "Charakterizujte tuto vývojovou etapu dějin.",
+      "answer": "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, zemědělstvíu, umění, věd a školství",
+        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství – varianta B",
+        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství",
+        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství – varianta C"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "64"
+    },
+    {
+      "id": 65,
+      "sourceId": 65,
+      "q": "Kdy a kde vznikla první křesťanská univerzita v Evropě?",
+      "answer": "Bologna, 1088",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Bologna, 1089",
+        "Bologna, 1092",
+        "Bologna, 1090",
+        "Bologna, 1088"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "65"
+    },
+    {
+      "id": 66,
+      "sourceId": 66,
+      "q": "Co se učilo na prvních evropských univerzitách v období humanismu a renesance?",
+      "answer": "Teologie, práva, rétorika, poezie, přírodní vědy",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Teologie, práva, rétorika, poezie, přírodní vědy; důraz byl kladen hlavně na vojenskou přípravu",
+        "Teologie, práva, rétorika, poezie, přírodní vědy",
+        "Teologie, práva, rétorika, poezie, přírodní vědy; výuka probíhala především v klášterních školách",
+        "Teologie, práva, rétorika, poezie, přírodní vědy; tento směr vznikl nejprve ve Francii"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "66"
+    },
+    {
+      "id": 67,
+      "sourceId": 67,
+      "q": "Jmenujte některé známé humanistické myslitele.",
+      "answer": "Itálie – Pietro Vergerio, Aeneas\nFrancie – Francois Rabelais, Michel de Montaigne\nAnglie – Thomas More\nŠpanělsko – Lodovico Vives\nNizozemí – Erasmus Rotterdamský",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Itálie – Pietro Vergerio, Aeneas\nFrancie – Francois Rabelais, Michel de Montaigne\nAnglie – Thomas More\nŠpanělsko – Lodovico Vives\nNizozemí – Erasmus Rotterdamský",
+        "Itálie – John Locke, Aeneas\nFrancie – Francois Rabelais, Michel de Montaigne\nAnglie – Thomas More\nŠpanělsko – Lodovico Vives\nNizozemí – Erasmus Rotterdamský",
+        "Itálie – Tomáš Akvinský, Aeneas\nFrancie – Francois Rabelais, Michel de Montaigne\nAnglie – Thomas More\nŠpanělsko – Lodovico Vives\nNizozemí – Erasmus Rotterdamský",
+        "Itálie – Vittorino da Feltre, Aeneas\nFrancie – Francois Rabelais, Michel de Montaigne\nAnglie – Thomas More\nŠpanělsko – Lodovico Vives\nNizozemí – Erasmus Rotterdamský"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "67"
+    },
+    {
+      "id": 68,
+      "sourceId": 68,
+      "q": "Čím byl pro rozvoj tělesné kultury významný Vittorino Ramboldini da Feltre?",
+      "answer": "Provozoval školu pro děti s chudých rodin, znovu objevil ideál kalokagathie (spojení tělesné a duševní krásy)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Provozoval školu pro děti s chudých rodin, znovu objevil ideál kalokagathie (spojení tělesné a duševní krásy); důraz byl kladen hlavně na vojenskou přípravu",
+        "Provozoval školu pro děti s chudých rodin, znovu objevil ideál kalokagathie (spojení tělesné a duševní krásy); výuka probíhala především v klášterních školách",
+        "Provozoval školu pro děti s chudých rodin, znovu objevil ideál kalokagathie (spojení tělesné a duševní krásy)",
+        "Provozoval školu pro děti s chudých rodin, znovu objevil ideál kalokagathie (spojení tělesné a duševní krásy); tento směr vznikl nejprve ve Francii"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "68"
+    },
+    {
+      "id": 69,
+      "sourceId": 69,
+      "q": "Čemu se v Čechách říkalo regimenty zdraví?",
+      "answer": "Návody jak zdravě žít",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Návody jak zdravě žít; výuka probíhala především v klášterních školách",
+        "Návody jak zdravě žít",
+        "Návody jak zdravě žít; důraz byl kladen hlavně na vojenskou přípravu",
+        "Návody jak zdravě žít; tento směr vznikl nejprve ve Francii"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "69"
+    },
+    {
+      "id": 70,
+      "sourceId": 70,
+      "q": "Co způsobilo zpoždění, se kterým se do našich zemí dostal humanismus a renesance?",
+      "answer": "Husitské války",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Husitské války; výuka probíhala především v klášterních školách",
+        "Husitské války; důraz byl kladen hlavně na vojenskou přípravu",
+        "Husitské války",
+        "Husitské války; tento směr vznikl nejprve ve Francii"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "70"
+    },
+    {
+      "id": 71,
+      "sourceId": 71,
+      "q": "Kteří z trojice  se mohli osobně setkat?",
+      "answer": "Komenský a Locke",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Komenský a Locke",
+        "Komenský a Locke; důraz byl kladen hlavně na vojenskou přípravu",
+        "Komenský a Locke; tento směr vznikl nejprve ve Francii",
+        "Komenský a Locke; výuka probíhala především v klášterních školách"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "71"
+    },
+    {
+      "id": 72,
+      "sourceId": 72,
+      "q": "Co je pansofia a k čím měla podle Komenského prospět světu?",
+      "answer": "Vševěda, všenáprava\nZa pomocí vzdělání napravit svět po 30. leté válce (vzdělávat všechny obyvatele, vzdělaní obyvatelé nebudou chtít válčit)",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Vševěda, všenáprava\nZa pomocí vzdělání napravit svět po 33. leté válce (vzdělávat všechny obyvatele, vzdělaní obyvatelé nebudou chtít válčit)",
+        "Vševěda, všenáprava\nZa pomocí vzdělání napravit svět po 31. leté válce (vzdělávat všechny obyvatele, vzdělaní obyvatelé nebudou chtít válčit)",
+        "Vševěda, všenáprava\nZa pomocí vzdělání napravit svět po 28. leté válce (vzdělávat všechny obyvatele, vzdělaní obyvatelé nebudou chtít válčit)",
+        "Vševěda, všenáprava\nZa pomocí vzdělání napravit svět po 30. leté válce (vzdělávat všechny obyvatele, vzdělaní obyvatelé nebudou chtít válčit)"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "72"
+    },
+    {
+      "id": 73,
+      "sourceId": 73,
+      "q": "Který Komenského spis je věnován výhradně tělesné výchově?",
+      "answer": "Žádný, ale ve všech je nějaká zmínka",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Žádný, Didaktika magna",
+        "Žádný, ale ve všech je nějaká zmínka",
+        "Brána jazyků otevřená, ale ve všech je nějaká zmínka",
+        "Labyrint světa a ráj srdce, ale ve všech je nějaká zmínka"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "73"
+    },
+    {
+      "id": 74,
+      "sourceId": 74,
+      "q": "Jak široké vrstvy obyvatel chtěl vzdělávat a vychovávat Komenský?",
+      "answer": "Všechny vrstvy",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Všechny vrstvy; důraz byl kladen hlavně na vojenskou přípravu",
+        "Všechny vrstvy",
+        "Všechny vrstvy; tento směr vznikl nejprve ve Francii",
+        "Všechny vrstvy; výuka probíhala především v klášterních školách"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "74"
+    },
+    {
+      "id": 75,
+      "sourceId": 75,
+      "q": "Jmenujte alespoň tři Komenského díla.",
+      "answer": "Labyrint světa a ráj srdce, Didaktika magna, Všeobecná porada o nápravě věcí lidských, Brána jazyků otevřená, Orbis sensualium pictus",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Labyrint světa a ráj srdce, Didaktika magna, Všeobecná porada o nápravě věcí lidských, Brána jazyků otevřená, Orbis sensualium pictus",
+        "Orbis pictus, Didaktika magna, Všeobecná porada o nápravě věcí lidských, Brána jazyků otevřená, Orbis sensualium pictus",
+        "Labyrint světa a ráj srdce, Didaktika magna, Orbis pictus, Brána jazyků otevřená, Orbis sensualium pictus",
+        "Labyrint světa a ráj srdce, Orbis pictus, Všeobecná porada o nápravě věcí lidských, Brána jazyků otevřená, Orbis sensualium pictus"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "75"
+    },
+    {
+      "id": 76,
+      "sourceId": 76,
+      "q": "Na výchovu koho byl zaměřen Lockův pedagogický systém?",
+      "answer": "Výchova gentlemana, vyšší vrstvy",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Výchova gentlemana, vyšší vrstvy; tento směr vznikl nejprve ve Francii",
+        "Výchova gentlemana, vyšší vrstvy; výuka probíhala především v klášterních školách",
+        "Výchova gentlemana, vyšší vrstvy; důraz byl kladen hlavně na vojenskou přípravu",
+        "Výchova gentlemana, vyšší vrstvy"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "76"
+    },
+    {
+      "id": 77,
+      "sourceId": 77,
+      "q": "Kdo je autorem díla Emil, čili o výchově?",
+      "answer": "Jean Jacques Rousseau",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Jean Jacques Rousseau",
+        "François Rabelais",
+        "Jan Hus",
+        "John Locke"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "77"
+    },
+    {
+      "id": 78,
+      "sourceId": 78,
+      "q": "Co znamená termín filantropismus?",
+      "answer": "Filos = mít rád, antropos = člověk/ mít rád člověka",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Filos = mít rád, antropos = člověk/ mít rád člověka; tento směr vznikl nejprve ve Francii",
+        "Filos = mít rád, antropos = člověk/ mít rád člověka; důraz byl kladen hlavně na vojenskou přípravu",
+        "Filos = mít rád, antropos = člověk/ mít rád člověka",
+        "Filos = mít rád, antropos = člověk/ mít rád člověka; výuka probíhala především v klášterních školách"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "78"
+    },
+    {
+      "id": 79,
+      "sourceId": 79,
+      "q": "Kdo byl zakladatelem filantropismu v tělesné výchově a kde tento směr vývoje TK vznikl?",
+      "answer": "Johann Bernhard Basedow, v Desavě (soutok Labe a Mulde)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "François Rabelais, v Desavě (soutok Labe a Mulde)",
+        "Jan Amos Komenský, v Desavě (soutok Labe a Mulde)",
+        "Johann Bernhard Basedow, v Desavě (soutok Labe a Mulde)",
+        "Tomáš Akvinský, v Desavě (soutok Labe a Mulde)"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "79"
+    },
+    {
+      "id": 80,
+      "sourceId": 80,
+      "q": "Co obsahoval tzv. desavský pentathlon?",
+      "answer": "Běh, skok, šplh, nošení břemene, cviky rovnováhy",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Běh, skok, šplh, nošení břemene, cviky rovnováhy; tento směr vznikl nejprve ve Francii",
+        "Běh, skok, šplh, nošení břemene, cviky rovnováhy; výuka probíhala především v klášterních školách",
+        "Běh, skok, šplh, nošení břemene, cviky rovnováhy; důraz byl kladen hlavně na vojenskou přípravu",
+        "Běh, skok, šplh, nošení břemene, cviky rovnováhy"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "80"
+    },
+    {
+      "id": 81,
+      "sourceId": 81,
+      "q": "Které finantropisty v tělesné výchově znáte?",
+      "answer": "Johann Christian Gutsmuths, Johann Heinrich Pestalozzi",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Tomáš Akvinský, Johann Heinrich Pestalozzi",
+        "Johann Christian Gutsmuths, Johann Heinrich Pestalozzi",
+        "Johann Bernhard Basedow, Johann Heinrich Pestalozzi",
+        "Jean-Jacques Rousseau, Johann Heinrich Pestalozzi"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "81"
+    },
+    {
+      "id": 82,
+      "sourceId": 82,
+      "q": "V čem tkví hlavní přínos filantropistů k rozvoji tělesné výchovy?",
+      "answer": "Zavedli TV jako předmět ve školách, prosadili přirozená cvičení, snažili se TV vědecky odůvodnit",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Zavedli TV jako předmět ve školách, prosadili přirozená cvičení, snažili se TV vědecky odůvodnit",
+        "Jan Amos Komenský ve školách, prosadili přirozená cvičení, snažili se TV vědecky odůvodnit",
+        "Jan Hus ve školách, prosadili přirozená cvičení, snažili se TV vědecky odůvodnit",
+        "François Rabelais ve školách, prosadili přirozená cvičení, snažili se TV vědecky odůvodnit"
+      ],
+      "topic": "middle_ages",
+      "type": "single",
+      "displayId": "82"
+    },
+    {
+      "id": 83,
+      "sourceId": 83,
+      "q": "Jak byl rozdělen systém výchovy J. H. Pestalozziho?",
+      "answer": "Mravní, rozumová, tělesná",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Mravní, rozumová, tělesná",
+        "Mravní, rozumová, tělesná; hlavním cílem byla příprava na vojenskou službu",
+        "Mravní, rozumová, tělesná; organizaci zastřešoval stát",
+        "Mravní, rozumová, tělesná; působila pouze v Praze"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "83"
+    },
+    {
+      "id": 84,
+      "sourceId": 84,
+      "q": "Kdy a kde vznikl ?",
+      "answer": "1813, Švédsko",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1817, Švédsko",
+        "1815, Švédsko",
+        "1814, Švédsko",
+        "1813, Švédsko"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "84"
+    },
+    {
+      "id": 85,
+      "sourceId": 85,
+      "q": "Jak se celým jménem jmenoval zakladatel Lingova švédského tělovýchovného systému?",
+      "answer": "Pér Henrik Ling",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Jan Malýpetr",
+        "Pér Henrik Ling",
+        "Miroslav Tyrš",
+        "Karel Weigner"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "85"
+    },
+    {
+      "id": 86,
+      "sourceId": 86,
+      "q": "Co bylo smyslem vzniku Lingova švédského tělovýchovného systému?",
+      "answer": "Léčba pohybem (zdravotní gymnastika)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Léčba pohybem (zdravotní gymnastika)",
+        "Léčba pohybem (zdravotní gymnastika) – varianta C",
+        "Léčba pohybem (zdravotní gymnastika) – varianta B",
+        "Léčba pohybem (zdravotní atletika)"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "86"
+    },
+    {
+      "id": 87,
+      "sourceId": 87,
+      "q": "Proč byl  kritizován již v 19. stol. fyziology?",
+      "answer": "Říkali, že ty cviky nejsou zdravé, tak jak říká Ling, bu´d méně zdravé, nebo přímo opačný efekt",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Říkali, že ty cviky nejsou zdravé, tak jak říká Ling, bu´d méně zdravé, nebo přímo opačný efekt; působila pouze v Praze",
+        "Říkali, že ty cviky nejsou zdravé, tak jak říká Ling, bu´d méně zdravé, nebo přímo opačný efekt; organizaci zastřešoval stát",
+        "Říkali, že ty cviky nejsou zdravé, tak jak říká Ling, bu´d méně zdravé, nebo přímo opačný efekt",
+        "Říkali, že ty cviky nejsou zdravé, tak jak říká Ling, bu´d méně zdravé, nebo přímo opačný efekt; hlavním cílem byla příprava na vojenskou službu"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "87"
+    },
+    {
+      "id": 88,
+      "sourceId": 88,
+      "q": "Která nová nářadí přinesl tělesné kultuře ?",
+      "answer": "Švédská bedna, švédské lavičky, lana, ribstol (žebřiny)",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Švédská bedna, švédské lavičky, lana, ribstol (žebřiny); organizaci zastřešoval stát",
+        "Švédská bedna, švédské lavičky, lana, ribstol (žebřiny); hlavním cílem byla příprava na vojenskou službu",
+        "Švédská bedna, švédské lavičky, lana, ribstol (žebřiny); působila pouze v Praze",
+        "Švédská bedna, švédské lavičky, lana, ribstol (žebřiny)"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "88"
+    },
+    {
+      "id": 89,
+      "sourceId": 89,
+      "q": "Jmenujte alespoň čtyři pokračovatele P.H.Linga, jejichž zásluhou se švédský systém modernizoval.",
+      "answer": "Jan Hjalmar Ling (syn)\nLars Moritz Törngren, Jens Peter Lindhardt, Elin Falková – hry a sport\nElli Björgstenová – zakladatelka ženské švédské gymnastiky\nJosef Gottfried Thulin – nejvýznamější propagátor\nViktor Gustav Balck – výpravy za prapagací",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Josef Rössler-Ořovský (syn)\nLars Moritz Törngren, Jens Peter Lindhardt, Elin Falková – hry a sport\nElli Björgstenová – zakladatelka ženské švédské gymnastiky\nJosef Gottfried Thulin – nejvýznamější propagátor\nViktor Gustav Balck – výpravy za prapagací",
+        "Bedřich Šupčík (syn)\nLars Moritz Törngren, Jens Peter Lindhardt, Elin Falková – hry a sport\nElli Björgstenová – zakladatelka ženské švédské gymnastiky\nJosef Gottfried Thulin – nejvýznamější propagátor\nViktor Gustav Balck – výpravy za prapagací",
+        "Jan Hjalmar Ling (syn)\nLars Moritz Törngren, Jens Peter Lindhardt, Elin Falková – hry a sport\nElli Björgstenová – zakladatelka ženské švédské gymnastiky\nJosef Gottfried Thulin – nejvýznamější propagátor\nViktor Gustav Balck – výpravy za prapagací",
+        "Jindřich Fügner (syn)\nLars Moritz Törngren, Jens Peter Lindhardt, Elin Falková – hry a sport\nElli Björgstenová – zakladatelka ženské švédské gymnastiky\nJosef Gottfried Thulin – nejvýznamější propagátor\nViktor Gustav Balck – výpravy za prapagací"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "89"
+    },
+    {
+      "id": 90,
+      "sourceId": 90,
+      "q": "Co znamená zkratka ČASPV?",
+      "answer": "Česká asociace sportu pro všechny",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Česká asociace sportu pro všechny; hlavním cílem byla příprava na vojenskou službu",
+        "Česká asociace sportu pro všechny; působila pouze v Praze",
+        "Česká asociace sportu pro všechny; organizaci zastřešoval stát",
+        "Česká asociace sportu pro všechny"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "90"
+    },
+    {
+      "id": 91,
+      "sourceId": 91,
+      "q": "Kdy a proč vznikl německý turnérský systém?",
+      "answer": "Počátek 19. stol., prohra v napoleonských válkách, kvůli mizerné zdatnosti vojáků\nCíl pozvednout fyzickou zdatnost",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Počátek 17. stol., prohra v napoleonských válkách, kvůli mizerné zdatnosti vojáků\nCíl pozvednout fyzickou zdatnost",
+        "Počátek 19. stol., prohra v napoleonských válkách, kvůli mizerné zdatnosti vojáků\nCíl pozvednout fyzickou zdatnost",
+        "Počátek 22. stol., prohra v napoleonských válkách, kvůli mizerné zdatnosti vojáků\nCíl pozvednout fyzickou zdatnost",
+        "Počátek 20. stol., prohra v napoleonských válkách, kvůli mizerné zdatnosti vojáků\nCíl pozvednout fyzickou zdatnost"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "91"
+    },
+    {
+      "id": 92,
+      "sourceId": 92,
+      "q": "Kdo byl zakladatelem německého turnérského systému?",
+      "answer": "Friedrich Ludwig Jahn",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Friedrich Ludwig Jahn",
+        "Bedřich Šupčík",
+        "Jiří Guth-Jarkovský",
+        "Josef Rössler-Ořovský"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "92"
+    },
+    {
+      "id": 93,
+      "sourceId": 93,
+      "q": "Která nová nářadí přinesl Jahn-Eiselenův německý systém TV?",
+      "answer": "Hrazda, bradla, kruhy, žebříky",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Hrazda, bradla, kruhy, žebříky",
+        "Hrazda, bradla, kruhy, žebříky; hlavním cílem byla příprava na vojenskou službu",
+        "Hrazda, bradla, kruhy, žebříky; působila pouze v Praze",
+        "Hrazda, bradla, kruhy, žebříky; organizaci zastřešoval stát"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "93"
+    },
+    {
+      "id": 94,
+      "sourceId": 94,
+      "q": "Proč došlo k rozšíření turnérského hnutí do USA právě po roce 1848?",
+      "answer": "Hodně revolucionářů muselo emigrovat",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Hodně revolucionářů muselo emigrovat",
+        "Hodně revolucionářů muselo emigrovat; hlavním cílem byla příprava na vojenskou službu",
+        "Hodně revolucionářů muselo emigrovat; působila pouze v Praze",
+        "Hodně revolucionářů muselo emigrovat; organizaci zastřešoval stát"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "94"
+    },
+    {
+      "id": 95,
+      "sourceId": 95,
+      "q": "Proč se německý turnérský systém přesunul z veřejných prostranství do tělocvičen?",
+      "answer": "Turnérské hnutí bylo zakázáno, nemohli být na veřejnosti, „schovávali“ se do tělocvičen",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Turnérské hnutí bylo zakázáno, nemohli být na veřejnosti, „schovávali“ se do tělocvičen; organizaci zastřešoval stát",
+        "Turnérské hnutí bylo zakázáno, nemohli být na veřejnosti, „schovávali“ se do tělocvičen",
+        "Turnérské hnutí bylo zakázáno, nemohli být na veřejnosti, „schovávali“ se do tělocvičen; působila pouze v Praze",
+        "Turnérské hnutí bylo zakázáno, nemohli být na veřejnosti, „schovávali“ se do tělocvičen; hlavním cílem byla příprava na vojenskou službu"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "95"
+    },
+    {
+      "id": 96,
+      "sourceId": 96,
+      "q": "O co šlo ve sporu o bradla?",
+      "answer": "Jestli se řídit podle turnérského nebo švédského systému",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jestli se řídit podle turnérského nebo švédského systému; organizaci zastřešoval stát",
+        "Jestli se řídit podle turnérského nebo švédského systému; hlavním cílem byla příprava na vojenskou službu",
+        "Jestli se řídit podle turnérského nebo švédského systému",
+        "Jestli se řídit podle turnérského nebo švédského systému; působila pouze v Praze"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "96"
+    },
+    {
+      "id": 97,
+      "sourceId": 97,
+      "q": "Jakou funkci plnily turnérské spolky v Německu po 1. světové válce?",
+      "answer": "Polovojenské přípravky",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Polovojenské přípravky; hlavním cílem byla příprava na vojenskou službu",
+        "Polovojenské přípravky; organizaci zastřešoval stát",
+        "Polovojenské přípravky; působila pouze v Praze",
+        "Polovojenské přípravky"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "97"
+    },
+    {
+      "id": 98,
+      "sourceId": 98,
+      "q": "Vymezte termín sport.",
+      "answer": "Vymezená pravidla, diváci, organizace",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Vymezená pravidla, skok do dálky, organizace",
+        "hod diskem, diváci, organizace",
+        "Vymezená pravidla, diváci, organizace",
+        "Vymezená pravidla, diváci, veslování"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "98"
+    },
+    {
+      "id": 99,
+      "sourceId": 99,
+      "q": "Ve kterém století a ve které zemi vznikl tzv. moderní sport?",
+      "answer": "Anglie, 18. stol.",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Anglie, 21. stol.",
+        "Anglie, 18. stol.",
+        "Anglie, 16. stol.",
+        "Anglie, 19. stol."
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "99"
+    },
+    {
+      "id": 100,
+      "sourceId": 100,
+      "q": "Jaký sport se vyvinul ze sportu gentlemanského a jaký z patronátního?",
+      "answer": "Gentlemanský – amatérský\nPatronátní - profesionální",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Gentlemanský – amatérský\nPatronátní - profesionální",
+        "Gentlemanský – amatérský\nPatronátní - profesionální – varianta C",
+        "Gentlemanský – amatérský\nPatronátní - amatérský",
+        "Gentlemanský – profesionální\nPatronátní - profesionální"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "100"
+    },
+    {
+      "id": 101,
+      "sourceId": 101,
+      "q": "Jak se jmenuje nejstarší sportovní klub světa a kdy byl založen?",
+      "answer": "Jockey Club, 1750",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Jockey Club, 1754",
+        "Jockey Club, 1751",
+        "Jockey Club, 1752",
+        "Jockey Club, 1750"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "101"
+    },
+    {
+      "id": 102,
+      "sourceId": 102,
+      "q": "Co znamená pojem fair play?",
+      "answer": "Férový přístup ke hře",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Férový přístup ke hře; hlavním cílem byla příprava na vojenskou službu",
+        "Férový přístup ke hře",
+        "Férový přístup ke hře; působila pouze v Praze",
+        "Férový přístup ke hře; organizaci zastřešoval stát"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "102"
+    },
+    {
+      "id": 103,
+      "sourceId": 103,
+      "q": "Na které škole působil v 1. pol. 19. stol. Thomas Arnold?",
+      "answer": "Public school v Rugby",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Public school v Rugby; hlavním cílem byla příprava na vojenskou službu",
+        "Public school v Rugby; organizaci zastřešoval stát",
+        "Public school v Rugby; působila pouze v Praze",
+        "Public school v Rugby"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "103"
+    },
+    {
+      "id": 104,
+      "sourceId": 104,
+      "q": "Která národní sportovní federace je na světě nejstarší a kdy byla založena?",
+      "answer": "Football Association 1863",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Football Association 1867",
+        "Football Association 1863",
+        "Football Association 1865",
+        "Football Association 1864"
+      ],
+      "topic": "systems_sport",
+      "type": "single",
+      "displayId": "104"
+    },
+    {
+      "id": 105,
+      "sourceId": 105,
+      "q": "Která mezinárodní sportovní federace je na světě nejstarší a kdy byla založena?",
+      "answer": "Evropská federace gymnastiky 1881",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Evropská federace gymnastiky 1885",
+        "Evropská federace gymnastiky 1883",
+        "Evropská federace gymnastiky 1881",
+        "Evropská federace gymnastiky 1882"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "105"
+    },
+    {
+      "id": 106,
+      "sourceId": 106,
+      "q": "Ve kterém roce vznikl MOV?",
+      "answer": "1894",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1894",
+        "1895",
+        "1896",
+        "1898"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "106"
+    },
+    {
+      "id": 107,
+      "sourceId": 107,
+      "q": "Kdo byl otcem myšlenky vzniku novodobých OH?",
+      "answer": "Pierre de Coubertin",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jan Malýpetr",
+        "Emil Zátopek",
+        "Pierre de Coubertin",
+        "Jindřich Fügner"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "107"
+    },
+    {
+      "id": 108,
+      "sourceId": 108,
+      "q": "Proč nebyly ženy v 19. stol. přijímány do tělocvičných spolků s muži?",
+      "answer": "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Kvůli odporu ženaů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov",
+        "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov",
+        "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov – varianta C",
+        "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov – varianta B"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "108"
+    },
+    {
+      "id": 109,
+      "sourceId": 109,
+      "q": "Existovaly v 19. stol. tělovýchovné spolky, kde mohly ženy cvičit s muži – jaké?",
+      "answer": "Turnérské spolky",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Turnérské spolky; organizaci zastřešoval stát",
+        "Turnérské spolky",
+        "Turnérské spolky; působila pouze v Praze",
+        "Turnérské spolky; hlavním cílem byla příprava na vojenskou službu"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "109"
+    },
+    {
+      "id": 110,
+      "sourceId": 110,
+      "q": "Na kterých novodobých OH poprvé startovaly ženy?",
+      "answer": "1900 OH v Paříži",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1900 OH v Paříži",
+        "1902 OH v Paříži",
+        "1901 OH v Paříži",
+        "1904 OH v Paříži"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "110"
+    },
+    {
+      "id": 111,
+      "sourceId": 111,
+      "q": "Kdy vznikla Mezinárodní federace ženských sportů?",
+      "answer": "1921",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1921",
+        "1925",
+        "1923",
+        "1922"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "111"
+    },
+    {
+      "id": 112,
+      "sourceId": 112,
+      "q": "Kdy byly pořádány Ženské světové hry?",
+      "answer": "1922(Paříž), 1926, 1930(Praha), 1934",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1922(Paříž), 1926, 1930(Praha), 1935",
+        "1922(Paříž), 1926, 1930(Praha), 1936",
+        "1922(Paříž), 1926, 1930(Praha), 1938",
+        "1922(Paříž), 1926, 1930(Praha), 1934"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "112"
+    },
+    {
+      "id": 113,
+      "sourceId": 113,
+      "q": "Proč zanikly Ženské světové hry?",
+      "answer": "Protože ženských disciplín a sportu na normálních OH na tolik přibylo že začal postrádat smysl pořádat si vlastní akci",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Protože ženských disciplín a sportu na normálních OH na tolik přibylo že začal postrádat smysl pořádat si vlastní akci; organizaci zastřešoval stát",
+        "Protože ženských disciplín a sportu na normálních OH na tolik přibylo že začal postrádat smysl pořádat si vlastní akci; působila pouze v Praze",
+        "Protože ženských disciplín a sportu na normálních OH na tolik přibylo že začal postrádat smysl pořádat si vlastní akci; hlavním cílem byla příprava na vojenskou službu",
+        "Protože ženských disciplín a sportu na normálních OH na tolik přibylo že začal postrádat smysl pořádat si vlastní akci"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "113"
+    },
+    {
+      "id": 114,
+      "sourceId": 114,
+      "q": "Kdo založil woodcraft a kde hledal inspiraci?",
+      "answer": "Ernest Thompson Seton\nInspiraci hledal u Indiánů",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Ernest Thompson Seton\nInspiraci hledal u Indiánů",
+        "Miroslav Tyrš hledal u Indiánů",
+        "Karel Weigner hledal u Indiánů",
+        "Jiří Guth-Jarkovský hledal u Indiánů"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "114"
+    },
+    {
+      "id": 115,
+      "sourceId": 115,
+      "q": "Kdo založil skauting a kde hledal inspiraci?",
+      "answer": "Robert Baden – Powell\nInspiraci hledal v Burské Válce",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Emil Zátopek – Powell\nInspiraci hledal v Burské Válce",
+        "Robert Baden – Powell\nInspiraci hledal v Burské Válce",
+        "Jan Malýpetr – Powell\nInspiraci hledal v Burské Válce",
+        "Jindřich Fügner – Powell\nInspiraci hledal v Burské Válce"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "115"
+    },
+    {
+      "id": 116,
+      "sourceId": 116,
+      "q": "Co je jamboree?",
+      "answer": "Celo světové setkání skautů (první bylo v 1920)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Celo světové setkání skautů (první bylo v 1920)",
+        "Celo světové setkání skautů (první bylo v 1924)",
+        "Celo světové setkání skautů (první bylo v 1922)",
+        "Celo světové setkání skautů (první bylo v 1921)"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "116"
+    },
+    {
+      "id": 117,
+      "sourceId": 117,
+      "q": "Kolik skautů bychom dnes ve světě našli?",
+      "answer": "Dnes ve 200 státech 40 milionů skautů (40 000 000)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Dnes ve 200 státech 40 milionů skautů (40 000 1)",
+        "Dnes ve 200 státech 40 milionů skautů (40 000 2)",
+        "Dnes ve 200 státech 40 milionů skautů (40 000 000)",
+        "Dnes ve 200 státech 40 milionů skautů (40 000 3)"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "117"
+    },
+    {
+      "id": 118,
+      "sourceId": 118,
+      "q": "Kdy a kde byla založena YMCA a co tato zkratka znamená?",
+      "answer": "Vznik 1855 v Londýně (možná 1844 je na netu)\nYMCA (Young Men´s Christian Association - tedy Křesťanské sdružení mladých lidí)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Vznik 1855 v Londýně (možná 1845 je na netu)\nYMCA (Young Men´s Christian Association - tedy Křesťanské sdružení mladých lidí)",
+        "Vznik 1855 v Londýně (možná 1846 je na netu)\nYMCA (Young Men´s Christian Association - tedy Křesťanské sdružení mladých lidí)",
+        "Vznik 1855 v Londýně (možná 1844 je na netu)\nYMCA (Young Men´s Christian Association - tedy Křesťanské sdružení mladých lidí)",
+        "Vznik 1855 v Londýně (možná 1848 je na netu)\nYMCA (Young Men´s Christian Association - tedy Křesťanské sdružení mladých lidí)"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "118"
+    },
+    {
+      "id": 119,
+      "sourceId": 119,
+      "q": "Které sporty z USA pomohla YMCA rozhodujícím způsobem rozšířit do Evropy?",
+      "answer": "Volejbal, Basketbal, Basseball",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "šerm, Basketbal, Basseball",
+        "Volejbal, zápas, Basseball",
+        "Volejbal, Basketbal, běh",
+        "Volejbal, Basketbal, Basseball"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "119"
+    },
+    {
+      "id": 120,
+      "sourceId": 120,
+      "q": "Kde vznikly tzv. přirozené tělovýchovné směry a co je jejich podstatou?",
+      "answer": "Ve Francii\nDůraz na jednoduchost a přirozenost cviků",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Ve Francii\nDůraz na jednoduchost a přirozenost cviků",
+        "Miroslav Tyrš jednoduchost a přirozenost cviků",
+        "Emil Zátopek jednoduchost a přirozenost cviků",
+        "Jan Malýpetr jednoduchost a přirozenost cviků"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "120"
+    },
+    {
+      "id": 121,
+      "sourceId": 121,
+      "q": "Jmenuj alespoň dva představitele tzv. přirozených tělovýchovných směrů.",
+      "answer": "Georges Demény, Georges Hébert, Petr Francevič Lesgaft",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Jindřich Fügner, Georges Hébert, Petr Francevič Lesgaft",
+        "Georges Demény, Georges Hébert, Petr Francevič Lesgaft",
+        "Josef Rössler-Ořovský, Georges Hébert, Petr Francevič Lesgaft",
+        "Bedřich Šupčík, Georges Hébert, Petr Francevič Lesgaft"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "121"
+    },
+    {
+      "id": 122,
+      "sourceId": 122,
+      "q": "Kdy vznikají v Evropě první tělovýchovné vysoké školy, výzkumné ústavy, muzea tělesné kultury…?",
+      "answer": "20.léta 20.století Meziválečné období",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "20.léta 20.století Meziválečné období",
+        "20.léta 21.století Meziválečné období",
+        "20.léta 23.století Meziválečné období",
+        "20.léta 18.století Meziválečné období"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "122"
+    },
+    {
+      "id": 123,
+      "sourceId": 123,
+      "q": "Který stát a kdy zavedl na státní školy jako první TV coby povinný vyučovací předmět?",
+      "answer": "Dánsko 1814\nTělesná výchova (povinně)",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Dánsko 1815\nTělesná výchova (povinně)",
+        "Dánsko 1814\nTělesná výchova (povinně)",
+        "Dánsko 1818\nTělesná výchova (povinně)",
+        "Dánsko 1816\nTělesná výchova (povinně)"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "123"
+    },
+    {
+      "id": 124,
+      "sourceId": 124,
+      "q": "Jak se v 19. stol. projevoval Herbartismus v TV?",
+      "answer": "Herbatismus je pedagogika založena na tom že ve škole musí být úplná kázeň a prvky tělesné výchovy se používali k utužení kázně pouze (například vyrušuješ udělej 10 dřepu a sedni si zase)",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Herbatismus je pedagogika založena na tom že ve škole musí být úplná kázeň a prvky tělesné výchovy se používali k utužení kázně pouze (například vyrušuješ udělej 8 dřepu a sedni si zase)",
+        "Herbatismus je pedagogika založena na tom že ve škole musí být úplná kázeň a prvky tělesné výchovy se používali k utužení kázně pouze (například vyrušuješ udělej 11 dřepu a sedni si zase)",
+        "Herbatismus je pedagogika založena na tom že ve škole musí být úplná kázeň a prvky tělesné výchovy se používali k utužení kázně pouze (například vyrušuješ udělej 13 dřepu a sedni si zase)",
+        "Herbatismus je pedagogika založena na tom že ve škole musí být úplná kázeň a prvky tělesné výchovy se používali k utužení kázně pouze (například vyrušuješ udělej 10 dřepu a sedni si zase)"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "124"
+    },
+    {
+      "id": 125,
+      "sourceId": 125,
+      "q": "Kdo byl tvůrcem Novorakouské školy?",
+      "answer": "Gaulhofer a Streicherová",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Karel Weigner",
+        "Miroslav Tyrš",
+        "Jan Malýpetr",
+        "Gaulhofer a Streicherová"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "125"
+    },
+    {
+      "id": 126,
+      "sourceId": 126,
+      "q": "Kdy byla v Českých zemích zavedena TV povinně do obecných a měšťanských škol?",
+      "answer": "1869",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1869",
+        "1870",
+        "1873",
+        "1871"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "126"
+    },
+    {
+      "id": 127,
+      "sourceId": 127,
+      "q": "Odkdy jsou pořádány Světové univerziády?",
+      "answer": "1957",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1958",
+        "1961",
+        "1959",
+        "1957"
+      ],
+      "topic": "olympic_world",
+      "type": "single",
+      "displayId": "127"
+    },
+    {
+      "id": 128,
+      "sourceId": 128,
+      "q": "Která etnika žila na našem území před příchodem Slovanů?",
+      "answer": "Keltové, Germáni",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Slované, Germáni",
+        "Keltové, Germáni",
+        "Dákové, Germáni",
+        "Keltové, Hunové"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "128"
+    },
+    {
+      "id": 129,
+      "sourceId": 129,
+      "q": "Jak se jmenoval první státní útvar, který vznikl na našem území a ve kterém to bylo století?",
+      "answer": "Marobudova říše, 1. stol. n.l.",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Marobudova říše, 2. stol. n.l.",
+        "Marobudova říše, 4. stol. n.l.",
+        "Marobudova říše, 3. stol. n.l.",
+        "Marobudova říše, 1. stol. n.l."
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "129"
+    },
+    {
+      "id": 130,
+      "sourceId": 130,
+      "q": "Jak se jmenoval první slovanský státní útvar, který vznikl na našem území a ve kterém to bylo století?",
+      "answer": "Sámova říše, 7. stol. n.l.",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Sámova říše, 8. stol. n.l.",
+        "Sámova říše, 7. stol. n.l.",
+        "Sámova říše, 9. stol. n.l.",
+        "Sámova říše, 10. stol. n.l."
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "130"
+    },
+    {
+      "id": 131,
+      "sourceId": 131,
+      "q": "Vyjmenujte v chronologickém pořadí hlavní panovnické dynastie, které v našich zemích vládly.",
+      "answer": "Přemyslovci, Lucemburkové, Jagellonci, Habsburkové",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Přemyslovci, Lucemburkové, Vítkovci, Habsburkové",
+        "Vítkovci, Lucemburkové, Jagellonci, Habsburkové",
+        "Přemyslovci, Vítkovci, Jagellonci, Habsburkové",
+        "Přemyslovci, Lucemburkové, Jagellonci, Habsburkové"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "131"
+    },
+    {
+      "id": 132,
+      "sourceId": 132,
+      "q": "Kdy a kde vznikla v českých zemích první univerzita?",
+      "answer": "1348, Praha, UK",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1352, Praha, UK",
+        "1350, Praha, UK",
+        "1349, Praha, UK",
+        "1348, Praha, UK"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "132"
+    },
+    {
+      "id": 133,
+      "sourceId": 133,
+      "q": "Kdy se u nás začaly pořádat rytířské turnaje?",
+      "answer": "12.století asi ?",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "15.století asi ?",
+        "12.století asi ?",
+        "13.století asi ?",
+        "10.století asi ?"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "133"
+    },
+    {
+      "id": 134,
+      "sourceId": 134,
+      "q": "Co byly regimenty zdraví?",
+      "answer": "Návody jak zdravě žít a pečovat o své tělo",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Návody jak zdravě žít a pečovat o své tělo; organizaci zastřešoval stát",
+        "Návody jak zdravě žít a pečovat o své tělo; hlavním cílem byla příprava na vojenskou službu",
+        "Návody jak zdravě žít a pečovat o své tělo; působila pouze v Praze",
+        "Návody jak zdravě žít a pečovat o své tělo"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "134"
+    },
+    {
+      "id": 135,
+      "sourceId": 135,
+      "q": "Který pedagog znovuobjevil pro českou tělesnou kulturu kalokagáthii?",
+      "answer": "J. A. Komenský",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jiří Guth-Jarkovský",
+        "Karel Weigner",
+        "J. A. Komenský",
+        "Bedřich Šupčík"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "135"
+    },
+    {
+      "id": 136,
+      "sourceId": 136,
+      "q": "Kdo, kdy a kde provedl v našich zemích první veřejnou pitvu?",
+      "answer": "Jan Jessenius, v Praze, 1600",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Jan Jessenius, v Praze, 1600",
+        "Jan Jessenius, v Praze, 1602",
+        "Jan Jessenius, v Praze, 1604",
+        "Jan Jessenius, v Praze, 1601"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "136"
+    },
+    {
+      "id": 137,
+      "sourceId": 137,
+      "q": "Kdy a kde byla založena Strakova akademie a jaký úřad tam dnes sídlí?",
+      "answer": "Sídlo vlády ČR, Praha, 1710",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Sídlo vlády ČR, Praha, 1714",
+        "Sídlo vlády ČR, Praha, 1712",
+        "Sídlo vlády ČR, Praha, 1711",
+        "Sídlo vlády ČR, Praha, 1710"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "137"
+    },
+    {
+      "id": 138,
+      "sourceId": 138,
+      "q": "Kdy byla u nás zavedena povinná školní docházka?",
+      "answer": "6.Prosince.1774 Marie Terezie 1869",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "6.Prosince.1774 Marie Terezie 1869",
+        "6.Prosince.1774 Marie Terezie 1870",
+        "6.Prosince.1774 Marie Terezie 1871",
+        "6.Prosince.1774 Marie Terezie 1873"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "138"
+    },
+    {
+      "id": 139,
+      "sourceId": 139,
+      "q": "Které reformy Marie Terezie a Josefa II. pomohly rozvoji TK u nás?",
+      "answer": "Zrušení jezuitského řádu, jazyk lidu ve školách, povinná školní docházka",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Zrušení jezuitského řádu, jazyk lidu ve školách, povinná školní docházka",
+        "Zrušení jezuitského řádu, jazyk lidu ve školách, povinná školní docházka; hlavním cílem byla příprava na vojenskou službu",
+        "Zrušení jezuitského řádu, jazyk lidu ve školách, povinná školní docházka; působila pouze v Praze",
+        "Zrušení jezuitského řádu, jazyk lidu ve školách, povinná školní docházka; organizaci zastřešoval stát"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "139"
+    },
+    {
+      "id": 140,
+      "sourceId": 140,
+      "q": "Jak se jmenoval nejstarší soukromý ústav u nás, kdy vznikl a podle jakého systému tělesné kultury se tam cvičilo?",
+      "answer": "Hirschův (ortopedický) ústav, 1839, podle Lingova systému",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Hirschův (ortopedický) ústav, 1840, podle Lingova systému",
+        "Hirschův (ortopedický) ústav, 1843, podle Lingova systému",
+        "Hirschův (ortopedický) ústav, 1839, podle Lingova systému",
+        "Hirschův (ortopedický) ústav, 1841, podle Lingova systému"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "140"
+    },
+    {
+      "id": 141,
+      "sourceId": 141,
+      "q": "Jak se jmenoval muž, který je považován za prvního českého učitele TV?",
+      "answer": "Jan Malýpetr",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Karel Weigner",
+        "Jan Malýpetr",
+        "Jindřich Fügner",
+        "Miroslav Tyrš"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "141"
+    },
+    {
+      "id": 142,
+      "sourceId": 142,
+      "q": "Které národy žily před 1. světovou válkou v Rakousku-Uhersku?",
+      "answer": "Němci, Maďaři, Češi, Poláci, Ukrajinci, Rusíni, Rumuni, Chorvati, Slováci, Srbové, Slovinci, Italové, Židé",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Němci, Maďaři, Češi, Poláci, Ukrajinci, Rusíni, Rumuni, Chorvati, Slováci, Srbové, Slovinci, Italové, Židé; hlavním cílem byla příprava na vojenskou službu",
+        "Němci, Maďaři, Češi, Poláci, Ukrajinci, Rusíni, Rumuni, Chorvati, Slováci, Srbové, Slovinci, Italové, Židé",
+        "Němci, Maďaři, Češi, Poláci, Ukrajinci, Rusíni, Rumuni, Chorvati, Slováci, Srbové, Slovinci, Italové, Židé; působila pouze v Praze",
+        "Němci, Maďaři, Češi, Poláci, Ukrajinci, Rusíni, Rumuni, Chorvati, Slováci, Srbové, Slovinci, Italové, Židé; organizaci zastřešoval stát"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "142"
+    },
+    {
+      "id": 143,
+      "sourceId": 143,
+      "q": "Kdy se z Rakouského císařství stalo Rakouko-Uhersko?",
+      "answer": "1867",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1868",
+        "1869",
+        "1871",
+        "1867"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "143"
+    },
+    {
+      "id": 144,
+      "sourceId": 144,
+      "q": "Časově vymezte 1. světovou válku.",
+      "answer": "1914-1918",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1914-1918",
+        "1915-1918",
+        "1916-1918",
+        "1918-1918"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "144"
+    },
+    {
+      "id": 145,
+      "sourceId": 145,
+      "q": "Které země byly součástí Československa v době jeho vzniku a kdy ke vzniku tohoto státu došlo?",
+      "answer": "Česko, Slovensko, Podkarpatská Rus 1918",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Česko, Slovensko, Podkarpatská Rus 1922",
+        "Česko, Slovensko, Podkarpatská Rus 1918",
+        "Česko, Slovensko, Podkarpatská Rus 1920",
+        "Česko, Slovensko, Podkarpatská Rus 1919"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "145"
+    },
+    {
+      "id": 146,
+      "sourceId": 146,
+      "q": "Jak se jmenoval první tělocvičný spolek, který u nás vznikl?",
+      "answer": "Pragger Männer Turnverein",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Miroslav Tyrš",
+        "Jiří Guth-Jarkovský",
+        "Karel Weigner",
+        "Pragger Männer Turnverein"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "146"
+    },
+    {
+      "id": 147,
+      "sourceId": 147,
+      "q": "Jak se jmenuje první český tělocvičný spolek, kdy a kde vznikl a kdo byli jeho zakladatelé?",
+      "answer": "Sokol, 16. 2. 1862, Praha, Miroslav Tyrš, Jindřich Fügner",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Sokol, 16. 2. 1864, Praha, Miroslav Tyrš, Jindřich Fügner",
+        "Sokol, 16. 2. 1866, Praha, Miroslav Tyrš, Jindřich Fügner",
+        "Sokol, 16. 2. 1863, Praha, Miroslav Tyrš, Jindřich Fügner",
+        "Sokol, 16. 2. 1862, Praha, Miroslav Tyrš, Jindřich Fügner"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "147"
+    },
+    {
+      "id": 148,
+      "sourceId": 148,
+      "q": "Prostředky kterých sportů byly původně základem cvičení v Sokole?",
+      "answer": "Gymnastika, atletika, turistika, postupně další",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Gymnastika, atletika, turistika, postupně další",
+        "Gymnastika, atletika, turistika, postupně další – varianta B",
+        "Gymnastika, atletika, turistika, postupně další – varianta C",
+        "Gymnastika, gymnastika, turistika, postupně další"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "148"
+    },
+    {
+      "id": 149,
+      "sourceId": 149,
+      "q": "Pojmenujte sokolské zásady.",
+      "answer": "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů – varianta C",
+        "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů – varianta B",
+        "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů",
+        "Síla, ženanost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "149"
+    },
+    {
+      "id": 150,
+      "sourceId": 150,
+      "q": "Kdy se konal 1. všesokolský slet?",
+      "answer": "1882",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1886",
+        "1883",
+        "1884",
+        "1882"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "150"
+    },
+    {
+      "id": 151,
+      "sourceId": 151,
+      "q": "Jak se jmenoval a kdy vznikl první ženský tělocvičný spolek u nás?",
+      "answer": "Tělocvičný spolek paní a dívek pražských, 1869",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Tělocvičný spolek paní a dívek pražských, 1873",
+        "Tělocvičný spolek paní a dívek pražských, 1870",
+        "Tělocvičný spolek paní a dívek pražských, 1869",
+        "Tělocvičný spolek paní a dívek pražských, 1871"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "151"
+    },
+    {
+      "id": 152,
+      "sourceId": 152,
+      "q": "Co znamená zkratka DTJ?",
+      "answer": "Dělnické tělovýchovné jednoty",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Dělnické tělovýchovné jednoty; hlavním cílem byla příprava na vojenskou službu",
+        "Dělnické tělovýchovné jednoty",
+        "Dělnické tělovýchovné jednoty; působila pouze v Praze",
+        "Dělnické tělovýchovné jednoty; organizaci zastřešoval stát"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "152"
+    },
+    {
+      "id": 153,
+      "sourceId": 153,
+      "q": "Jak se jmenuje česká katolická tělovýchovná organizace?",
+      "answer": "Orel",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Orel – varianta B",
+        "Orel – varianta C",
+        "Orel",
+        "Sokol"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "153"
+    },
+    {
+      "id": 154,
+      "sourceId": 154,
+      "q": "Kdy vznikl a jak se jmenoval první český sportovní klub?",
+      "answer": "Český klub veslařský a bruslařský, 1875",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Český klub veslařský a bruslařský, 1879",
+        "Český klub veslařský a bruslařský, 1876",
+        "Český klub veslařský a bruslařský, 1877",
+        "Český klub veslařský a bruslařský, 1875"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "154"
+    },
+    {
+      "id": 155,
+      "sourceId": 155,
+      "q": "Kdy vznikl a jak se jmenoval první český sportovní svaz?",
+      "answer": "Česká ústřední jednota velocipedistů, 1884",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Česká ústřední jednota velocipedistů, 1884",
+        "Česká ústřední jednota velocipedistů, 1888",
+        "Česká ústřední jednota velocipedistů, 1885",
+        "Česká ústřední jednota velocipedistů, 1886"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "155"
+    },
+    {
+      "id": 156,
+      "sourceId": 156,
+      "q": "Kdy a kde vznikl ČOV a kdo byl jeho prvním předsedou?",
+      "answer": "1899, Praha, Jiří Stanislav Guth Jarkovský",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1900, Praha, Jiří Stanislav Guth Jarkovský",
+        "1901, Praha, Jiří Stanislav Guth Jarkovský",
+        "1903, Praha, Jiří Stanislav Guth Jarkovský",
+        "1899, Praha, Jiří Stanislav Guth Jarkovský"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "156"
+    },
+    {
+      "id": 157,
+      "sourceId": 157,
+      "q": "Co znamenala zkratka ČAAU, kdy tato organizace vznikla?",
+      "answer": "Česká amatérská atletická unie, 1897",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Česká amatérská atletická unie, 1899",
+        "Česká amatérská atletická unie, 1901",
+        "Česká amatérská atletická unie, 1897",
+        "Česká amatérská atletická unie, 1898"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "157"
+    },
+    {
+      "id": 158,
+      "sourceId": 158,
+      "q": "Jak se jmenoval zakladatel Junáka?",
+      "answer": "Antonín Benjamín Svojsík",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Josef Rössler-Ořovský",
+        "Emil Zátopek",
+        "Antonín Benjamín Svojsík",
+        "Jindřich Fügner"
+      ],
+      "topic": "czech_history",
+      "type": "single",
+      "displayId": "158"
+    },
+    {
+      "id": 159,
+      "sourceId": 159,
+      "q": "Kdy vzniklo Československo?",
+      "answer": "28. 10. 1918",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "28. 10. 1920",
+        "28. 10. 1918",
+        "28. 10. 1922",
+        "28. 10. 1919"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "159"
+    },
+    {
+      "id": 160,
+      "sourceId": 160,
+      "q": "Co byl Čechoslovakismus?",
+      "answer": "Češi a Slováci jako jeden národ 1",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Češi a Slováci jako jeden národ 1",
+        "Češi a Slováci jako jeden národ 4",
+        "Češi a Slováci jako jeden národ 2",
+        "Češi a Slováci jako jeden národ 3"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "160"
+    },
+    {
+      "id": 161,
+      "sourceId": 161,
+      "q": "Kdo byl prvním prezidentem Československa?",
+      "answer": "T. G. Masaryk",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "T. G. Masaryk",
+        "Josef Rössler-Ořovský",
+        "Jindřich Fügner",
+        "Bedřich Šupčík"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "161"
+    },
+    {
+      "id": 162,
+      "sourceId": 162,
+      "q": "Kolik bylo ve dvacátých letech v Československu Němců?",
+      "answer": "23%",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "21%",
+        "23%",
+        "24%",
+        "26%"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "162"
+    },
+    {
+      "id": 163,
+      "sourceId": 163,
+      "q": "Kdy přišlo Československo o Sudety?",
+      "answer": "Září 1938",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Září 1939",
+        "Září 1940",
+        "Září 1942",
+        "Září 1938"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "163"
+    },
+    {
+      "id": 164,
+      "sourceId": 164,
+      "q": "Kdy byla vytvořena poprvé samostatná Slovenská republika?",
+      "answer": "14. 3. 1939",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "14. 3. 1941",
+        "14. 3. 1939",
+        "14. 3. 1940",
+        "14. 3. 1943"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "164"
+    },
+    {
+      "id": 165,
+      "sourceId": 165,
+      "q": "Kdy vznikl Protektorát Čechy a Morava?",
+      "answer": "15. 3. 1939",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "15. 3. 1943",
+        "15. 3. 1941",
+        "15. 3. 1939",
+        "15. 3. 1940"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "165"
+    },
+    {
+      "id": 166,
+      "sourceId": 166,
+      "q": "Kdo měl na starosti vytvoření první koncepce rozvoje tělesné kultury v Československu?",
+      "answer": "Karel Weigner",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Emil Zátopek",
+        "Josef Rössler-Ořovský",
+        "Karel Weigner",
+        "Jindřich Fügner"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "166"
+    },
+    {
+      "id": 167,
+      "sourceId": 167,
+      "q": "Kolik hodin TV měli v meziválečném Československu žáci na základních a středních školách?",
+      "answer": "2 hodiny týdně na základních, na středních středoškolské sportovní hry při sletech",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "4 hodiny týdně na základních, na středních středoškolské sportovní hry při sletech",
+        "2 hodiny týdně na základních, na středních středoškolské sportovní hry při sletech",
+        "3 hodiny týdně na základních, na středních středoškolské sportovní hry při sletech",
+        "5 hodiny týdně na základních, na středních středoškolské sportovní hry při sletech"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "167"
+    },
+    {
+      "id": 168,
+      "sourceId": 168,
+      "q": "Co byly tzv. Tyršovy osnovy?",
+      "answer": "Osnovy pro TV (organizace TV)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Osnovy pro TV (organizace TV)",
+        "Osnovy pro TV (organizace TV); působila pouze v Praze",
+        "Osnovy pro TV (organizace TV); organizaci zastřešoval stát",
+        "Osnovy pro TV (organizace TV); hlavním cílem byla příprava na vojenskou službu"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "168"
+    },
+    {
+      "id": 169,
+      "sourceId": 169,
+      "q": "Jak se jmenovala organizace, která v meziválečném Československu pořádala Středoškolské sportovní hry?",
+      "answer": "V přiloženém materiálu není odpověď uvedena.",
+      "hasAnswer": false,
+      "options": [],
+      "correct": [],
+      "type": "open",
+      "topic": "first_republic",
+      "displayId": "169"
+    },
+    {
+      "id": 170,
+      "sourceId": 170,
+      "q": "Které čtyři tělovýchovné spolky byly v meziválečném Československu nejvýznamnější?",
+      "answer": "Československá obec sokolská (Sokol), Československý Orel, Svaz dělnických tělovýchovných jednot, Německý svaz turnérů v Československu",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Miroslav Tyrš (Sokol), Československý Orel, Svaz dělnických tělovýchovných jednot, Německý svaz turnérů v Československu",
+        "Karel Weigner (Sokol), Československý Orel, Svaz dělnických tělovýchovných jednot, Německý svaz turnérů v Československu",
+        "Československá obec sokolská (Sokol), Československý Orel, Svaz dělnických tělovýchovných jednot, Německý svaz turnérů v Československu",
+        "Jiří Guth-Jarkovský (Sokol), Československý Orel, Svaz dělnických tělovýchovných jednot, Německý svaz turnérů v Československu"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "170"
+    },
+    {
+      "id": 171,
+      "sourceId": 171,
+      "q": "Kolik členů měl přibližně Sokol ve 30. letech 20. století?",
+      "answer": "800 000",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "800 3",
+        "800 2",
+        "800 1",
+        "800 000"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "171"
+    },
+    {
+      "id": 172,
+      "sourceId": 172,
+      "q": "Čím se lišili členové SDTJ a FDTJ?",
+      "answer": "V přiloženém materiálu není odpověď uvedena.",
+      "hasAnswer": false,
+      "options": [],
+      "correct": [],
+      "type": "open",
+      "topic": "first_republic",
+      "displayId": "172"
+    },
+    {
+      "id": 173,
+      "sourceId": 173,
+      "q": "Které sporty byly v meziválečném Československu v evropském kontextu špičkové?",
+      "answer": "Fotbal, hokej, stolní tenis, kanoistika, gymnastika, někteří jednotlivci",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Fotbal, hokej, stolní tenis, kanoistika, atletika, někteří jednotlivci",
+        "Fotbal, fotbal, stolní tenis, kanoistika, gymnastika, někteří jednotlivci",
+        "Fotbal, hokej, stolní tenis, kanoistika, gymnastika, někteří jednotlivci",
+        "Fotbal, hokej, stolní tenis, kanoistika, gymnastika, někteří jednotlivci – varianta C"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "173"
+    },
+    {
+      "id": 174,
+      "sourceId": 174,
+      "q": "Který náš sportovec získal jako první na OH zlatou medaili (kdy, kde, v jaké disciplíně)?",
+      "answer": "Bedřich Šupčík, 1924 (Paříž), šplh SOKOL",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Bedřich Šupčík, 1924 (Paříž), šplh SOKOL",
+        "Bedřich Šupčík, 1926 (Paříž), šplh SOKOL",
+        "Bedřich Šupčík, 1925 (Paříž), šplh SOKOL",
+        "Bedřich Šupčík, 1928 (Paříž), šplh SOKOL"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "174"
+    },
+    {
+      "id": 175,
+      "sourceId": 175,
+      "q": "Co zásadního z hlediska dějin olympismu se stalo na Olympijském kongresu v Praze 1925?",
+      "answer": "Prohlásil Týden zimních sportů za 1. zimní olympijské hry",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Prohlásil Týden zimních sportů za 1. zimní olympijské hry",
+        "Prohlásil Týden zimních sportů za 4. zimní olympijské hry",
+        "Prohlásil Týden zimních sportů za 3. zimní olympijské hry",
+        "Prohlásil Týden zimních sportů za 2. zimní olympijské hry"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "175"
+    },
+    {
+      "id": 176,
+      "sourceId": 176,
+      "q": "Která organizace začala na našich horách s organizováním záchranné služby?",
+      "answer": "Klub československých turistů",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Klub československých turistů",
+        "Miroslav Tyrš",
+        "Emil Zátopek",
+        "Jan Malýpetr"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "176"
+    },
+    {
+      "id": 177,
+      "sourceId": 177,
+      "q": "Jak se v meziválečném Československu lišil skauting a tramping?",
+      "answer": "Skauting = organizovaný, tramping = bez organizace",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Skauting = organizovaný, tramping = bez organizace; organizaci zastřešoval stát",
+        "Skauting = organizovaný, tramping = bez organizace; hlavním cílem byla příprava na vojenskou službu",
+        "Skauting = organizovaný, tramping = bez organizace",
+        "Skauting = organizovaný, tramping = bez organizace; působila pouze v Praze"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "177"
+    },
+    {
+      "id": 178,
+      "sourceId": 178,
+      "q": "Časově vymezte trvání Protektorátu Čechy a Morava.",
+      "answer": "15. 3. 1939 – 8. 5. 1945",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "18. 3. 1939 – 8. 5. 1945",
+        "13. 3. 1939 – 8. 5. 1945",
+        "16. 3. 1939 – 8. 5. 1945",
+        "15. 3. 1939 – 8. 5. 1945"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "178"
+    },
+    {
+      "id": 179,
+      "sourceId": 179,
+      "q": "Na jakém území byl zřízen Protektorát Čechy a Morava?",
+      "answer": "Zbytek Čech a Moravy a kousek Slezska",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jindřich Fügner a kousek Slezska",
+        "Emil Zátopek a kousek Slezska",
+        "Zbytek Čech a Moravy a kousek Slezska",
+        "Jan Malýpetr a kousek Slezska"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "179"
+    },
+    {
+      "id": 180,
+      "sourceId": 180,
+      "q": "Která z následujících institucí chyběla v Protektorátu Čechy a Morava – prezident, vláda, vojsko, parlament?",
+      "answer": "Parlament",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Parlament; hlavním cílem byla příprava na vojenskou službu",
+        "Parlament; působila pouze v Praze",
+        "Parlament; organizaci zastřešoval stát",
+        "Parlament"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "180"
+    },
+    {
+      "id": 181,
+      "sourceId": 181,
+      "q": "Jakou funkci mělo a ve které době fungovalo Národní souručenství?",
+      "answer": "Sdružení politických subjektů, za Protektorátu",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Sdružení politických subjektů, za Protektorátu; hlavním cílem byla příprava na vojenskou službu",
+        "Sdružení politických subjektů, za Protektorátu",
+        "Sdružení politických subjektů, za Protektorátu; organizaci zastřešoval stát",
+        "Sdružení politických subjektů, za Protektorátu; působila pouze v Praze"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "181"
+    },
+    {
+      "id": 182,
+      "sourceId": 182,
+      "q": "Kdy byly v období Protektorátu Čechy a Morava zavřeny vysoké školy?",
+      "answer": "17. 11. 1939 – do konce války",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "17. 11. 1939 – do konce války",
+        "17. 11. 1940 – do konce války",
+        "17. 11. 1943 – do konce války",
+        "17. 11. 1941 – do konce války"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "182"
+    },
+    {
+      "id": 183,
+      "sourceId": 183,
+      "q": "Proč zůstal po atentátu na Heydricha povolen jako jediný tělovýchovný spolek SDTJ a co tato zkratka znamená?",
+      "answer": "Svaz dělnických tělovýchovných jednot, protože dělníky potřebovali",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Svaz dělnických tělovýchovných jednot, protože dělníky potřebovali; působila pouze v Praze",
+        "Svaz dělnických tělovýchovných jednot, protože dělníky potřebovali; organizaci zastřešoval stát",
+        "Svaz dělnických tělovýchovných jednot, protože dělníky potřebovali; hlavním cílem byla příprava na vojenskou službu",
+        "Svaz dělnických tělovýchovných jednot, protože dělníky potřebovali"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "183"
+    },
+    {
+      "id": 184,
+      "sourceId": 184,
+      "q": "Jaký měli během Protektorátu Čechy a Morava nacisté vztah k Sokolu?",
+      "answer": "Negativní, zrušili ho",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Negativní, zrušili ho; organizaci zastřešoval stát",
+        "Negativní, zrušili ho",
+        "Negativní, zrušili ho; působila pouze v Praze",
+        "Negativní, zrušili ho; hlavním cílem byla příprava na vojenskou službu"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "184"
+    },
+    {
+      "id": 185,
+      "sourceId": 185,
+      "q": "Proč chtěli nacisté v Protektorátu Čechy a Morava pořádat hokejové a fotbalové zápasy mezi Čechy a Němci?",
+      "answer": "Chtěli sblížení německého a českého národa, (neúspěšné)",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Chtěli sblížení německého a českého národa, (neúspěšné); hlavním cílem byla příprava na vojenskou službu",
+        "Chtěli sblížení německého a českého národa, (neúspěšné)",
+        "Chtěli sblížení německého a českého národa, (neúspěšné); organizaci zastřešoval stát",
+        "Chtěli sblížení německého a českého národa, (neúspěšné); působila pouze v Praze"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "185"
+    },
+    {
+      "id": 186,
+      "sourceId": 186,
+      "q": "Co bylo a ve které době fungovalo Kuratorium pro výchovu mládeže v Čechách a na Moravě?",
+      "answer": "V čele ministr školství Emanuel Moravec, po atentátu na Heydricha",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Miroslav Tyrš Emanuel Moravec, po atentátu na Heydricha",
+        "Jiří Guth-Jarkovský Emanuel Moravec, po atentátu na Heydricha",
+        "V čele ministr školství Emanuel Moravec, po atentátu na Heydricha",
+        "Karel Weigner Emanuel Moravec, po atentátu na Heydricha"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "186"
+    },
+    {
+      "id": 187,
+      "sourceId": 187,
+      "q": "Jaký měli během Protektorátu Čechy a Morava nacisté vztah k Sokolu?",
+      "answer": "Negativní, zrušili ho",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Negativní, zrušili ho; organizaci zastřešoval stát",
+        "Negativní, zrušili ho; hlavním cílem byla příprava na vojenskou službu",
+        "Negativní, zrušili ho; působila pouze v Praze",
+        "Negativní, zrušili ho"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "187"
+    },
+    {
+      "id": 188,
+      "sourceId": 188,
+      "q": "Fungovala během 2. světové války u nás fotbalová liga?",
+      "answer": "Ano",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Ano",
+        "Ano; organizaci zastřešoval stát",
+        "Ano; hlavním cílem byla příprava na vojenskou službu",
+        "Ano; působila pouze v Praze"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "188"
+    },
+    {
+      "id": 189,
+      "sourceId": 189,
+      "q": "Kdy skončila 2. světová válka?",
+      "answer": "8. května 1945",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "8. května 1947",
+        "8. května 1949",
+        "8. května 1946",
+        "8. května 1945"
+      ],
+      "topic": "first_republic",
+      "type": "single",
+      "displayId": "189"
+    },
+    {
+      "id": 190,
+      "sourceId": 190,
+      "q": "O kterou svou část přišlo Československo po 2. světové válce?",
+      "answer": "Podkarpatská Rus",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Emil Zátopek",
+        "Podkarpatská Rus",
+        "Jindřich Fügner",
+        "Josef Rössler-Ořovský"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "190"
+    },
+    {
+      "id": 191,
+      "sourceId": 191,
+      "q": "Co byl „Vítězný Únor“ a ve kterém roce k němu došlo?",
+      "answer": "Únor 1948, převzetí moci komunisty",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Únor 1950, převzetí moci komunisty",
+        "Únor 1948, převzetí moci komunisty",
+        "Únor 1949, převzetí moci komunisty",
+        "Únor 1952, převzetí moci komunisty"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "191"
+    },
+    {
+      "id": 192,
+      "sourceId": 192,
+      "q": "Co byly pětiletky a kdy byla vyhlášena první?",
+      "answer": "1949, pětiletý hospodářský plán země",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1950, pětiletý hospodářský plán země",
+        "1949, pětiletý hospodářský plán země",
+        "1953, pětiletý hospodářský plán země",
+        "1951, pětiletý hospodářský plán země"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "192"
+    },
+    {
+      "id": 193,
+      "sourceId": 193,
+      "q": "Co bylo „Pražské jaro“ a kdy proběhlo?",
+      "answer": "1968, reformy",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1969, reformy",
+        "1970, reformy",
+        "1968, reformy",
+        "1972, reformy"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "193"
+    },
+    {
+      "id": 194,
+      "sourceId": 194,
+      "q": "Co znamená zkratka RVHP?",
+      "answer": "Rada vzájemné hospodářské pomoci",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Rada vzájemné hospodářské pomoci; organizaci zastřešoval stát",
+        "Rada vzájemné hospodářské pomoci; působila pouze v Praze",
+        "Rada vzájemné hospodářské pomoci; hlavním cílem byla příprava na vojenskou službu",
+        "Rada vzájemné hospodářské pomoci"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "194"
+    },
+    {
+      "id": 195,
+      "sourceId": 195,
+      "q": "S jakou přelomovou událostí v dějinách Československa je spojeno datum 21.8.1968?",
+      "answer": "Vojska Varšavské smlouvy vtrhly do ČS",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Vojska Varšavské smlouvy vtrhly do ČS",
+        "Jan Malýpetr do ČS",
+        "Emil Zátopek do ČS",
+        "Jindřich Fügner do ČS"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "195"
+    },
+    {
+      "id": 196,
+      "sourceId": 196,
+      "q": "Kdy probíhala v Československu normalizace?",
+      "answer": "Uvedení poměrů do normálu podle SSSR",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Uvedení poměrů do normálu podle SSSR",
+        "Uvedení poměrů do normálu podle SSSR – varianta B",
+        "Uvedení poměrů do normálu podle USA",
+        "Uvedení poměrů do normálu podle SSSR – varianta C"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "196"
+    },
+    {
+      "id": 197,
+      "sourceId": 197,
+      "q": "Kdo byl Alexandr Dubček?",
+      "answer": "V čele Pražského jara, reformátor",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Miroslav Tyrš, reformátor",
+        "Karel Weigner, reformátor",
+        "Jan Malýpetr, reformátor",
+        "V čele Pražského jara, reformátor"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "197"
+    },
+    {
+      "id": 198,
+      "sourceId": 198,
+      "q": "Proč chtěli komunisté v roce 1948 vytvořit jednotnou sportovní organizaci právě ze Sokola?",
+      "answer": "Byl největší organizace, takže bylo nejlehčí to vše sjednotit pod sokolem",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Byl největší organizace, běh",
+        "Byl největší organizace, takže bylo nejlehčí to vše sjednotit pod sokolem",
+        "hod diskem, takže bylo nejlehčí to vše sjednotit pod sokolem",
+        "zápas, takže bylo nejlehčí to vše sjednotit pod sokolem"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "198"
+    },
+    {
+      "id": 199,
+      "sourceId": 199,
+      "q": "Uveďte alespoň jednoho známého sportovce, který odešel po roce koncem 40. nebo v 50. letech 20. stol. do emigrace.",
+      "answer": "Alena Vrzáňová, Jaroslav Drobný",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jiří Guth-Jarkovský, Jaroslav Drobný",
+        "Bedřich Šupčík, Jaroslav Drobný",
+        "Alena Vrzáňová, Jaroslav Drobný",
+        "Karel Weigner, Jaroslav Drobný"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "199"
+    },
+    {
+      "id": 200,
+      "sourceId": 200,
+      "q": "Co znamenala v 50. letech 20. stol. zkratka ATK?",
+      "answer": "Armádní tělovýchovný klub",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Armádní tělovýchovný klub; hlavním cílem byla příprava na vojenskou službu",
+        "Armádní tělovýchovný klub; organizaci zastřešoval stát",
+        "Armádní tělovýchovný klub",
+        "Armádní tělovýchovný klub; působila pouze v Praze"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "200"
+    },
+    {
+      "id": 201,
+      "sourceId": 201,
+      "q": "Kdy vznikl ČSTV a co znamená ta zkratka?",
+      "answer": "ČSTV – Československý svaz tělesné výchovy a sportu – 3.3.1957",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "ČSTV – Československý svaz tělesné výchovy a sportu – 3.3.1958",
+        "ČSTV – Československý svaz tělesné výchovy a sportu – 3.3.1957",
+        "ČSTV – Československý svaz tělesné výchovy a sportu – 3.3.1961",
+        "ČSTV – Československý svaz tělesné výchovy a sportu – 3.3.1959"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "201"
+    },
+    {
+      "id": 202,
+      "sourceId": 202,
+      "q": "Co byla spartakiáda a jak často se konala?",
+      "answer": "Masové cvičení na Strahově, každých 5 let",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Masové cvičení na Strahově, každých 6 let",
+        "Masové cvičení na Strahově, každých 8 let",
+        "Masové cvičení na Strahově, každých 7 let",
+        "Masové cvičení na Strahově, každých 5 let"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "202"
+    },
+    {
+      "id": 203,
+      "sourceId": 203,
+      "q": "Proč komunistům tolik záleželo na výsledcích našich sportovních reprezentantů?",
+      "answer": "Aby ukazovali sílu socialismu",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Aby ukazovali sílu socialismu; organizaci zastřešoval stát",
+        "Aby ukazovali sílu socialismu; hlavním cílem byla příprava na vojenskou službu",
+        "Aby ukazovali sílu socialismu",
+        "Aby ukazovali sílu socialismu; působila pouze v Praze"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "203"
+    },
+    {
+      "id": 204,
+      "sourceId": 204,
+      "q": "Kdy se naši hokejisté stali poprvé mistry světa?",
+      "answer": "1947",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1951",
+        "1949",
+        "1947",
+        "1948"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "204"
+    },
+    {
+      "id": 205,
+      "sourceId": 205,
+      "q": "Jakých největších úspěchů dosáhli v historii naši fotbalisté?",
+      "answer": "1962 – druzí na MS v Brazílii",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1966 – druzí na MS v Brazílii",
+        "1964 – druzí na MS v Brazílii",
+        "1962 – druzí na MS v Brazílii",
+        "1963 – druzí na MS v Brazílii"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "205"
+    },
+    {
+      "id": 206,
+      "sourceId": 206,
+      "q": "Jakých největších úspěchů dosáhl na OH Emil Zátopek (na kterých hrách-kdy, kde, v jakých disciplínách)?",
+      "answer": "1948–10 km,5 km = Londýn, 1952–5 km, 10 km, maratón = Helsinky",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1948–10 km,5 km = Londýn, 1952–5 km, 11 km, maratón = Helsinky",
+        "1948–10 km,5 km = Londýn, 1952–5 km, 10 km, maratón = Helsinky",
+        "1948–10 km,5 km = Londýn, 1952–5 km, 13 km, maratón = Helsinky",
+        "1948–10 km,5 km = Londýn, 1952–5 km, 8 km, maratón = Helsinky"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "206"
+    },
+    {
+      "id": 207,
+      "sourceId": 207,
+      "q": "Jakých největších úspěchů dosáhla na OH Věra Čáslavská (na kterých hrách-kdy, kde, v jakých disciplínách)?",
+      "answer": "1964–3 zlaté medaile v Tokiu – kladina, víceboj, přeskok\n1968–4 zlaté medaile v Mexiko City – víceboj, bradla, prostná, přeskok",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1964–3 zlaté medaile v Tokiu – kladina, víceboj, přeskok\n1968–6 zlaté medaile v Mexiko City – víceboj, bradla, prostná, přeskok",
+        "1964–3 zlaté medaile v Tokiu – kladina, víceboj, přeskok\n1968–4 zlaté medaile v Mexiko City – víceboj, bradla, prostná, přeskok",
+        "1964–3 zlaté medaile v Tokiu – kladina, víceboj, přeskok\n1968–5 zlaté medaile v Mexiko City – víceboj, bradla, prostná, přeskok",
+        "1964–3 zlaté medaile v Tokiu – kladina, víceboj, přeskok\n1968–7 zlaté medaile v Mexiko City – víceboj, bradla, prostná, přeskok"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "207"
+    },
+    {
+      "id": 208,
+      "sourceId": 208,
+      "q": "Kdo je našim nejúspěšnějším atletem v historii OH a kolik získal zlatých medailí?",
+      "answer": "Emil Zátopek 4 zlaté a 1 stříbro",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Emil Zátopek 4 zlaté a 4 stříbro",
+        "Emil Zátopek 4 zlaté a 3 stříbro",
+        "Emil Zátopek 4 zlaté a 1 stříbro",
+        "Emil Zátopek 4 zlaté a 2 stříbro"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "208"
+    },
+    {
+      "id": 209,
+      "sourceId": 209,
+      "q": "Kdo je našim nejúspěšnějším sportovcem v historii OH a kolik získal zlatých medailí?",
+      "answer": "Věra Čáslavská 7zlatých a 4 stříbrné",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Věra Čáslavská 7zlatých a 5 stříbrné",
+        "Věra Čáslavská 7zlatých a 7 stříbrné",
+        "Věra Čáslavská 7zlatých a 6 stříbrné",
+        "Věra Čáslavská 7zlatých a 4 stříbrné"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "209"
+    },
+    {
+      "id": 210,
+      "sourceId": 210,
+      "q": "Kdy byla u nás zřízena střediska vrcholového sportu a sportovní třídy a odkud byl vzat vzor?",
+      "answer": "70.léta 20. století po vzoru NDR – německá demokratická republika",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "70.léta 21. století po vzoru NDR – německá demokratická republika",
+        "70.léta 20. století po vzoru NDR – německá demokratická republika",
+        "70.léta 23. století po vzoru NDR – německá demokratická republika",
+        "70.léta 18. století po vzoru NDR – německá demokratická republika"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "210"
+    },
+    {
+      "id": 211,
+      "sourceId": 211,
+      "q": "Kdy se v Československu organizovaně dopovalo s požehnáním odpovědných úředníků ?",
+      "answer": "1980",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1981",
+        "1984",
+        "1982",
+        "1980"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "211"
+    },
+    {
+      "id": 212,
+      "sourceId": 212,
+      "q": "Kteří naši tenisté vyhráli grandslamový turnaj?",
+      "answer": "Kodeš, Lendl, Navrátilová, Mandlíková",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Kodeš, Lendl, Emil Zátopek, Mandlíková",
+        "Kodeš, Karel Weigner, Navrátilová, Mandlíková",
+        "Kodeš, Lendl, Navrátilová, Mandlíková",
+        "Josef Rössler-Ořovský, Lendl, Navrátilová, Mandlíková"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "212"
+    },
+    {
+      "id": 213,
+      "sourceId": 213,
+      "q": "Jmenujte alespoň tři známé československé sportovce, kteří v 70. či 80. letech 20. století emigrovali ze země.",
+      "answer": "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, fotbalisté – Kubín, Knoflíček",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, fotbalisté – Kubín, Knoflíček – varianta C",
+        "Lendl, Navrátilová, Mandlíková, fotbalisté bratři Šťastní, fotbalisté – Kubín, Knoflíček",
+        "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, fotbalisté – Kubín, Knoflíček",
+        "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, hokejisté – Kubín, Knoflíček"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "213"
+    },
+    {
+      "id": 214,
+      "sourceId": 214,
+      "q": "Který československý olympijský vítěz se jako jediný veřejně přiznal k užívání dopingu?",
+      "answer": "Zaremba – vzpírání",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Zaremba – zápas",
+        "Zaremba – vzpírání – varianta C",
+        "Zaremba – vzpírání – varianta B",
+        "Zaremba – vzpírání"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "214"
+    },
+    {
+      "id": 215,
+      "sourceId": 215,
+      "q": "Kdy a kde se konaly OH, které Československo bojkotovalo?",
+      "answer": "1984 v Los Angeles v USA",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1985 v Los Angeles v USA",
+        "1988 v Los Angeles v USA",
+        "1986 v Los Angeles v USA",
+        "1984 v Los Angeles v USA"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "215"
+    },
+    {
+      "id": 216,
+      "sourceId": 216,
+      "q": "Jmenujte některé významné úspěchy Jarmily Kratochvílové (kdy, v jaké disciplíně).",
+      "answer": "OH Moskva 1980 – stříbro – běh na 400 metrů\nMistrovství světa Helsinky 1983 – 2x zlato = běh na 400 metrů a 800 metrů, stříbro = štafeta 4x 400",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "OH Moskva 1980 – stříbro – běh na 400 metrů\nMistrovství světa Helsinky 1983 – 2x zlato = běh na 400 metrů a 800 metrů, stříbro = štafeta 4x 407",
+        "OH Moskva 1980 – stříbro – běh na 400 metrů\nMistrovství světa Helsinky 1983 – 2x zlato = běh na 400 metrů a 800 metrů, stříbro = štafeta 4x 402",
+        "OH Moskva 1980 – stříbro – běh na 400 metrů\nMistrovství světa Helsinky 1983 – 2x zlato = běh na 400 metrů a 800 metrů, stříbro = štafeta 4x 404",
+        "OH Moskva 1980 – stříbro – běh na 400 metrů\nMistrovství světa Helsinky 1983 – 2x zlato = běh na 400 metrů a 800 metrů, stříbro = štafeta 4x 400"
+      ],
+      "topic": "socialist_era",
+      "type": "single",
+      "displayId": "216"
+    },
+    {
+      "id": 217,
+      "sourceId": 217,
+      "q": "Jaké bylo povolání Miroslava Tyrše v civilním životě?",
+      "answer": "Soukromý učitel",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Soukromý učitel; hlavním cílem byla příprava na vojenskou službu",
+        "Soukromý učitel; působila pouze v Praze",
+        "Soukromý učitel",
+        "Soukromý učitel; organizaci zastřešoval stát"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "217"
+    },
+    {
+      "id": 218,
+      "sourceId": 218,
+      "q": "Jak se jmenuje tělocvičný spolek, který založil Miroslav Tyrš v roce 1862?",
+      "answer": "Sokol",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Sokol – varianta B",
+        "Sokol – varianta C",
+        "Orel",
+        "Sokol"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "218"
+    },
+    {
+      "id": 219,
+      "sourceId": 219,
+      "q": "Kdo byl tvůrcem prvního moderního českého tělovýchovného názvosloví ve druhé polovině 19. století?",
+      "answer": "Miroslav Tyrš",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Miroslav Tyrš",
+        "Jiří Guth-Jarkovský",
+        "Emil Zátopek",
+        "Jan Malýpetr"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "219"
+    },
+    {
+      "id": 220,
+      "sourceId": 220,
+      "q": "Kdo je autorem prací Náš úkol, směr a cíl, Hod olympický, Základové tělocviku?",
+      "answer": "Miroslav Tyrš",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Bedřich Šupčík",
+        "Jan Malýpetr",
+        "Josef Rössler-Ořovský",
+        "Miroslav Tyrš"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "220"
+    },
+    {
+      "id": 221,
+      "sourceId": 221,
+      "q": "Čím zásadním (vypište co nejvíce přínosů) přispěl Miroslav Tyrš k rozvoji tělesné kultury u nás?",
+      "answer": "Založil Sokol, zorganizoval hodiny, zorganizoval sbor, dal tomu řád, založil časopis, napsal několik prací o TK, vytvořil české tělocvičné názvosloví",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jan Malýpetr, zorganizoval hodiny, zorganizoval sbor, dal tomu řád, založil časopis, napsal několik prací o TK, vytvořil české tělocvičné názvosloví",
+        "Miroslav Tyrš, zorganizoval hodiny, zorganizoval sbor, dal tomu řád, založil časopis, napsal několik prací o TK, vytvořil české tělocvičné názvosloví",
+        "Založil Sokol, zorganizoval hodiny, zorganizoval sbor, dal tomu řád, založil časopis, napsal několik prací o TK, vytvořil české tělocvičné názvosloví",
+        "Karel Weigner, zorganizoval hodiny, zorganizoval sbor, dal tomu řád, založil časopis, napsal několik prací o TK, vytvořil české tělocvičné názvosloví"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "221"
+    },
+    {
+      "id": 222,
+      "sourceId": 222,
+      "q": "Čím byl Jiří Guth významný v soudobé společnosti mimo oblast tělesné kultury?",
+      "answer": "Spisovatel, překladatel, sepsal Společenský katechismus=etiketa, byl ceremoniář T.G.M., navrhl Řád bílého lva",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Spisovatel, Núbie, sepsal Společenský katechismus=etiketa, byl ceremoniář T.G.M., navrhl Řád bílého lva",
+        "Spisovatel, překladatel, Anatolie, byl ceremoniář T.G.M., navrhl Řád bílého lva",
+        "Řecko, překladatel, sepsal Společenský katechismus=etiketa, byl ceremoniář T.G.M., navrhl Řád bílého lva",
+        "Spisovatel, překladatel, sepsal Společenský katechismus=etiketa, byl ceremoniář T.G.M., navrhl Řád bílého lva"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "222"
+    },
+    {
+      "id": 223,
+      "sourceId": 223,
+      "q": "Kdo byl prvním předsedou ČOV a kdy tato organizace vznikla?",
+      "answer": "Jiří Guth, 1899",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jiří Guth, 1901",
+        "Jiří Guth, 1903",
+        "Jiří Guth, 1899",
+        "Jiří Guth, 1900"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "223"
+    },
+    {
+      "id": 224,
+      "sourceId": 224,
+      "q": "Kdo byl prvním Čechem v MOV a od kterého roku?",
+      "answer": "Jiří Guth, 1894",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Jiří Guth, 1895",
+        "Jiří Guth, 1894",
+        "Jiří Guth, 1896",
+        "Jiří Guth, 1898"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "224"
+    },
+    {
+      "id": 225,
+      "sourceId": 225,
+      "q": "Kdo byl prvním předsedou ČAAU a co znamená ta zkratka?",
+      "answer": "Jiří Guth, Česká amatérská atletická unie",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Bedřich Šupčík, Česká amatérská atletická unie",
+        "Jindřich Fügner, Česká amatérská atletická unie",
+        "Josef Rössler-Ořovský, Česká amatérská atletická unie",
+        "Jiří Guth, Česká amatérská atletická unie"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "225"
+    },
+    {
+      "id": 226,
+      "sourceId": 226,
+      "q": "Čím byl pro rozvoj českého sportu významný Josef Rössler-Ořovský ? (vypište co nejvíce přínosů)",
+      "answer": "Organizoval různé sporty, řídil první derby pražských S,",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Organizoval různé sporty, řídil první derby pražských S,",
+        "Organizoval různé sporty, řídil poslední derby pražských S,",
+        "Organizoval různé sporty, řídil první derby pražských S, – varianta C",
+        "Organizoval různé sporty, řídil první derby pražských S, – varianta B"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "226"
+    },
+    {
+      "id": 227,
+      "sourceId": 227,
+      "q": "Kdy se hrálo první fotbalové derby Sparta-Slávia?",
+      "answer": "1896",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1900",
+        "1896",
+        "1897",
+        "1898"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "227"
+    },
+    {
+      "id": 228,
+      "sourceId": 228,
+      "q": "KDO: Byl zakladatelem novodobých OH?",
+      "answer": "Pierre de Coubertin",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Jiří Guth-Jarkovský",
+        "Emil Zátopek",
+        "Bedřich Šupčík",
+        "Pierre de Coubertin"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.1"
+    },
+    {
+      "id": 229,
+      "sourceId": 228,
+      "q": "KDO: Byl prvním předsedou ČOV?",
+      "answer": "Jiří Stanislav Guth",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Emil Zátopek",
+        "Pierre de Coubertin",
+        "František Janda",
+        "Jiří Stanislav Guth"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.2"
+    },
+    {
+      "id": 230,
+      "sourceId": 228,
+      "q": "KDO: Se stal prvním vítězem novodobých OH?",
+      "answer": "James Brandon Connolly (trojskok)",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Věra Čáslavská (trojskok)",
+        "James Brandon Connolly (trojskok)",
+        "Jiří Guth-Jarkovský (trojskok)",
+        "Bedřich Šupčík (trojskok)"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.3"
+    },
+    {
+      "id": 231,
+      "sourceId": 228,
+      "q": "KDO: Jako první Čech dosáhl na novodobých OH medailového umístění, kde a kdy se Hry konaly?",
+      "answer": "František Janda, 1900, Paříž (Bolognský lesík)",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "František Janda, 1901, Paříž (Bolognský lesík)",
+        "František Janda, 1902, Paříž (Bolognský lesík)",
+        "František Janda, 1900, Paříž (Bolognský lesík)",
+        "František Janda, 1904, Paříž (Bolognský lesík)"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.4"
+    },
+    {
+      "id": 232,
+      "sourceId": 228,
+      "q": "KDO: Získal první naši zlatou medaili na novodobých OH, kde a kdy se Hry konaly?",
+      "answer": "Bedřich Šupčík, šplh 8m lano 1924(Paříž)",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Bedřich Šupčík, šplh 8m lano 1924(Paříž)",
+        "Bedřich Šupčík, šplh 8m lano 1928(Paříž)",
+        "Bedřich Šupčík, šplh 8m lano 1926(Paříž)",
+        "Bedřich Šupčík, šplh 8m lano 1925(Paříž)"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.5"
+    },
+    {
+      "id": 233,
+      "sourceId": 228,
+      "q": "KDO: Získal první naši zlatou medaili na zimních OH, kde a kdy se Hry konaly?",
+      "answer": "Jiří Raška – Grenoble 1968",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Jiří Raška – Grenoble 1968",
+        "Jiří Raška – Grenoble 1972",
+        "Jiří Raška – Grenoble 1970",
+        "Jiří Raška – Grenoble 1969"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "228.6"
+    },
+    {
+      "id": 234,
+      "sourceId": 229,
+      "q": "KDO: Byl Emil Zátopek, v jakých disciplínách soutěžil, kdy a kde se konaly OH, na kterých získal zlaté medaile?",
+      "answer": "Běžec, 5km, 10km, maraton, 1952, Helsinky",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Běžec, 5km, 10km, maraton, 1956, Helsinky",
+        "Běžec, 5km, 10km, maraton, 1952, Helsinky",
+        "Běžec, 5km, 10km, maraton, 1954, Helsinky",
+        "Běžec, 5km, 10km, maraton, 1953, Helsinky"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "229.1"
+    },
+    {
+      "id": 235,
+      "sourceId": 229,
+      "q": "KDO: Byla Věra Čáslavská, v jakém sportu soutěžila, kdy a kde se konaly OH, na kterých získala zlaté medaile?",
+      "answer": "Gymnastka, Mexiko 1968 (4 medaile), Tokio 1964 (3 medaile),",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Gymnastka, Mexiko 1968 (4 medaile), Tokio 1964 (4 medaile),",
+        "Gymnastka, Mexiko 1968 (4 medaile), Tokio 1964 (5 medaile),",
+        "Gymnastka, Mexiko 1968 (4 medaile), Tokio 1964 (3 medaile),",
+        "Gymnastka, Mexiko 1968 (4 medaile), Tokio 1964 (6 medaile),"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "229.2"
+    },
+    {
+      "id": 236,
+      "sourceId": 230,
+      "q": "KDY, KDE: Vznikl MOV?",
+      "answer": "1894, Paříž",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1898, Paříž",
+        "1894, Paříž",
+        "1895, Paříž",
+        "1896, Paříž"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.1"
+    },
+    {
+      "id": 237,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly první novodobé OH?",
+      "answer": "1896, Athény",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1898, Athény",
+        "1896, Athény",
+        "1900, Athény",
+        "1897, Athény"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.2"
+    },
+    {
+      "id": 238,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly OH, na kterých poprvé startovaly ženy?",
+      "answer": "1900, Paříž",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1900, Paříž",
+        "1901, Paříž",
+        "1904, Paříž",
+        "1902, Paříž"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.3"
+    },
+    {
+      "id": 239,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly OH, na který nestartovali žádní naši sportovci?",
+      "answer": "1896, Athény/ 1904, St. Louis",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1896, Athény/ 1908, St. Louis",
+        "1896, Athény/ 1906, St. Louis",
+        "1896, Athény/ 1904, St. Louis",
+        "1896, Athény/ 1905, St. Louis"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.4"
+    },
+    {
+      "id": 240,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly první ZOH?",
+      "answer": "1924, Chamonix",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1928, Chamonix",
+        "1924, Chamonix",
+        "1925, Chamonix",
+        "1926, Chamonix"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.5"
+    },
+    {
+      "id": 241,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se naplánované OH nekonaly?",
+      "answer": "1916, Berlín",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1920, Berlín",
+        "1918, Berlín",
+        "1916, Berlín",
+        "1917, Berlín"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.6"
+    },
+    {
+      "id": 242,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly OH, na kterých došlo k teroristickému útoku na izraelské sportovce?",
+      "answer": "1972, Mnichov",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1972, Mnichov",
+        "1973, Mnichov",
+        "1974, Mnichov",
+        "1976, Mnichov"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.7"
+    },
+    {
+      "id": 243,
+      "sourceId": 230,
+      "q": "KDY, KDE: Se konaly ZOH poprvé v jiném roce než LOH?",
+      "answer": "1994, v Lillehammeru",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "1998, v Lillehammeru",
+        "1996, v Lillehammeru",
+        "1995, v Lillehammeru",
+        "1994, v Lillehammeru"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "230.8"
+    },
+    {
+      "id": 244,
+      "sourceId": 231,
+      "q": "Které olympijské hry přispěly nejvíce k objevu vlivu vysokohorské přípravy?",
+      "answer": "V přiloženém materiálu není odpověď uvedena.",
+      "hasAnswer": false,
+      "options": [],
+      "correct": [],
+      "type": "open",
+      "topic": "personalities_olympics",
+      "displayId": "231"
+    },
+    {
+      "id": 245,
+      "sourceId": 232,
+      "q": "Proč africké státy bojkotovaly OH 1976 v Montrealu?",
+      "answer": "Byl zákaz stýkat se se sportovci z JAR (kvůli politiky), Nizozemci to porušili, Africké státy chtěly Nizozemce vyloučit z her, na protest se nneúčastnily",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Polsko, Nizozemci to porušili, Africké státy chtěly Nizozemce vyloučit z her, na protest se nneúčastnily",
+        "Byl zákaz stýkat se se sportovci z JAR (kvůli politiky), Rakousko, Africké státy chtěly Nizozemce vyloučit z her, na protest se nneúčastnily",
+        "Byl zákaz stýkat se se sportovci z JAR (kvůli politiky), Nizozemci to porušili, Slovensko, na protest se nneúčastnily",
+        "Byl zákaz stýkat se se sportovci z JAR (kvůli politiky), Nizozemci to porušili, Africké státy chtěly Nizozemce vyloučit z her, na protest se nneúčastnily"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "232"
+    },
+    {
+      "id": 246,
+      "sourceId": 233,
+      "q": "Proč USA a desítky dalších států bojkotovaly OH 1980 v Moskvě?",
+      "answer": "SSSR napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "SSSR napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly – varianta C",
+        "SSSR napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly",
+        "SSSR napadlo Afghanistan, Velká Británie chtěly bojkotovat, další státy se přidaly",
+        "USA napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "233"
+    },
+    {
+      "id": 247,
+      "sourceId": 234,
+      "q": "Proč SSSR a jeho satelity bojkotovaly OH v Los Angeles 1984?",
+      "answer": "Odplata za Moskvu",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Odplata za Moskvu; hry se konaly v Paříži",
+        "Odplata za Moskvu; účast byla omezena na evropské sportovce",
+        "Odplata za Moskvu; soutěžilo se pouze v atletice",
+        "Odplata za Moskvu"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "234"
+    },
+    {
+      "id": 248,
+      "sourceId": 235,
+      "q": "Co byly Hry dobré vůle?",
+      "answer": "Něco jako OH, pro pozvané, chtěli světovou konkurenci",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Něco jako OH, pro pozvané, chtěli světovou konkurenci; účast byla omezena na evropské sportovce",
+        "Něco jako OH, pro pozvané, chtěli světovou konkurenci",
+        "Něco jako OH, pro pozvané, chtěli světovou konkurenci; soutěžilo se pouze v atletice",
+        "Něco jako OH, pro pozvané, chtěli světovou konkurenci; hry se konaly v Paříži"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "235"
+    },
+    {
+      "id": 249,
+      "sourceId": 236,
+      "q": "Co se stalo největším symbolem konce deklarovaného amatérismu sportovců na OH?",
+      "answer": "Americký basketbalový Dream Team",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Americký basketbalový Dream Team",
+        "Bedřich Šupčík",
+        "Jarmila Kratochvílová",
+        "Jiří Guth-Jarkovský"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "236"
+    },
+    {
+      "id": 250,
+      "sourceId": 237,
+      "q": "Kdy a kde získali naši sportovci v kolektivním sportu zlaté medaile na LOH?",
+      "answer": "Moskva, 1980, fotbal",
+      "hasAnswer": true,
+      "correct": [
+        3
+      ],
+      "options": [
+        "Moskva, 1982, fotbal",
+        "Moskva, 1981, fotbal",
+        "Moskva, 1984, fotbal",
+        "Moskva, 1980, fotbal"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "237"
+    },
+    {
+      "id": 251,
+      "sourceId": 238,
+      "q": "Kdy a kde získali naši sportovci v kolektivním sportu zlaté medaile na ZOH?",
+      "answer": "1998, Nagano, hokej",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "2000, Nagano, hokej",
+        "1998, Nagano, hokej",
+        "1999, Nagano, hokej",
+        "2002, Nagano, hokej"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "238"
+    },
+    {
+      "id": 252,
+      "sourceId": 239,
+      "q": "Kdo je rekordmanem v počtu zlatých medailí získaných na OH?",
+      "answer": "Michael Phelps",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Michael Phelps",
+        "Jarmila Kratochvílová",
+        "James Connolly",
+        "Bedřich Šupčík"
+      ],
+      "topic": "personalities_olympics",
+      "type": "single",
+      "displayId": "239"
+    }
+  ]
+}

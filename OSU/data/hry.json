@@ -1,0 +1,1450 @@
+{
+  "id": "HRY",
+  "title": "Volejbal a basketbal",
+  "icon": "🏐",
+  "originalTitle": "Volejbal a basketbal",
+  "topics": {
+    "vp": "Volejbal · pravidla",
+    "vr": "Volejbal · rozhodčí",
+    "bp": "Basketbal · pravidla",
+    "br": "Basketbal · rozhodčí"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "sourceId": 1,
+      "displayId": "1",
+      "q": "Kolik hráčů jednoho družstva je současně na hřišti?",
+      "answer": "6",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Volejbal se běžně hraje šest na šest."
+    },
+    {
+      "id": 2,
+      "sourceId": 2,
+      "displayId": "2",
+      "q": "Kolikrát smí družstvo odbít míč před jeho vrácením přes síť?",
+      "answer": "Nejvýše třikrát",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Nejvýše dvakrát",
+        "Nejvýše třikrát",
+        "Nejvýše čtyřikrát",
+        "Bez omezení"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Dotek bloku se do tří odbití nepočítá."
+    },
+    {
+      "id": 3,
+      "sourceId": 3,
+      "displayId": "3",
+      "q": "Počítá se dotek bloku do tří odbití družstva?",
+      "answer": "Ne, po bloku má družstvo až tři odbití",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Ano, jako první odbití",
+        "Ano, jako poslední odbití",
+        "Ne, po bloku má družstvo až tři odbití",
+        "Jen v pátém setu"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 4,
+      "sourceId": 4,
+      "displayId": "4",
+      "q": "Kdy družstvo rotuje?",
+      "answer": "Když získá podání od soupeře",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Po každém získaném bodu",
+        "Když získá podání od soupeře",
+        "Po každém podání bez ohledu na výsledek",
+        "Jen na konci setu"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Rotuje přijímající družstvo, které získalo rozehru a právo podávat."
+    },
+    {
+      "id": 5,
+      "sourceId": 5,
+      "displayId": "5",
+      "q": "Jakým směrem se při rotaci hráči posouvají?",
+      "answer": "Ve směru hodinových ručiček",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Proti směru hodinových ručiček",
+        "Ve směru hodinových ručiček",
+        "Všichni do zóny I",
+        "Výměnou přední a zadní řady"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 6,
+      "sourceId": 6,
+      "displayId": "6",
+      "q": "Na kolik bodů se obvykle hraje set, kromě rozhodujícího?",
+      "answer": "25, s náskokem alespoň dvou bodů",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "15, s rozdílem jednoho bodu",
+        "21, bez nutnosti náskoku",
+        "25, s náskokem alespoň dvou bodů",
+        "30, s náskokem alespoň tří bodů"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Při 24:24 se pokračuje, dokud někdo nevede o dva."
+    },
+    {
+      "id": 7,
+      "sourceId": 7,
+      "displayId": "7",
+      "q": "Na kolik bodů se hraje rozhodující pátý set?",
+      "answer": "15",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "11",
+        "15",
+        "21",
+        "25"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "I pátý set musí skončit rozdílem alespoň dvou bodů."
+    },
+    {
+      "id": 8,
+      "sourceId": 8,
+      "displayId": "8",
+      "q": "Kolik setů musí družstvo vyhrát, aby vyhrálo utkání?",
+      "answer": "Tři",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Dva",
+        "Tři",
+        "Čtyři",
+        "Stačí jeden"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 9,
+      "sourceId": 9,
+      "displayId": "9",
+      "q": "Jak dlouho má podávající po hvizdu na podání?",
+      "answer": "8 sekund",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "5 sekund",
+        "6 sekund",
+        "8 sekund",
+        "10 sekund"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 10,
+      "sourceId": 10,
+      "displayId": "10",
+      "q": "Kde musí být podávající při úderu do míče?",
+      "answer": "Za koncovou čarou bez dotyku čáry",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Uvnitř hřiště",
+        "Za koncovou čarou bez dotyku čáry",
+        "Na středové čáře",
+        "Kdekoli za útočnou čarou"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Po úderu při podání ve výskoku může doskočit do hřiště."
+    },
+    {
+      "id": 11,
+      "sourceId": 11,
+      "displayId": "11",
+      "q": "Je míč při podání, který se dotkne sítě a přeletí, ve hře?",
+      "answer": "Ano",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Ano",
+        "Ne, podání se vždy opakuje",
+        "Ne, bod získává podávající tým",
+        "Jen pokud se dotkne antény"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 12,
+      "sourceId": 12,
+      "displayId": "12",
+      "q": "Která část těla smí odehrát míč?",
+      "answer": "Kterákoli část těla",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jen ruce a paže",
+        "Ruce, paže a hlava",
+        "Kterákoli část těla",
+        "Jen horní polovina těla"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Povolené je i odehrání nohou."
+    },
+    {
+      "id": 13,
+      "sourceId": 13,
+      "displayId": "13",
+      "q": "Co znamená chyba „chycený míč“?",
+      "answer": "Míč byl chycen nebo hozen místo čistého odbití",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Míč se dotkl sítě",
+        "Míč byl chycen nebo hozen místo čistého odbití",
+        "Míč dopadl na čáru",
+        "Hráč se dotkl míče dvakrát při bloku"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 14,
+      "sourceId": 14,
+      "displayId": "14",
+      "q": "Kdo smí blokovat u sítě?",
+      "answer": "Hráči přední řady",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Jen hráči zadní řady",
+        "Jen libero",
+        "Hráči přední řady",
+        "Všichni hráči včetně libera"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 15,
+      "sourceId": 15,
+      "displayId": "15",
+      "q": "Smí hráč zadní řady blokovat?",
+      "answer": "Ne",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "Ano, pokud neskáče",
+        "Ano, pouze v zóně VI",
+        "Ne",
+        "Ano, když je libero na hřišti"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 16,
+      "sourceId": 16,
+      "displayId": "16",
+      "q": "Kdy je míč „v poli“?",
+      "answer": "Když se dotkne podlahy uvnitř čar nebo čáry",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Když se dotkne podlahy uvnitř čar nebo čáry",
+        "Jen když dopadne doprostřed hřiště",
+        "Když se dotkne antény",
+        "Když přeletí síť"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Čáry patří do hřiště."
+    },
+    {
+      "id": 17,
+      "sourceId": 17,
+      "displayId": "17",
+      "q": "Jakou roli má libero?",
+      "answer": "Obranný hráč v dresu jiné barvy",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Útočný hráč, který vždy podává",
+        "Obranný hráč v dresu jiné barvy",
+        "Hráč, který smí blokovat za síť",
+        "Kapitán družstva"
+      ],
+      "topic": "vp",
+      "type": "single",
+      "note": "Libero hraje v zadní řadě a nesmí blokovat ani útočit na míč celý nad sítí."
+    },
+    {
+      "id": 18,
+      "sourceId": 18,
+      "displayId": "18",
+      "q": "Kolik běžných oddechových časů má družstvo v setu podle příručky?",
+      "answer": "Dva po 30 sekundách",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Jeden po 60 sekundách",
+        "Dva po 30 sekundách",
+        "Tři po 30 sekundách",
+        "Dva po 60 sekundách"
+      ],
+      "topic": "vp",
+      "type": "single"
+    },
+    {
+      "id": 19,
+      "sourceId": 19,
+      "displayId": "19",
+      "q": "Rozhodčí ukáže nataženou paží na jednu stranu. Co tím sděluje?",
+      "answer": "Družstvo na této straně bude podávat",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Družstvo na této straně bude podávat",
+        "Set skončil",
+        "Byl udělen oddechový čas",
+        "Míč se dotkl stropu"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 20,
+      "sourceId": 20,
+      "displayId": "20",
+      "q": "Rozhodčí udělá rukama tvar písmene T. Co to znamená?",
+      "answer": "Oddechový čas",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Střídání",
+        "Oddechový čas",
+        "Konec setu",
+        "Chyba v rotaci"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 21,
+      "sourceId": 21,
+      "displayId": "21",
+      "q": "Rozhodčí krouží předloktím kolem sebe. Jaký požadavek signalizuje?",
+      "answer": "Střídání",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Střídání",
+        "Oddechový čas",
+        "Nové podání",
+        "Kontrolu míče"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 22,
+      "sourceId": 22,
+      "displayId": "22",
+      "q": "Rozhodčí ukáže osm roztažených prstů. Jakou chybu oznamuje?",
+      "answer": "Zdržení podání přes osm sekund",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Osm odbití",
+        "Zdržení podání přes osm sekund",
+        "Osm hráčů na hřišti",
+        "Osmý bod setu"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 23,
+      "sourceId": 23,
+      "displayId": "23",
+      "q": "Rozhodčí zvedne dva prsty. Jakou chybu tím zpravidla označuje?",
+      "answer": "Dvojí odbití",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Dvojí odbití",
+        "Dva doteky sítě",
+        "Dva hráči v autu",
+        "Dva oddechové časy"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 24,
+      "sourceId": 24,
+      "displayId": "24",
+      "q": "Rozhodčí ukáže čtyři prsty. Co znamenají?",
+      "answer": "Čtyři odbití družstva",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Čtyři body soupeře",
+        "Čtyři odbití družstva",
+        "Čtyři střídání",
+        "Čtyři sekundy na podání"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 25,
+      "sourceId": 25,
+      "displayId": "25",
+      "q": "Rozhodčí pomalu zvedá předloktí dlaní vzhůru. Co signalizuje?",
+      "answer": "Chycený nebo hozený míč",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Míč v poli",
+        "Chycený nebo hozený míč",
+        "Povolené podání",
+        "Výměnu stran"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 26,
+      "sourceId": 26,
+      "displayId": "26",
+      "q": "Rozhodčí ukáže na síť na straně družstva. Co to nejčastěji znamená?",
+      "answer": "Dotek sítě nebo podání, které síť nepřeletělo",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Dotek sítě nebo podání, které síť nepřeletělo",
+        "Míč v poli",
+        "Střídání libera",
+        "Konec utkání"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 27,
+      "sourceId": 27,
+      "displayId": "27",
+      "q": "Rozhodčí položí ruku nad pomyslnou síť, dlaní dolů. Jakou chybu oznamuje?",
+      "answer": "Přesah přes síť do hry soupeře",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Přesah přes síť do hry soupeře",
+        "Míč mimo hřiště",
+        "Chybu při podání nohou",
+        "Oboustrannou chybu"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 28,
+      "sourceId": 28,
+      "displayId": "28",
+      "q": "Rozhodčí ukáže prsty směrem k podlaze. Co tím oznamuje?",
+      "answer": "Míč v poli",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Míč v poli",
+        "Míč mimo pole",
+        "Chybu v rotaci",
+        "Oddechový čas"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 29,
+      "sourceId": 29,
+      "displayId": "29",
+      "q": "Rozhodčí zvedne předloktí a dlaně směřují k sobě. Co znamení říká?",
+      "answer": "Míč mimo pole",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Míč mimo pole",
+        "Míč v poli",
+        "Chycený míč",
+        "Dvojí odbití"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 30,
+      "sourceId": 30,
+      "displayId": "30",
+      "q": "Rozhodčí zvedne obě paže svisle vzhůru. Co signalizuje?",
+      "answer": "Chybu při bloku nebo clonu",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Chybu při bloku nebo clonu",
+        "Konec setu",
+        "Opakování rozehry",
+        "Výměnu stran"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 31,
+      "sourceId": 31,
+      "displayId": "31",
+      "q": "Rozhodčí zvedne oba palce vzhůru. Co se stalo?",
+      "answer": "Oboustranná chyba, rozehra se opakuje",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Oboustranná chyba, rozehra se opakuje",
+        "Družstvo získalo dva body",
+        "Byla povolena výměna",
+        "Set skončil remízou"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 32,
+      "sourceId": 32,
+      "displayId": "32",
+      "q": "Rozhodčí přejede dlaní jedné ruky po prstech druhé. Co signalizuje?",
+      "answer": "Dotek míče hráčem",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Dotek míče hráčem",
+        "Míč se dotkl sítě",
+        "Střídání",
+        "Chybu v pořadí podání"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 33,
+      "sourceId": 33,
+      "displayId": "33",
+      "q": "Rozhodčí ukáže žlutou kartu za nesportovní chování. Jaký je základní význam?",
+      "answer": "Napomenutí",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Napomenutí",
+        "Bod a podání pro soupeře",
+        "Vyloučení do konce setu",
+        "Diskvalifikace"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 34,
+      "sourceId": 34,
+      "displayId": "34",
+      "q": "Rozhodčí ukáže červenou kartu za nesportovní chování. Jaký je důsledek podle příručky?",
+      "answer": "Soupeř získá bod a podání",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Pouhé napomenutí",
+        "Soupeř získá bod a podání",
+        "Hráč je automaticky vyloučen do konce setu",
+        "Rozehra se opakuje"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 35,
+      "sourceId": 35,
+      "displayId": "35",
+      "q": "Čárový rozhodčí ukáže praporkem k podlaze. Co hlásí?",
+      "answer": "Míč v poli",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Míč v poli",
+        "Míč mimo",
+        "Dotek míče",
+        "Nemohl situaci posoudit"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 36,
+      "sourceId": 36,
+      "displayId": "36",
+      "q": "Čárový rozhodčí zvedne praporek svisle vzhůru. Co hlásí?",
+      "answer": "Míč mimo pole",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Míč v poli",
+        "Míč mimo pole",
+        "Povolené podání",
+        "Střídání"
+      ],
+      "topic": "vr",
+      "type": "single"
+    },
+    {
+      "id": 37,
+      "sourceId": 37,
+      "displayId": "37",
+      "q": "Kolik hráčů jednoho týmu je při hře na hřišti?",
+      "answer": "5",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 38,
+      "sourceId": 38,
+      "displayId": "38",
+      "q": "Kolik bodů má úspěšný trestný hod?",
+      "answer": "1",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 39,
+      "sourceId": 39,
+      "displayId": "39",
+      "q": "Kolik bodů má běžný koš z pole uvnitř tříbodového oblouku?",
+      "answer": "2",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 40,
+      "sourceId": 40,
+      "displayId": "40",
+      "q": "Kolik bodů má úspěšný hod zpoza tříbodového oblouku?",
+      "answer": "3",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 41,
+      "sourceId": 41,
+      "displayId": "41",
+      "q": "Jak dlouhá je podle přiložené příručky jedna čtvrtina?",
+      "answer": "10 minut",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "8 minut",
+        "10 minut",
+        "12 minut",
+        "15 minut"
+      ],
+      "topic": "bp",
+      "type": "single",
+      "note": "Jde o hodnoty uvedené ve školním PDF z roku 2021."
+    },
+    {
+      "id": 42,
+      "sourceId": 42,
+      "displayId": "42",
+      "q": "Kolik sekund má družstvo na převedení míče ze zadní do přední poloviny?",
+      "answer": "8",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "5",
+        "8",
+        "14",
+        "24"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 43,
+      "sourceId": 43,
+      "displayId": "43",
+      "q": "Jaký limit má útok na zakončení podle školního materiálu?",
+      "answer": "24 sekund",
+      "hasAnswer": true,
+      "correct": [
+        2
+      ],
+      "options": [
+        "8 sekund",
+        "14 sekund",
+        "24 sekund",
+        "30 sekund"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 44,
+      "sourceId": 44,
+      "displayId": "44",
+      "q": "Co znamená pravidlo 3 sekund?",
+      "answer": "Hráč nesmí déle zůstat v soupeřově vymezeném území při kontrole míče jeho týmem",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Hráč nesmí déle zůstat v soupeřově vymezeném území při kontrole míče jeho týmem",
+        "Tým musí vystřelit do 3 sekund od rozehrávky",
+        "Vhazující má na vhazování 3 sekundy",
+        "Hráč smí driblovat jen 3 sekundy"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 45,
+      "sourceId": 45,
+      "displayId": "45",
+      "q": "Co je dvojitý dribling?",
+      "answer": "Hráč po ukončení driblingu začne driblovat znovu",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Dva hráči driblují současně",
+        "Hráč po ukončení driblingu začne driblovat znovu",
+        "Hráč přihrává oběma rukama",
+        "Dva odrazy míče o zem"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 46,
+      "sourceId": 46,
+      "displayId": "46",
+      "q": "Kdy hráč ukončí dribling?",
+      "answer": "Když uchopí míč do rukou nebo se ho dotkne oběma rukama současně",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Když míč jednou odrazí od země",
+        "Když uchopí míč do rukou nebo se ho dotkne oběma rukama současně",
+        "Když překročí středovou čáru",
+        "Když spoluhráč vystřelí"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 47,
+      "sourceId": 47,
+      "displayId": "47",
+      "q": "Co musí hráč udělat, když zvedne obrátkovou nohu?",
+      "answer": "Musí přihrát nebo vystřelit",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Může začít driblovat",
+        "Musí přihrát nebo vystřelit",
+        "Musí udělat další dva kroky",
+        "Musí míč položit na zem"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 48,
+      "sourceId": 48,
+      "displayId": "48",
+      "q": "Co je přestupek kroků?",
+      "answer": "Nedovolený pohyb s míčem bez driblingu",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Nedovolený pohyb s míčem bez driblingu",
+        "Dotek soupeřovy ruky",
+        "Střela zpoza oblouku",
+        "Přihrávka přes celé hřiště"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 49,
+      "sourceId": 49,
+      "displayId": "49",
+      "q": "Kdy je hráč v autu?",
+      "answer": "Když se dotkne podlahy nebo předmětu na, nad či za hraniční čarou",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Když se dotkne podlahy nebo předmětu na, nad či za hraniční čarou",
+        "Když stojí na středovém kruhu",
+        "Když chytí míč oběma rukama",
+        "Když vyskočí za tříbodovou čárou"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 50,
+      "sourceId": 50,
+      "displayId": "50",
+      "q": "Je míč ve vzduchu za postranní čarou automaticky v autu?",
+      "answer": "Ne, dokud se nedotkne něčeho v autu",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Ano, jakmile překročí svislou rovinu čáry",
+        "Ne, dokud se nedotkne něčeho v autu",
+        "Ano, jen ve druhém poločase",
+        "Záleží na tom, kdo podával"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 51,
+      "sourceId": 51,
+      "displayId": "51",
+      "q": "Co se stane, když útočící tým zahraje míč zpět do své zadní poloviny?",
+      "answer": "Tým ztratí míč",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Hra pokračuje bez přerušení",
+        "Tým ztratí míč",
+        "Přizná se jeden bod soupeři",
+        "Opakuje se rozskok"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 52,
+      "sourceId": 52,
+      "displayId": "52",
+      "q": "Co je osobní chyba?",
+      "answer": "Nedovolený kontakt se soupeřem",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Nedovolený kontakt se soupeřem",
+        "Každý neúspěšný hod",
+        "Překročení středové čáry bez míče",
+        "Špatné střídání"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 53,
+      "sourceId": 53,
+      "displayId": "53",
+      "q": "Co je technická chyba?",
+      "answer": "Nesportovní chování bez kontaktu se soupeřem",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Nedovolený fyzický kontakt při doskoku",
+        "Nesportovní chování bez kontaktu se soupeřem",
+        "Každý dvojitý dribling",
+        "Míč v autu"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 54,
+      "sourceId": 54,
+      "displayId": "54",
+      "q": "Co se podle příručky stane s hráčem po pěti osobních chybách?",
+      "answer": "Musí opustit hru",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Může pokračovat jako kapitán",
+        "Musí opustit hru",
+        "Dostane jeden trestný hod",
+        "Jeho tým ztrácí všechny body"
+      ],
+      "topic": "bp",
+      "type": "single"
+    },
+    {
+      "id": 55,
+      "sourceId": 55,
+      "displayId": "55",
+      "q": "Kdy tým podle školního PDF vstupuje do trestu za týmové chyby?",
+      "answer": "Po čtyřech chybách v čtvrtině",
+      "hasAnswer": true,
+      "correct": [
+        1
+      ],
+      "options": [
+        "Po dvou chybách v čtvrtině",
+        "Po čtyřech chybách v čtvrtině",
+        "Po pěti chybách v poločase",
+        "Po osmi chybách v utkání"
+      ],
+      "topic": "bp",
+      "type": "single",
+      "note": "Příručka uvádí, že další běžné chyby jsou potrestány dvěma trestnými hody."
+    },
+    {
+      "id": 56,
+      "sourceId": 56,
+      "displayId": "56",
+      "q": "Rozhodčí zvedne jeden prst. Co signalizuje při bodování?",
+      "answer": "Jeden bod / úspěšný trestný hod",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Jeden bod / úspěšný trestný hod",
+        "Dva body",
+        "Tříbodový pokus",
+        "Zrušený koš"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 57,
+      "sourceId": 57,
+      "displayId": "57",
+      "q": "Rozhodčí ukáže dva prsty při střele. Co znamenají?",
+      "answer": "Koš za dva body",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Koš za dva body",
+        "Dva trestné hody vždy",
+        "Dvojitý dribling",
+        "Střídání"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 58,
+      "sourceId": 58,
+      "displayId": "58",
+      "q": "Rozhodčí zvedne tři prsty jednou rukou. Co označuje?",
+      "answer": "Tříbodový pokus",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Tříbodový pokus",
+        "Tři sekundy",
+        "Tři trestné hody ve všech případech",
+        "Tři chyby hráče"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 59,
+      "sourceId": 59,
+      "displayId": "59",
+      "q": "Rozhodčí zvedne obě ruce se třemi prsty po střele. Co signalizuje?",
+      "answer": "Úspěšný tříbodový koš",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Úspěšný tříbodový koš",
+        "Tři sekundy v území",
+        "Tři trestné hody",
+        "Rozskok"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 60,
+      "sourceId": 60,
+      "displayId": "60",
+      "q": "Rozhodčí zvedne otevřenou dlaň. Co znamená v ukazování času?",
+      "answer": "Zastavit nebo nepouštět čas",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Zastavit nebo nepouštět čas",
+        "Nových 24 sekund",
+        "Střídání",
+        "Koš za dva body"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 61,
+      "sourceId": 61,
+      "displayId": "61",
+      "q": "Rozhodčí zvedne zaťatou pěst a ukáže druhou rukou směr. Co signalizuje?",
+      "answer": "Zastavení času kvůli chybě a směr pokračování",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Zastavení času kvůli chybě a směr pokračování",
+        "Úspěšný koš",
+        "Oddechový čas",
+        "Rozskok"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 62,
+      "sourceId": 62,
+      "displayId": "62",
+      "q": "Rozhodčí sekne dlaní do druhé ruky. Co oznamuje?",
+      "answer": "Nových 24 sekund",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Nových 24 sekund",
+        "Kroky",
+        "Dvojitý dribling",
+        "Konec utkání"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 63,
+      "sourceId": 63,
+      "displayId": "63",
+      "q": "Rozhodčí krouží rukou nad hlavou. Co oznamuje?",
+      "answer": "Na časomíře běží limit 24 sekund",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Na časomíře běží limit 24 sekund",
+        "Nový oddechový čas",
+        "Tým má tři body",
+        "Hráč udělal kroky"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 64,
+      "sourceId": 64,
+      "displayId": "64",
+      "q": "Rozhodčí překříží předloktí před tělem do X. Co signalizuje?",
+      "answer": "Střídání",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Střídání",
+        "Technickou chybu",
+        "Tři sekundy",
+        "Konec poločasu"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 65,
+      "sourceId": 65,
+      "displayId": "65",
+      "q": "Rozhodčí krouží pěstí. Jaký přestupek označuje?",
+      "answer": "Kroky",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Kroky",
+        "Držení",
+        "Tři sekundy",
+        "Nesený míč"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 66,
+      "sourceId": 66,
+      "displayId": "66",
+      "q": "Rozhodčí střídavě pohybuje předloktími. Co tím označuje?",
+      "answer": "Nedovolený nebo dvojitý dribling",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Nedovolený nebo dvojitý dribling",
+        "Kroky",
+        "Držení soupeře",
+        "Týmovou chybu"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 67,
+      "sourceId": 67,
+      "displayId": "67",
+      "q": "Rozhodčí ukáže tři prsty nataženou rukou do strany. Co signalizuje?",
+      "answer": "Tři sekundy ve vymezeném území",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Tři sekundy ve vymezeném území",
+        "Tříbodový koš",
+        "Tři trestné hody",
+        "Tři kroky"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 68,
+      "sourceId": 68,
+      "displayId": "68",
+      "q": "Rozhodčí ukáže pět prstů. Jaký přestupek oznamuje?",
+      "answer": "Pětisekundový limit",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Pětisekundový limit",
+        "Pět osobních chyb automaticky",
+        "Pět bodů",
+        "Pět hráčů na hřišti"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 69,
+      "sourceId": 69,
+      "displayId": "69",
+      "q": "Rozhodčí ukáže osm prstů. Co znamená?",
+      "answer": "Porušení osm sekund na přechod do přední poloviny",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Porušení osm sekund na přechod do přední poloviny",
+        "Osm bodů",
+        "Osm osobních chyb",
+        "Osm trestných hodů"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 70,
+      "sourceId": 70,
+      "displayId": "70",
+      "q": "Rozhodčí se prsty dotkne ramene. Co oznamuje?",
+      "answer": "Porušení 24sekundového limitu",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Porušení 24sekundového limitu",
+        "Držení soupeře",
+        "Kroky",
+        "Tři sekundy"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 71,
+      "sourceId": 71,
+      "displayId": "71",
+      "q": "Rozhodčí uchopí své zápěstí. Jakou chybu signalizuje?",
+      "answer": "Držení soupeře",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Držení soupeře",
+        "Nedovolené použití rukou",
+        "Technickou chybu",
+        "Nesený míč"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 72,
+      "sourceId": 72,
+      "displayId": "72",
+      "q": "Rozhodčí dá ruce v bok. Co signalizuje?",
+      "answer": "Chybu při blokování soupeře",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Chybu při blokování soupeře",
+        "Držení",
+        "Úspěšný koš",
+        "Kroky"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 73,
+      "sourceId": 73,
+      "displayId": "73",
+      "q": "Rozhodčí vytvoří rukama T nad hlavou. Jaký typ chyby oznamuje?",
+      "answer": "Technickou chybu",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Technickou chybu",
+        "Osobní chybu při střele",
+        "Dvojitý dribling",
+        "Oboustrannou chybu"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 74,
+      "sourceId": 74,
+      "displayId": "74",
+      "q": "Rozhodčí ukáže jeden, dva nebo tři prsty. Co tím může sdělovat po faulu?",
+      "answer": "Počet nařízených trestných hodů",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Počet nařízených trestných hodů",
+        "Počet hráčů na hřišti",
+        "Počet týmových oddechových časů",
+        "Zbývající sekundy poločasu"
+      ],
+      "topic": "br",
+      "type": "single"
+    },
+    {
+      "id": 75,
+      "sourceId": 75,
+      "displayId": "75",
+      "q": "Rozhodčí ukáže paží rovnoběžně s postranní čarou. Co určuje?",
+      "answer": "Směr hry nebo tým, který bude vhazovat",
+      "hasAnswer": true,
+      "correct": [
+        0
+      ],
+      "options": [
+        "Směr hry nebo tým, který bude vhazovat",
+        "Tříbodový pokus",
+        "Konec utkání",
+        "Počet trestných hodů"
+      ],
+      "topic": "br",
+      "type": "single"
+    }
+  ]
+}
