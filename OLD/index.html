@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="navbar.js?v=2"></script>
+  <meta name="theme-color" content="#0f766e" />
+  <title>Učební materiály</title>
+  <style>
+    :root { color-scheme:light; --bg:#f4f7f9; --surface:#fff; --text:#0f172a; --muted:#475569; --border:#dbe3ec; --primary:#0f766e; --soft:#ccfbf1; --soft-text:#115e59; --shadow:0 12px 34px rgba(15,23,42,.08); }
+    [data-theme="dark"] { color-scheme:dark; --bg:#0b1118; --surface:#131c26; --text:#e2e8f0; --muted:#94a3b8; --border:#263545; --primary:#14b8a6; --soft:rgba(20,184,166,.16); --soft-text:#5eead4; --shadow:0 12px 34px rgba(0,0,0,.3); }
+    * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.55; min-height:100vh; }
+    .site-nav { background:var(--surface); border-bottom:1px solid var(--border); } .site-nav-inner { max-width:1080px; margin:auto; padding:10px 20px; display:flex; justify-content:space-between; align-items:center; gap:14px; }
+    .global-theme-toggle { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.05rem; cursor:pointer; } .site-nav-controls { display:flex; align-items:center; gap:8px; }
+    .site-nav-brand { font-weight:800; color:var(--text); text-decoration:none; white-space:nowrap; } .site-nav-controls { margin-left:auto; } .site-nav-links { display:flex; gap:6px; } .site-nav-links a { color:var(--muted); text-decoration:none; font-weight:650; font-size:.9rem; padding:8px 13px; border-radius:999px; } .site-nav-links a:hover,.site-nav-links a[aria-current="page"] { color:var(--soft-text); background:var(--soft); }
+    main { max-width:1080px; margin:0 auto; padding:64px 20px; } .eyebrow { color:var(--primary); font-weight:800; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; } h1 { margin:8px 0 10px; font-size:clamp(2rem,5vw,3.3rem); line-height:1.12; letter-spacing:-.04em; } .intro { color:var(--muted); max-width:650px; margin:0 0 32px; font-size:1.08rem; }
+    .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; } .card { display:flex; flex-direction:column; min-height:230px; padding:24px; color:var(--text); text-decoration:none; background:var(--surface); border:1px solid var(--border); border-radius:20px; box-shadow:var(--shadow); transition:transform .15s,border-color .15s; } .card:hover { transform:translateY(-3px); border-color:var(--primary); } .icon { font-size:1.8rem; } .card h2 { margin:12px 0 7px; font-size:1.35rem; } .card p { color:var(--muted); margin:0 0 20px; } .go { color:var(--primary); font-weight:800; margin-top:auto; }
+    footer { max-width:1080px; margin:auto; padding:0 20px 30px; color:var(--muted); font-size:.85rem; }
+    @media(max-width:850px) { .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:600px) { .site-nav-inner { padding:8px 10px; flex-wrap:wrap; } .site-nav-controls { width:100%; } .site-nav-controls .site-nav-links { flex:1; width:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } .site-nav-controls .site-nav-links a { text-align:center; padding:8px 5px; font-size:.82rem; } main { padding:40px 14px; } .cards { grid-template-columns:1fr; gap:12px; } .card { min-height:190px; padding:20px; } footer { padding:0 14px 24px; } }
+  
+    .site-nav-menu-toggle { display:none; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:10px; min-width:42px; min-height:40px; padding:7px 10px; font-size:1.15rem; line-height:1; cursor:pointer; }
+    .site-nav-menu-toggle:hover { background:var(--surface-2, #f0f4f8); }
+    @media(max-width:760px) {
+      .site-nav { position:relative; z-index:50; }
+      .site-nav-inner { flex-wrap:nowrap; }
+      .site-nav-controls { position:relative; width:auto; margin-left:auto; flex-wrap:nowrap; justify-content:flex-end; }
+      .site-nav-menu-toggle { display:inline-flex; align-items:center; justify-content:center; }
+      .site-nav-controls .site-nav-links { display:none; position:absolute; top:calc(100% + 8px); right:0; z-index:60; width:min(340px, calc(100vw - 20px)); flex-direction:column; gap:3px; padding:8px; background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow, 0 4px 20px rgba(15,23,42,.06)); }
+      .site-nav-controls[data-nav-open="true"] .site-nav-links { display:flex; }
+      .site-nav-controls .site-nav-links a { flex:none; width:100%; text-align:left; padding:10px 12px; font-size:.94rem; }
+    }
+</style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Navigace webu"><div class="site-nav-inner"><a class="site-nav-brand" href="index.html">📚 Učební materiály</a><div class="site-nav-controls"><button class="site-nav-menu-toggle" id="siteNavMenuToggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false" aria-controls="siteNavLinks">☰</button><div class="site-nav-links" id="siteNavLinks"><a href="index.html" aria-current="page">Domů</a><a href="ANA.html">Anatomie</a><a href="HTK.html">Historie TK</a><a href="PPO.html">První pomoc</a><a href="SML.html">Management a legislativa</a><a href="HRY.html">Sportovní hry</a></div><button class="global-theme-toggle" id="globalThemeToggle" type="button" aria-label="Zapnout tmavý režim" title="Přepnout světlý nebo tmavý režim">🌙</button></div></div></nav>
+  <main>
+    <div class="eyebrow">Studijní web</div>
+    <h1>Vyber si, co chceš procvičovat</h1>
+    <p class="intro">Učební materiály máš přehledně na jednom místě. Otevři si anatomii, první pomoc, historii tělesné kultury nebo přehled pravidel her.</p>
+    <section class="cards" aria-label="Studijní materiály">
+      <a class="card" href="ANA.html"><span class="icon">🦴</span><h2>Anatomie</h2><p>233 otázek z anatomie. Procvičování, flashcards, testy a přehled otázek.</p><span class="go">Otevřít anatomii →</span></a>
+      <a class="card" href="SML.html"><span class="icon">🏅</span><h2>Sportovní management a legislativa ve sportu (SML)</h2><p>150 otázek ze sportovního managementu a sportovního práva. Procvičování, flashcards, testy a přehled otázek.</p><span class="go">Otevřít SML →</span></a>
+      <a class="card" href="PPO.html"><span class="icon">🩹</span><h2>První pomoc (PPO)</h2><p>100 otázek z materiálu PPO. Uč se pomocí flashcards, kvízů nebo testů.</p><span class="go">Otevřít první pomoc →</span></a>
+      <a class="card" href="HTK.html"><span class="icon">🏛️</span><h2>Historie tělesné kultury</h2><p>252 studijních karet z historie tělesné kultury, včetně režimu výběru odpovědí A–D.</p><span class="go">Otevřít historii TK →</span></a>
+      <a class="card" href="HRY.html"><span class="icon">🏐</span><h2>Volejbal a basketbal</h2><p>Pravidla obou her a přehled toho, co znamenají znamení rozhodčích.</p><span class="go">Otevřít hry →</span></a>
+    </section>
+  </main>
+  <footer>Postup v každém materiálu se ukládá samostatně v tomto prohlížeči.</footer>
+</body>
+</html>
