@@ -25,9 +25,9 @@
         3
       ],
       "options": [
-        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky, pořádané výhradně v Athénách",
-        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky; hlavním cílem byla vojenská příprava",
-        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky; účastnili se pouze profesionální závodníci",
+        "Kultura – výtvory lidské činnosti\nTělesná kultura – soubor pohybových aktivit zaměřených pouze na sportovní výkon",
+        "Kultura – umění, literatura a hudba\nTělesná kultura – rozvoj člověka prostřednictvím pohybu, především po tělesné stránce",
+        "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pravidelný pohyb zaměřený výhradně na zlepšení fyzické kondice",
         "Kultura – všechny výtvory lidské činnosti\nTělesná kultura – pomocí fyzické aktivity zajišťuje rozvoj člověka, jak fyzicky, tak psychicky"
       ],
       "topic": "origins",
@@ -44,10 +44,10 @@
         2
       ],
       "options": [
-        "Dějiny, dějepis, pořádané výhradně v Athénách",
-        "Dějiny, dějepis; účastnili se pouze profesionální závodníci",
+        "Události, které se odehrály v minulosti",
+        "Věda zabývající se výhradně politickými dějinami",
         "Dějiny, dějepis",
-        "Dějiny, dějepis; hlavním cílem byla vojenská příprava"
+        "Minulost lidstva a její zaznamenávání"
       ],
       "topic": "origins",
       "type": "single",
@@ -139,10 +139,10 @@
         2
       ],
       "options": [
-        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce fotbalu v Číně – varianta C",
+        "Kung-fu = zdravotní cvičení\nŠenga = bojové umění\nKudžu = předchůdce fotbalu v Číně",
         "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní atletika, pro starší)\nKudžu = předchůdce fotbalu v Číně",
         "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce fotbalu v Číně",
-        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce hokeju v Číně"
+        "Kung-fu = bojové umění\nŠenga = zdravotní cvičení (zdravotní gymnastika, pro starší)\nKudžu = předchůdce hokeje v Číně"
       ],
       "topic": "origins",
       "type": "single",
@@ -158,9 +158,9 @@
         3
       ],
       "options": [
-        "jóga; účastnili se pouze profesionální závodníci",
-        "jóga, pořádané výhradně v Athénách",
-        "jóga; hlavním cílem byla vojenská příprava",
+        "zápas a šerm",
+        "vojenský výcvik a lukostřelba",
+        "běžecké závody a zápas",
         "jóga"
       ],
       "topic": "origins",
@@ -177,10 +177,10 @@
         1
       ],
       "options": [
-        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka; účastnili se pouze profesionální závodníci",
+        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = bronzová soška běžce",
         "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka",
-        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka, pořádané výhradně v Athénách",
-        "Literární = Epos o Gilgamešovi (zápas)\nHmotná = soška zápasníka; hlavním cílem byla vojenská příprava"
+        "Literární = Homérova Iliada\nHmotná = soška zápasníka",
+        "Literární = Epos o Gilgamešovi (běh)\nHmotná = soška zápasníka"
       ],
       "topic": "origins",
       "type": "single",
@@ -253,8 +253,8 @@
         2
       ],
       "options": [
-        "Symbol plodnosti – varianta B",
-        "Symbol plodnosti – varianta C",
+        "Obětní zvíře při náboženských obřadech",
+        "Symbol královské moci",
         "Symbol plodnosti",
         "Symbol moci"
       ],
@@ -272,10 +272,10 @@
         2
       ],
       "options": [
-        "Akrobat se snažil přeskočit býka, pořádané výhradně v Athénách",
-        "Akrobat se snažil přeskočit býka; účastnili se pouze profesionální závodníci",
+        "Zápasník se snažil býka zkrotit a udržet se mu na hřbetě",
+        "Účastníci býka obcházeli a vyhýbali se jeho rohům",
         "Akrobat se snažil přeskočit býka",
-        "Akrobat se snažil přeskočit býka; hlavním cílem byla vojenská příprava"
+        "Býk běžel vyznačenou dráhou a závodníci ho pronásledovali"
       ],
       "topic": "origins",
       "type": "single",
@@ -291,8 +291,8 @@
         3
       ],
       "options": [
-        "Řecké bojové umění, předchůdce boxu, mma – varianta B",
-        "Řecké bojové umění, předchůdce boxu, mma – varianta C",
+        "Řecké bojové umění založené hlavně na zápase, bez úderů",
+        "Boxerská disciplína, při níž byly povoleny pouze údery rukama",
         "Řecké bojové umění, předchůdce zápasu, mma",
         "Řecké bojové umění, předchůdce boxu, mma"
       ],
@@ -348,10 +348,10 @@
         2
       ],
       "options": [
-        "Městský stát, desítky; hlavním cílem byla vojenská příprava",
-        "Městský stát, desítky, pořádané výhradně v Athénách",
+        "Městský stát, stovky",
+        "Samostatné království, desítky",
         "Městský stát, desítky",
-        "Městský stát, desítky; účastnili se pouze profesionální závodníci"
+        "Městská obec bez vlastního politického uspořádání"
       ],
       "topic": "origins",
       "type": "single",
@@ -405,9 +405,9 @@
         1
       ],
       "options": [
-        "Sparta – varianta C",
+        "Korint",
         "Sparta",
-        "Sparta – varianta B",
+        "Théby",
         "Athény"
       ],
       "topic": "antiquity",
@@ -424,9 +424,9 @@
         3
       ],
       "options": [
-        "Spojení tělesné a duševní krásy; účastnili se pouze profesionální závodníci",
-        "Spojení tělesné a duševní krásy; hlavním cílem byla vojenská příprava",
-        "Spojení tělesné a duševní krásy, pořádané výhradně v Athénách",
+        "Důraz na rozvoj tělesné síly a vojenské zdatnosti",
+        "Ideál krásy založený pouze na tělesném vzhledu",
+        "Oddělení tělesné výchovy od vzdělávání ducha",
         "Spojení tělesné a duševní krásy"
       ],
       "topic": "antiquity",
@@ -446,7 +446,7 @@
         "Knihovy, učebny, bazén, prostor pro atletiku, palaistra",
         "Knihovy, učebny, bazén, prostor pro gymnastiku, palaistra",
         "Knihovy, učebny, bazén, prostor pro atletiku, gymnasion",
-        "Knihovy, učebny, bazén, prostor pro atletiku, palaistra – varianta C"
+        "Knihovny, učebny, bazén, prostor pro atletiku a stadion"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -462,9 +462,9 @@
         3
       ],
       "options": [
-        "zápasiště; účastnili se pouze profesionální závodníci",
-        "zápasiště, pořádané výhradně v Athénách",
-        "zápasiště; hlavním cílem byla vojenská příprava",
+        "Cvičiště určené především pro běžecké závody",
+        "Veřejné lázně s bazénem a odpočinkovými místnostmi",
+        "Závodiště pro koňské dostihy",
         "zápasiště"
       ],
       "topic": "antiquity",
@@ -481,10 +481,10 @@
         1
       ],
       "options": [
-        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles), pořádané výhradně v Athénách",
+        "Stadion v Olympii a hippodrom v Delfách",
         "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles)",
-        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles); hlavním cílem byla vojenská příprava",
-        "Akadémia (akademie, Platon), Lýkeion (lyceum, Aristoteles); účastnili se pouze profesionální závodníci"
+        "Palác v Knóssu a divadlo v Epidauru",
+        "Římské lázně Caracallovy a Circus Maximus"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -500,10 +500,10 @@
         1
       ],
       "options": [
-        "Hry pro muži",
+        "Hry pro muže",
         "Hry pro ženy",
-        "Hry pro ženy – varianta C",
-        "Hry pro ženy – varianta B"
+        "Hry pořádané na počest bohyně Héry, kterých se účastnili muži",
+        "Soutěže určené ženám i mužům bez rozdílu"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -576,9 +576,9 @@
         1
       ],
       "options": [
-        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her – varianta C",
+        "Ekecheiriá – příměří během her\nOlympiáda – rok, ve kterém se hry konaly\nOlympionik – účastník olympijských her",
         "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her",
-        "Ekecheiriá – posvátný mír, smlouva o neválčení (před, během a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her – varianta B",
+        "Ekecheiriá – posvátný mír\nOlympiáda – čtyřleté období mezi hrami\nOlympionik – pořadatel olympijských her",
         "Ekecheiriá – posvátný mír, smlouva o neválčení (před, skokem a po OH)\nOlympiáda – čtyřleté období konání her\nOlympionik – vítěz olympijských her"
       ],
       "topic": "antiquity",
@@ -615,9 +615,9 @@
       ],
       "options": [
         "Podle olympiád (třetí rok čtvrté olympiády)",
-        "Podle olympiád (třetí rok čtvrté olympiády); hlavním cílem byla vojenská příprava",
-        "Podle olympiád (třetí rok čtvrté olympiády), pořádané výhradně v Athénách",
-        "Podle olympiád (třetí rok čtvrté olympiády); účastnili se pouze profesionální závodníci"
+        "Podle vlády jednotlivých králů (například třetí rok vlády čtvrtého krále)",
+        "Podle olympiád, ale jako první se uváděl den a měsíc konání her",
+        "Podle let od založení Athén, bez vazby na olympijské hry"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -653,9 +653,9 @@
       ],
       "options": [
         "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře",
-        "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře – varianta B",
+        "OH – kožené řemeny omotané kolem rukou\nKréta – ruce zůstávaly při boxu nechráněné",
         "OH – měli na rukách řemeny na ochranu svých rukou\npevninské Řecko – měli rukavice na ochranu soupeře",
-        "OH – měli na rukách řemeny na ochranu svých rukou\nKréta – měli rukavice na ochranu soupeře – varianta C"
+        "OH – měkké kožené rukavice\nKréta – řemeny sloužily k ochraně soupeře"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -691,8 +691,8 @@
       ],
       "options": [
         "Na oslavu Dia (Zeus)",
-        "Na oslavu Dia (Zeus) – varianta B",
-        "Na oslavu Dia (Zeus) – varianta C",
+        "Na počest Apollóna",
+        "Na počest Poseidóna",
         "Na oslavu Dia (Poseidon)"
       ],
       "topic": "antiquity",
@@ -709,10 +709,10 @@
         1
       ],
       "options": [
-        "Pouze svobodné muži, ne vdané",
+        "Pouze svobodní muži, ženám vstup nebyl povolen",
         "Pouze svobodné ženy, ne vdané",
-        "Pouze svobodné ženy, ne vdané – varianta C",
-        "Pouze svobodné ženy, ne vdané – varianta B"
+        "Ženy směly sledovat pouze závěrečný den soutěží",
+        "Ženy mohly být divačkami jen v doprovodu manžela"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -785,10 +785,10 @@
         1
       ],
       "options": [
-        "Myrón; účastnili se pouze profesionální závodníci",
+        "Polykleitos",
         "Myrón",
-        "Myrón; hlavním cílem byla vojenská příprava",
-        "Myrón, pořádané výhradně v Athénách"
+        "Feidiás",
+        "Praxiteles"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -804,9 +804,9 @@
         3
       ],
       "options": [
-        "Ne, pouze od státu; účastnili se pouze profesionální závodníci",
-        "Ne, pouze od státu; hlavním cílem byla vojenská příprava",
-        "Ne, pouze od státu, pořádané výhradně v Athénách",
+        "Ano, pořadatelé vypláceli vítězům pevně stanovenou částku",
+        "Ano, všichni účastníci dostávali stejnou odměnu",
+        "Ne, vítězové nezískávali žádné odměny ani po návratu domů",
         "Ne, pouze od státu"
       ],
       "topic": "antiquity",
@@ -861,10 +861,10 @@
         2
       ],
       "options": [
-        "Hygiena, masáže, drobné hry; hlavním cílem byla vojenská příprava",
-        "Hygiena, masáže, drobné hry, pořádané výhradně v Athénách",
+        "Lázně, gladiátorské zápasy a závody vozatajů",
+        "Řecké divadlo, hudební soutěže a slavnosti",
         "Hygiena, masáže, drobné hry",
-        "Hygiena, masáže, drobné hry; účastnili se pouze profesionální závodníci"
+        "Vojenský výcvik, pochodová cvičení a šerm"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -880,10 +880,10 @@
         2
       ],
       "options": [
-        "Měli povinné tělesné aktivity, pořádané výhradně v Athénách",
-        "Měli povinné tělesné aktivity; účastnili se pouze profesionální závodníci",
+        "Protože služba nahrazovala veškerou školní výuku",
+        "Protože vojáci museli pořádat atletické soutěže pro veřejnost",
         "Měli povinné tělesné aktivity",
-        "Měli povinné tělesné aktivity; hlavním cílem byla vojenská příprava"
+        "Protože vojenská služba byla dobrovolná a přihlásili se jen sportovci"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -902,7 +902,7 @@
         "Harpastum – míčová hra, předchůdce hokeju\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus",
         "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus",
         "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, atletické sály..\nLudi – hry v cirku, největší cirk = Maximus",
-        "Harpastum – míčová hra, předchůdce fotbalu\nTermy – lázně, (aquaparky), součástí byly knihovny, gymnastické sály..\nLudi – hry v cirku, největší cirk = Maximus – varianta C"
+        "Harpastum – míčová hra, předchůdce fotbalu\nTermy – veřejné lázně s knihovnami a cvičebními prostory\nLudi – především divadelní představení"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -938,9 +938,9 @@
       ],
       "options": [
         "lékař",
-        "lékař; účastnili se pouze profesionální závodníci",
-        "lékař; hlavním cílem byla vojenská příprava",
-        "lékař, pořádané výhradně v Athénách"
+        "Řecký filozof a politik",
+        "Římský císař a vojevůdce",
+        "Atlet a vítěz olympijských her"
       ],
       "topic": "antiquity",
       "type": "single",
@@ -976,9 +976,9 @@
       ],
       "options": [
         "Římská státnost, řecká kultura, hlavně rytířství",
-        "Římská státnost, řecká kultura, hlavně křesťanství – varianta B",
+        "Římská státnost, řecká kultura a především antické náboženství",
         "Římská státnost, řecká kultura, hlavně křesťanství",
-        "Římská státnost, řecká kultura, hlavně křesťanství – varianta C"
+        "Římská státnost, germánské právo a křesťanství"
       ],
       "topic": "middle_ages",
       "type": "single",
@@ -1035,7 +1035,7 @@
         "Panovník, šlechta, duchovní, měšťané",
         "Panovník, duchovenstvo, duchovní, poddaní",
         "Panovník, šlechta, duchovní, poddaní",
-        "Panovník, šlechta, duchovní, poddaní – varianta C"
+        "Panovník, šlechta, měšťané a otroci"
       ],
       "topic": "middle_ages",
       "type": "single",
@@ -1223,9 +1223,9 @@
       ],
       "options": [
         "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, zemědělstvíu, umění, věd a školství",
-        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství – varianta B",
+        "Do centra myšlení se dostává Bůh, rozvíjí se především církevní vzdělanost",
         "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství",
-        "Do centra myšlení se dostává místo Boha člověk, více svobody, studium antiky, rozvoj řemesel, obchodu, umění, věd a školství – varianta C"
+        "Do centra myšlení se dostává člověk, rozvíjí se zámořské objevy a průmyslová výroba"
       ],
       "topic": "middle_ages",
       "type": "single",
@@ -1641,8 +1641,8 @@
       ],
       "options": [
         "Léčba pohybem (zdravotní gymnastika)",
-        "Léčba pohybem (zdravotní gymnastika) – varianta C",
-        "Léčba pohybem (zdravotní gymnastika) – varianta B",
+        "Příprava vojáků pomocí pochodových cvičení",
+        "Rozvoj závodního sportu a příprava profesionálních atletů",
         "Léčba pohybem (zdravotní atletika)"
       ],
       "topic": "systems_sport",
@@ -1907,7 +1907,7 @@
       ],
       "options": [
         "Gentlemanský – amatérský\nPatronátní - profesionální",
-        "Gentlemanský – amatérský\nPatronátní - profesionální – varianta C",
+        "Gentlemanský – profesionální\nPatronátní – amatérský",
         "Gentlemanský – amatérský\nPatronátní - amatérský",
         "Gentlemanský – profesionální\nPatronátní - profesionální"
       ],
@@ -2058,10 +2058,10 @@
         1
       ],
       "options": [
-        "Kvůli odporu ženaů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov",
+        "Kvůli odporu mužů a křesťanských církví\nŽeny byly společností vnímány především jako matky a měly se starat o domácnost",
         "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov",
-        "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov – varianta C",
-        "Kvůli odporu mužů a Křesťanských církví (a jejich názorů)\nSpolečností byly vnímány spíše jako matky, měly utvářet domov – varianta B"
+        "Ženy se tělocvičných spolků nemohly účastnit kvůli nedostatku vhodných cvičišť",
+        "O přijímání žen rozhodoval výhradně jejich věk a tělesná zdatnost"
       ],
       "topic": "olympic_world",
       "type": "single",
@@ -2819,8 +2819,8 @@
       ],
       "options": [
         "Gymnastika, atletika, turistika, postupně další",
-        "Gymnastika, atletika, turistika, postupně další – varianta B",
-        "Gymnastika, atletika, turistika, postupně další – varianta C",
+        "Gymnastika, plavání, šerm a postupně další sporty",
+        "Atletika, fotbal, cyklistika a postupně další sporty",
         "Gymnastika, gymnastika, turistika, postupně další"
       ],
       "topic": "czech_history",
@@ -2837,10 +2837,10 @@
         2
       ],
       "options": [
-        "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů – varianta C",
-        "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů – varianta B",
+        "Síla, mužnost, činnost, vytrvalost a kázeň; důraz na osobní prospěch členů",
+        "Síla, mužnost, činnost, vytrvalost a kázeň; odmítání vlastenecké výchovy",
         "Síla, mužnost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů",
-        "Síla, ženanost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů"
+        "Síla, ženskost, činnost, vytrvalost, láska k vlasti a volnosti, dobrovolnická práce a kázeň, bratrský vztah členů"
       ],
       "topic": "czech_history",
       "type": "single",
@@ -2913,8 +2913,8 @@
         2
       ],
       "options": [
-        "Orel – varianta B",
-        "Orel – varianta C",
+        "Česká obec sokolská",
+        "Katolický sportovní svaz",
         "Orel",
         "Sokol"
       ],
@@ -3282,7 +3282,7 @@
         "Fotbal, hokej, stolní tenis, kanoistika, atletika, někteří jednotlivci",
         "Fotbal, fotbal, stolní tenis, kanoistika, gymnastika, někteří jednotlivci",
         "Fotbal, hokej, stolní tenis, kanoistika, gymnastika, někteří jednotlivci",
-        "Fotbal, hokej, stolní tenis, kanoistika, gymnastika, někteří jednotlivci – varianta C"
+        "Fotbal, hokej, stolní tenis, cyklistika, gymnastika a někteří jednotlivci"
       ],
       "topic": "first_republic",
       "type": "single",
@@ -3717,9 +3717,9 @@
       ],
       "options": [
         "Uvedení poměrů do normálu podle SSSR",
-        "Uvedení poměrů do normálu podle SSSR – varianta B",
+        "Období politického uvolnění a demokratizace společnosti",
         "Uvedení poměrů do normálu podle USA",
-        "Uvedení poměrů do normálu podle SSSR – varianta C"
+        "Období poválečné obnovy Československa"
       ],
       "topic": "socialist_era",
       "type": "single",
@@ -4039,8 +4039,8 @@
         2
       ],
       "options": [
-        "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, fotbalisté – Kubín, Knoflíček – varianta C",
-        "Lendl, Navrátilová, Mandlíková, fotbalisté bratři Šťastní, fotbalisté – Kubín, Knoflíček",
+        "Emil Zátopek, Věra Čáslavská a Jarmila Kratochvílová",
+        "Věra Čáslavská, Dana Zátopková a Jan Železný",
         "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, fotbalisté – Kubín, Knoflíček",
         "Lendl, Navrátilová, Mandlíková, hokejisté bratři Šťastní, hokejisté – Kubín, Knoflíček"
       ],
@@ -4059,8 +4059,8 @@
       ],
       "options": [
         "Zaremba – zápas",
-        "Zaremba – vzpírání – varianta C",
-        "Zaremba – vzpírání – varianta B",
+        "Zaremba – zápas",
+        "Zaremba – atletika",
         "Zaremba – vzpírání"
       ],
       "topic": "socialist_era",
@@ -4134,8 +4134,8 @@
         3
       ],
       "options": [
-        "Sokol – varianta B",
-        "Sokol – varianta C",
+        "Orel",
+        "Česká obec sokolská – založená až po roce 1862",
         "Orel",
         "Sokol"
       ],
@@ -4288,8 +4288,8 @@
       "options": [
         "Organizoval různé sporty, řídil první derby pražských S,",
         "Organizoval různé sporty, řídil poslední derby pražských S,",
-        "Organizoval různé sporty, řídil první derby pražských S, – varianta C",
-        "Organizoval různé sporty, řídil první derby pražských S, – varianta B"
+        "Organizoval různé sporty a vedl první derby pražských S v pozdějším období",
+        "Organizoval různé sporty, ale první derby pražských S neřídil"
       ],
       "topic": "personalities_olympics",
       "type": "single",
@@ -4659,9 +4659,9 @@
         1
       ],
       "options": [
-        "SSSR napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly – varianta C",
-        "SSSR napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly",
-        "SSSR napadlo Afghanistan, Velká Británie chtěly bojkotovat, další státy se přidaly",
+        "Sovětský svaz napadl Írán a USA vyzvaly ostatní státy k bojkotu",
+        "SSSR napadlo Afghánistán, USA chtěly bojkotovat, další státy se přidaly",
+        "USA napadly Afghánistán a západoevropské státy proto bojkotovaly hry",
         "USA napadlo Afghanistan, USA chtěly bojkotovat, další státy se přidaly"
       ],
       "topic": "personalities_olympics",
